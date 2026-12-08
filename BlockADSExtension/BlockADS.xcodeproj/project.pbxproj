@@ -4050,8 +4050,8 @@
 		D00E44512563F2AD002DDE98 /* ImportSettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportSettingsViewModel.swift; sourceTree = "<group>"; };
 		D00E448825650084002DDE98 /* ImportSettingsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportSettingsService.swift; sourceTree = "<group>"; };
 		D00E674E2472EA2D00161A74 /* Common-Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Common-Config.xcconfig"; sourceTree = "<group>"; };
-		D0116CEC20627E58009598B1 /* ACNCidrRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ACNCidrRange.h; path = ../../../BlockADSSDK/BlockADSSDK/DNS/PacketTunnelProvider/ACNCidrRange.h; sourceTree = "<group>"; };
-		D0116CED20627E58009598B1 /* ACNCidrRange.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ACNCidrRange.m; path = ../../../BlockADSSDK/BlockADSSDK/DNS/PacketTunnelProvider/ACNCidrRange.m; sourceTree = "<group>"; };
+		D0116CEC20627E58009598B1 /* ACNCidrRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ACNCidrRange.h; path = ../../../BlockADSSDK/AdGuardSDK/DNS/PacketTunnelProvider/ACNCidrRange.h; sourceTree = "<group>"; };
+		D0116CED20627E58009598B1 /* ACNCidrRange.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ACNCidrRange.m; path = ../../../BlockADSSDK/AdGuardSDK/DNS/PacketTunnelProvider/ACNCidrRange.m; sourceTree = "<group>"; };
 		D0116CF12063E004009598B1 /* ACNCidrRangeTest.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ACNCidrRangeTest.m; sourceTree = "<group>"; };
 		D01315172045967E00556382 /* fr */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/MainInterface.strings; sourceTree = "<group>"; };
 		D01315192045967E00556382 /* fr */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
