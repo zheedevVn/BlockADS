@@ -39,6 +39,8 @@ jobs:
         run: |
           brew install cmake ninja conan
           conan profile detect --force
+          git clone --depth 1 --branch v8.1.48 https://github.com/AdguardTeam/NativeLibsCommon.git /tmp/NativeLibsCommon
+          /tmp/NativeLibsCommon/scripts/export_conan.sh 8.1.48
           git clone --depth 1 --branch v2.10.1 https://github.com/AdguardTeam/DnsLibs.git /tmp/DnsLibs
           export DNS_LIBS_VERSION=2.10.1
           /tmp/DnsLibs/platform/mac/framework/build_dnsproxy_framework.sh \
