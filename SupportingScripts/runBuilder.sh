@@ -44,7 +44,7 @@ curl -o "${SRCROOT}/YouTubeAdsActionExtension/userscript.js" https://raw.githubu
 
 
 echo "============================== BUILD BUILDER ==================================="
-xcodebuild -quiet -workspace "${SRCROOT}/../AdguardSafariExtension-iOS.xcworkspace" -scheme "Builder" -configuration "Debug" -derivedDataPath "${BUILDER_DIR}"
+xcodebuild -quiet -workspace "${SRCROOT}/../BlockADS.xcworkspace" -scheme "Builder" -configuration "Debug" -derivedDataPath "${BUILDER_DIR}" -skipPackagePluginValidation -skipMacroValidation
 
 
 echo "================================ RUN BUILDER ==================================="
