@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "Objavila sa neočakávaná chyba. Kontaktujte prosím tím podpory.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "Pravidlá sa nedajú konvertovať. Objavila sa neočakávaná chyba. Kontaktujte prosím tím podpory.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "Konvertor na formát JSON sa nedá inicializovať!";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "Zrušiť";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "Filtračné pravidlo sa nedá konvertovať. Text pravidla je neplatný.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "Tieto používateľské pravidlá sa nedajú pridať do Safari";
+
+/* Alert title. On error. */
+"common_error_title" = "Chyba";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "Niečo sa pokazilo";
+
+/* Unknown error desription */
+"unknown_error_description" = "Nahláste túto chybu na podporu.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "Filtre nie je možné načítať do Safari, takže Vaše posledné zmeny nebudú použité.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "Filtre sa nedajú načítať do Safari. Skúste odstrániť Vaše pravidlá a zoznam povolení, alebo zmeňte nastavenia použitých filtrov.";
+
+/* NO Button caption in alert */
+"common_action_no" = "NIE";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "Zoznam povolení (invertovaný)";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "Uplatnenie zmien...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ ms";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ s";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@M";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@K";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100M";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10K";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ KB";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ MB";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ GB";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "Natívna DNS funguje";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "Natívna DNS nefunguje";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "Používateľský filter";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "Sem zadajte svoje vlastné pravidlá, oddelené zalomením riadkov";
+
+/* YES Button caption in alert */
+"common_action_yes" = "Áno";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "Ochrana je zapnutá";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "Niektoré blokovače obsahu sú vypnuté";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "Ochrana je vypnutá";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "Vyskúšať zadarmo\n7 dní zadarmo, potom %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/mesiac";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/rok";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "Obnoviť nákup";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "Mesačne";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "Ročný";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "Doživotne";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "Prejsť na moje konto";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "Odstrániť účet";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "Budete presmerovaný do nastavení Vášho účtu AdGuard, kde potvrdíte odstránenie<br><br>Po odstránení účtu sa už nebudete môcť znova prihlásiť pomocou svojej e-mail adresy";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "Nákup";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "Predplatné nie je k dispozícii. Skontrolujte svoje internetové pripojenie a skúste to znova.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Čierny piatok 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "50% zľava na prvý rok! Pre ročné predplatné";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Odoberať";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, potom %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ zadarmo";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ za %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ za %@ na %d obdobia";
+
+/* (LoginController) lost password button title */
+"lost_password" = "Stratené heslo?";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "Nebol nájdený žiadny používateľ s touto e-mail adresou. Najskôr sa zaregistrujte na %@.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "Použiť účet AdGuard";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Prihlásiť sa pomocou Apple";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Prihlásiť sa pomocou Google";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Prihlásiť sa pomocou Facebook";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "Váš Premium účet vypršal";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "Upozornenie";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "Úspešne ste sa prihlásili do Vášho účtu AdGuard, ale nie sú k dispozícii žiadne licenčné kľúče, ktoré by Vám umožnili aktiváciu prémiovej verzie.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "Úspešne ste sa prihlásili do Vášho účtu AdGuard! Prémiová verzia programu AdGuard pre iOS bola aktivovaná.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "Úspešne ste sa prihlásili do Vášho účtu AdGuard, ale všetky licenčné kľúče, ktoré by Vám umožnili aktiváciu prémiovej verzie, už vypršali.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "Pri pokuse o obnovu nákupu nastala chyba.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "Nákup bol obnovený! Prémiová verzia AdGuard pre iOS bola aktivovaná.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "Nedajú sa obnoviť žiadne nákupy";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "Nákup bol úspešne dokončený! Prémiová verzia programu AdGuard pre iOS bola aktivovaná.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "Počas spracovania nákupu sa vyskytla chyba.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "Vlastný";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "Zapnutých filtrov: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "Filtre boli aktualizované: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "Sem zadajte svoje vlastné pravidlá<br>Prečítajte si túto  <a href=\"%@\">poznámku o syntaxe pravidiel</a>.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "Sem zadajte domény, ktoré AdGuard nemá filtrovať. Tento zoznam má prednosť pred ostatnými nastaveniami.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "Sem zadajte názvy domén. AdGuard zapne filtráciu len na týchto webových stránkach v Safari";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "Sem zadajte mená domén oddelené zalomením riadkov. AdGuard povolí všetky pripojenia k týmto doménam.";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "Tento zoznam blokovaní podporuje <a href=\"%@\">DNS AdGuard syntax</a>. Sem zadajte pravidlá oddelené zalomením riadkov. AdGuard zablokuje všetky pripojenia k doménam, ktoré zodpovedajú týmto pravidlám.";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "Aktualizácia...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "Pridať nové pravidlo";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "Pridať doménu";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "Meno Vašej Wi-Fi";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "Pravidlo:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "Doména:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Meno:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "Správa o chybe sa nedá odoslať, lebo pravdepodobne na Vašom zariadení nie je nastavený žiaden e-mail.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "Chyba aktualizácie filtra";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "Neboli nájdené žiadne aktualizácie";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "Počet aktualizovaných filtrov: %lu ";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "Verzia %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "Delený tunel, kompatibilný s aplikáciami \"Personal VPN”";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Plný tunel, nekompatibilný s inými VPN aplikáciami";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Plný tunel (bez ikony VPN), nekompatibilný s inými VPN aplikáciami, menej stabilný";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "Natívna";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "Zapnutých %1$d z %2$d";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "Štandardný";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "Naozaj sa chcete odhlásiť?";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "Vyskytol sa problém s konfiguráciou VPN, kontaktujte náš tím podpory.";
+
+/* login error message */
+"login_error_message" = "Počas prihlasovania sa vyskytla chyba";
+
+/* purchase secription format */
+"purchase_description_format" = "Podmienky predplatného AdGuard:<br><br>• Platba bude účtovaná na Váš účet iTunes pri potvrdení nákupu.<br><br>• Predplatné sa automaticky obnoví, pokiaľ nevypnete automatické obnovenie najmenej 24 hodín pred koncom aktuálneho obdobia.<br><br>• Poplatok za obnovenie predplatného bude účtovaný do 24 hodín pred koncom aktuálneho obdobia.<br><br>Vaše predplatné je možné spravovať a Vaše automatické obnovenie môže byť vypnuté v nastaveniach účtu iTunes po zakúpení predplatného.<br><br>AdGuard<a href=%2$@>Zmluva EULA</a> a <a href=%1$@>Zásady ochrany osobných údajov</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "<a href=%2$@>Zmluva EULA</a> a <a href=%1$@>Zásady ochrany osobných údajov</a> aplikácie AdGuard";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "Ok";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "Pravidlá ochrany súkromia";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "Bude vytvorená VPN";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "Pre vlastné nastavenia DNS sa vyžaduje VPN. Vytvorená VPN je lokálna, čo znamená, že Vaša komunikácia nebude smerovaná cez žiadne servery.\nPri používaní VPN profilu nezhromažďujeme žiadne údaje.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "Čakajte prosím…";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "Téma";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "Iné";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6 blokovačov obsahu, každý až s 50 000 pravidlami";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6 blokovačov obsahu, každý až so 150 000 pravidlami a pokročilá ochrana";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "Filtre:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "Pokročilá ochrana";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "Blokovače obsahu";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "Všeobecné";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "Súkromie";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "Sociálne siete";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "Iné";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "Vlastné";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "Bezpečnosť";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "Najskôr musíte zapnúť VPN";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "Vynulovať štatistiku";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "Všetky štatistiky budú vynulované!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "Vynulovať";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "Vymazať";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "Odstrániť VPN profil";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "Naozaj chcete vymazať VPN profil a vypnúť DNS ochranu?";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "Vyskytla sa chyba";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "Pri odstraňovaní VPN profilu sa vyskytla chyba";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "Bolo použitých %@ pravidiel";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Vypnuté v nastaveniach Safari";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "Vypnuté v nastaveniach ochrany";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Načítava sa do Safari...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "Dosiahli ste limit %1$@ pravidiel. Aplikácia nemusí pracovať správne. Zakážte ďalšie pravidlá. Momentálne sa používa %2$@ z %3$@ definovaných pravidiel; %4$@ pravidiel je vypnutých.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "Filtre neboli aktualizované";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "Táto licencia bola aktivovaná na maximálnom počte zariadení.\nLicenciu môžete odhlásiť z nepoužívaných zariadení vo svojom osobnom účte na webovej stránke: adguard.com";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "Predtým, ako budete môcť použiť toto rozšírenie akcie, musí %1$@ vykonať počiatočnú konfiguráciu. Spustite hlavnú aplikáciu %2$@, aby ste to mohli urobiť.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "Blokovač obsahu je vypnutý. To znamená, že reklamy nebudú filtrované bez ohľadu na nastavenia AdGuard. Ak chcete spustiť filtráciu, zapnite blokovanie obsahu AdGuard v nastaveniach Safari.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "Meno hostiteľa sa nezískalo. Pravdepodobne stránka zatiaľ nebola načítaná.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "Bezpečnostná politika tejto webovej stránky neumožňuje spustenie nástroja AdGuard Assistant.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "Počas inicializácie rozšírenia Safari sa vyskytla neočakávaná chyba. Ak sa to stane znova, obráťte sa na podporu služby AdGuard.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "Varovanie";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "Prekročili ste maximálny počet filtračných pravidiel.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "Zapnuté";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "Vypnuté";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "Domovská stránka: ";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "Vymazať filter";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "Naozaj chcete vymazať tento filter?";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "Verzia %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009 — %@ AdGuard Software Ltd.\nVšetky práva vyhradené. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "Prihlásenie";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "Odhlásenie";
+
+/* (AboutViewController) Login title */
+"common_license" = "Licencia";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "Nesprávna e-mail adresa alebo heslo";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "Účet je zablokovaný";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "Účet je dočasne uzamknutý";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "Neplatný 2FA token";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Výnimky Wi-Fi";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "DNS ochrana nebude fungovať pre nižšie uvedené siete Wi-Fi";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "Pridať výnimku";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "Filtrovať mobilné dáta";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Filtrovať Wi-Fi";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "DNS ochrana počas mobilného pripojenia";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "DNS ochrana počas Wi-Fi pripojenia";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "Zoznam povolení";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "Zoznam povolení";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "Zoznam blokovaní";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Používateľské pravidlá Safari";
+
+/* (ListOfRulesModel) title for export */
+"export" = "Export";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "Otvoriť editor";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Pridanie pravidiel pre používateľov Safari";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "Pridanie vlastných pravidiel do zoznamu povolených";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "Pridanie vlastných pravidiel obráteného povoleného zoznamu";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "Pridanie vlastných pravidiel DNS do zoznamu povolených";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "Pridanie vlastných pravidiel DNS do zoznamu zakázaných";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "Vymazať";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "Uložiť";
+
+/* (ListOfRulesModel) title for import */
+"import" = "Import";
+
+/* "Disabled" title */
+"disabled" = "Vypnuté";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "Odstrániť zo zoznamu povolení";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "Odstrániť zo zoznamu blokovaní";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "Pridať do zoznamu povolení";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "Pridať do zoznamu blokovaní";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "Povoliť blokovanie podvodných stránok a ďalších nebezpečných domén. K dispozícii pre prémiových používateľov";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "Umožňuje pridávať filtre tretích strán. K dispozícii pre prémiových používateľov";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "Prehrávače zvuku a videa";
+
+/*(LogCategory) comments category*/
+"comments" = "Komentáre";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "Interakcia so zákazníkmi";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "Pornvertising";
+
+/*(LogCategory) advertising category*/
+"advertising" = "Reklama";
+
+/*(LogCategory) essential category*/
+"essential" = "Nevyhnutné";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "Analýza stránok";
+
+/*(LogCategory) social media category*/
+"social_media" = "Sociálne médiá";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "Rôzne";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "Mobilná analýza";
+
+/*(LogCategory) hosting category*/
+"hosting" = "Hosting";
+
+/*(LogCategory) unknown category*/
+"unknown" = "Neznáme";
+
+/*(LogCategory) extensions category*/
+"extensions" = "Rozšírenia";
+
+/*(ListOfRules) Select title */
+"common_select" = "Vybrať";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "Upraviť";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "Vymazať";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "Vybrať všetko";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "Pridať doménu";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "Pridať nové pravidlo";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "Pridať filter";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "Zoznamy filtrov, ktoré odstraňujú reklamy";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "Zoznamy filtrov, ktoré zabraňujú sledovaniu";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "Zoznam filtrov, ktoré skrývajú widgety sociálnych médií (tlačidlá \"Like\" atď.)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "Zoznamy filtrov, ktoré blokujú nepríjemné prvky na webových stránkach. Definícia pojmu \"otravný\" môže byť subjektívna a závisí od autora zoznamu";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "Zoznamy filtrov, ktoré blokujú známe online hrozby";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "Rôzne zoznamy filtrov na rôzne účely";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "Zoznamy filtrov zamerané na webové stránky v konkrétnych jazykoch";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "Zoznamy filtrov, ktoré pridávate ručne";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "Obnovia sa všetky nastavenia vrátane používateľských pravidiel, ochrany proti sledovaniu, rozhrania a autorizačných nastavení. Túto operáciu nie je možné vrátiť späť. Obnoviť nastavenia?";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "Vynulovať denník aktivity";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "Všetky záznamy o aktivite budú vymazané!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 hodín";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "Dnes";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 dní";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 dní";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "Celé obdobie";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "Blokovače obsahu sa aktualizujú ...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "Načítavajú sa filtre ...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "Pravidlá sa konvertujú ...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "Nový vlastný filter";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "Nový DNS filter";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "Niečo sa pokazilo alebo je formát vlastného súboru filtra nesprávny";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "Upraviť vlastný filter";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "Pridať";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "Ochrana je vypnutá";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "Ochrana je zapnutá";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "Safari a DNS ochrana je zapnutá";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "Safari ochrana je zapnutá";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "Safari a DNS ochrana je vypnutá";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "DNS ochrana";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d dopytov, %2$d blokovaných";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "Tieto informácie boli získané zo služby WhoTrackMe.com";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "Viac";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "Pokúsili ste sa pridať duplicitný filter. Tento filter je už na zozname.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "Je zapnutých %@ pravidiel";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "Je zapnutých príliš veľa pravidiel: %@. Niektoré z nich budú vypnuté";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "Pre správnu prácu vypnite niektoré filtre";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "Niektoré reklamy sa môžu zobraziť";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "Otvorte AdGuard, aby ste aktualizovali svoje filtre a blokovali novšie reklamy";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "Otvorte AdGuard Pro, aby ste aktualizovali svoje filtre a blokovali novšie reklamy";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "Filtre";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "Zablokované";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "Spracované";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "Šifrované";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "Povolené";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "pridané do zoznamu povolení";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "pridané do zoznamu blokovaní";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "odstránené zo zoznamu povolení";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "odstránené zo zoznamu blokovaní";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "Otvorte <b>Nastavenia</b>.";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "Otvorte <b>Nastavenia</b>.";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "Ťuknite na <b>Safari</b> a vyberte položku ponuky <b>\"Blokovače obsahu\"</b>";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "Prejdite na <b>Safari > Rozšírenia</b>.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "Prejdite na <b>Aplikácie > Safari > Rozšírenia</b>.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>Zapnúť</b> všetky AdGuard rozšírenia.";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "Nastavte všetky prepínače AdGuard na <b>zapnuté</b>. Ste pripravení vyraziť!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "Pre <b>rozšírenú</b> ochranu otvorte Safari, ťuknite na ikonu a ľavej strane poľa URL adresy,<br><br> %@ <br><br>potom ťuknite na <b>položku Spravovať rozšírenia</b> a zapnite prepínač <b>AdGuard</b>.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "Zablokovať dopyt";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "Zaradiť dopyt do bielej listiny";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "Videonávod";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "Zadali ste neplatný upstream";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "Zadali ste neplatnú IP adresu";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "Neplatný DNS protokol";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ zatiaľ nie je podporovaný systémom iOS. Skúste pridať rôzne upstream.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "Pokúsili ste sa pridať duplicitný DNS server. Server so zadaným odchádzajúcim pripojením je už v zozname";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "Uložiť a zvoliť";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "Uložiť";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "Zrušiť";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "Vymazať";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "Pridať vlastný DNS server";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "Upraviť vlastný DNS server";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "Systémový zoznam blokovaní";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "Systémový zoznam povolení";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "Podrobnosti";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "Všeobecné";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "Filtrácia";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "Kategória";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "Meno";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "Webová stránka";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "Doména";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "Server";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "Stav";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "Čas";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "Veľkosť";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "Uplynuté";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "Typ";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "Stav DNS";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNS Upstream";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS odpoveď";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "Zhodný filter";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "Zhodné pravidlo";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "Pôvodná odpoveď";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "Prázdna";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "Nepodarilo sa odoslať hlásenie o chybe, skúste to znova";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "Vaše hlásenie chyby bolo úspešne odoslané!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "Súhlasím s AdGuard dokumentami <a href=%2$@>Zmluva EULA</a> and <a href=%1$@>Zásady ochrany osobných údajov</a>.";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "Dopyty";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "Zakaždým, keď navštívite webovú stránku, pošle sa dopyt. Webové stránky môžu odosielať skryté dopyty a umožniť tak únik osobných údajov. Je užitočné poznať celkový počet takýchto dopytov pre uvedomenie si rozsahu tohto problému.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "Zablokované dopyty";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard filtruje väčšinu DNS dopytov Vášho telefónu, blokuje sledovanie a nebezpečné\n\nTu je celkový počet dopytov zablokovaných programom AdGuard za zvolené časové obdobie";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "Šifrované dopyty";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "Počet šifrovaných DNS dopytov. Na šifrovanie DNS komunikácie musíte použiť šifrovaný DNS server.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "Priemerný čas";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "Priemerný čas potrebný na spracovanie DNS dopytu. Čím rýchlejší DNS server používate, tým nižšia hodnota by to mala byť.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "Ušetrené dáta";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard bráni Vášmu zariadeniu načítať sledovače v aplikácii, čím znižuje spotrebu dát Vášho zariadenia\n\nTu je celkové množstvo dát ušetrených službou AdGuard za vybrané časové obdobie";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "Počet spoločností";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "Toto je počet spoločností, ktorým boli dopyty zaslané.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "Všetky dopyty";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "Len zablokované";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "Len povolené";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "Žiadne";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "Aktivita";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d dopytov";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d zablokované";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "Zapnite %@ vo Vašich DNS nastaveniach";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "Ak chcete povoliť natívne DNS, musíte otvoriť <b>Nastavenia systému</b>, prejsť na <b>Všeobecné > VPN a sieť > DNS</b> a tam zvoliť <b>%@</b>.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "Ak chcete povoliť natívny systém DNS, vyberte <b>%@</b> v <b>Nastavenia systému > Všeobecné > Správa VPN a zariadení > DNS</b>.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "Odporúčame vypnúť Asistenta pripojenia v časti <b>Nastavenia systému → Wi-Fi → Asistent pripojenia</b>";
+"connectivity_assist_warning_badge_description" = "Odporúčame vypnúť Asistenta pripojenia v časti <b>Nastavenia systému → Wi-Fi → Asistent pripojenia</b>";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "Povedzte nám, či ste spokojný s blokovaním reklám";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "Uistite sa, že používate <b>prehliadač Safari.</b> <br> V súčasnosti je technicky nemožné blokovať obsah v iných prehliadačoch.<br> Pokračujte na nastavenia ochrany Safari a povoľte všetky potrebné zoznamy filtrov.<br> Reštartujte aplikáciu Safari: ukončite ju a znova otvorte.";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "Verzia";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "Aktualizované";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "Počet pravidiel";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "Webová stránka";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "URL adresa odberu";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "Snažíte sa pridať pravidlo, ktoré už je v zozname";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "Spracovávam...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "Chvíľa trpezlivosti...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "bola odstránená zo <u style=color:%@>zoznamu povolených</u>";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "bol pridaný do <u style=color:%@>zoznamu povolených</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "má nové blokovacie pravidlo v <u style=color:%@>pravidlách používateľa</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "nemá žiadne ďalšie pravidlá pre používateľov";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "Pokročilá ochrana";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "Bezpečnostné filtre ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS ochrana";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "Vlastné filtre";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "Vylepšené metódy blokovania zložitých reklám, napríklad reklám YouTube v prehliadači Safari";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "Blokovanie krádeží identity, malvéru a podozrivého obsahu";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "Blokujte sledovače v aplikácii, ktoré potichu zhromažďujú údaje o vás";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "Používajte filtre tretích strán alebo si vytvorte vlastné";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "Hlavná stránka";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "Stránka ochrany";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "Stránka aktivity";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "Stránka nastavení";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Ochrana Safari zapnutá";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Ochrana Safari vypnutá";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS ochrana zapnutá";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS ochrana vypnutá";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "Aktualizovať filtre";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "Počet dopytov";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "Počet šifrovaných DNS dopytov";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "Priemerný čas na spracovanie DNS dopytu";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "Hľadať";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "Zapnúť DNS ochranu";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "Vybrať typ Vášho predplatného";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "Sem zadajte svoju E-mail adresu";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "Sem zadajte svoje heslo";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "Pridať vlastný filter pre blokovanie obsahu: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "Pridať vlastný DNS filter: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "Zapnúť filter: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "Vypnúť filter: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "Neúspešne";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "Vybrať DNS server: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "Aktivovať prémiové funkcie licenčným kľúčom %@";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "Pridať používateľské pravidlá";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "Pridať DNS používateľské pravidlá";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "Vypnúť Prehrávač AdGuard";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>UPOZORNENIE!</b> Zapnutie týchto funkcií môže prerušiť internetové pripojenie alebo narušiť Vašu bezpečnosť a ochranu súkromia.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "Máte záujem o nové super funkcie AdGuard? Vyskúšajte náš <a href=\"%@\">beta kanál.</a>";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "Zoznam štandardných DNS serverov, ktoré sa majú použiť na rozlíšenie názvov DOH/DOT hostiteľov (ak existujú)";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "Záložný DNS prekladač, ktorý sa použije, keď nakonfigurovaný server nie je k dispozícii. Prázdny reťazec znamená použitie systémového DNS ako záložného riešenia. Reťazec \"none“ znamená žiadne záložné riešenie.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Bootstrap servery";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "Bootstrap IP adresa";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Adresa upstream";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Záložné servery";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "Pridať vlastnú IP adresu";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IP adresa";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "Odpovedať s manuálne nastavenou IP adresou";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "Filtre";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNS filtre";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "Táto voľba je nekompatibilná s natívnym režimom DNS";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "K Vášmu Setapp účtu ste pripojili maximálny počet zariadení.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "Vedeli ste, že služba YouTube zmenila svoje algoritmy, aby Vám zobrazovala viac reklám?<br><br>Teraz, aby ste ich mohli zablokovať, musíte:<br><br>1. Otvorte<a href=\"%@\">Safari</a>.<br><br>2. Otvorte stránku youtube.com.<br><br>3. Kliknite na tlačidlo %@ Zdieľať.<br><br>4. Kliknite na „Blokovať reklamy na YouTube (pomocou AdGuard)“.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "Vedeli ste, že služba YouTube zmenila svoje algoritmy, aby Vám zobrazovala viac reklám?<br><br>Teraz, aby ste ich mohli zablokovať, musíte:<br><br>1. Otvorte stránku <a href=\"%@\">youtube.com</a> v prehliadači Safari.<br><br>2. Kliknite na tlačidlo %@ Zdieľať.<br><br>3. Kliknite na možnosť „Blokovať reklamy na YouTube (pomocou AdGuard)“.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "Hotovo! Teraz môžete sledovať YouTube bez reklám.\n\nKeď je rozšírenie povolené, vedľa loga YouTube sa zobrazí nápis „s AdGuard“.<br><br><b>Ak stránku znova načítate, budete musieť zopakovať kroky 3 a 4.</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "Hotovo! Teraz môžete sledovať YouTube bez reklám.\n\nKeď je rozšírenie povolené, vedľa loga YouTube sa zobrazí nápis „s AdGuard“.<br><br><b>Ak stránku znova načítate, budete musieť zopakovať kroky 2 a 3.</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "YouTube je teraz bez reklám! Toto rozšírenie budete musieť znova spustiť pri každom opätovnom načítaní stránky.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "Toto rozšírenie pracuje len na YouTube.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "Rozšírenie už bolo spustené";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "Pri odstraňovaní reklám YouTube sa vyskytla neznáma chyba";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "Toto rozšírenie je zastarané, ale v ponuke aA je k dispozícii nové rozšírenie AdGuard Web Safari. Ak chcete začať používať nové rozšírenie, otvorte ponuku aA, kliknite na položku Spravovať rozšírenia a zapnite prepínač AdGuard.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "Pre iOS 15 je k dispozícii nová verzia tohto rozšírenia. Má viac možností a vylepšené používateľské rozhranie. Nezabudnite aktualizovať!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "Predvolený interval";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "Každú hodinu";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "Každé 3 hodiny";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "Každých 12 hodín";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "Každých 24 hodín";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "Interval obnovovania aplikácie na pozadí";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "Pridať vlastný DNS server";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNS server";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "Šifrovaním DNS komunikácie môžete zlepšiť svoje súkromie online. Vyberte si jedného z odporúčaných poskytovateľov DNS.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "Server";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "Webová stránka";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "Neplatná URL adresa";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "Uveďte, prosím, odkaz na YouTube";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "Chyba filtrácie";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "Kompilácia zoznamu blokovaní zlyhala";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "Chyba používateľského skriptu";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "Tvorba používateľského skriptu zlahala";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "Prehrávač AdGuard je vypnutý";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "Zdieľanie videa s AdGuard nie je k dispozícii";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "Nebola poskytnutá URL adresa";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "Zdieľajte YouTube videá s AdGuard pre ich prezeranie bez reklám";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "Neplatná URL adresa";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "Zdieľajte YouTube videá s AdGuard pre ich prezeranie bez reklám";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "Interná chyba";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "Zdieľanie odkazu s AdGuardom zlyhalo";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "Neznáma chyba";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "Niečo sa pokazilo";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "Blokovače obsahu AdGuard sú v nastaveniach Safari zakázané. Povoľte ich, aby sme mohli blokovať reklamy a sledovače.";

@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "Dogodila se neočekivana greška. Molimo vas da kontaktirate tim podrške.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "Ne mogu da pretvorim filtere. Dogodila se neočekivana greška. Molimo vas da kontaktirate tim podrške.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "Ne mogu da pokrenem u konvertor JSON format.";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "Otkaži";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "Ne mogu da pretvorim pravilo filtera. Tekst pravila je nevažeći.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "Ne mogu da dodam ova korisnička pravila za Safari";
+
+/* Alert title. On error. */
+"common_error_title" = "Greška";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "Nešto je pošlo naopako";
+
+/* Unknown error desription */
+"unknown_error_description" = "Molimo vas da ovu grešku prijavite podršci.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "Filteri ne mogu da se učitaju u Safari, tako da vaša pravila nisu primenjena.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "Filteri ne mogu da budu učitani u Safari. Pokušajte da očistite vaša pravila ili belu listu, ili promenite skup korišćenih filtera.";
+
+/* NO Button caption in alert */
+"common_action_no" = "Ne";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "Bela lista je okrenuta";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "Primenjivanje promena...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ ms";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ s";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@M";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@K";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100M";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10K";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ KB";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ MB";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ GB";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "Domaći DNS radi";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "Domaći DNS ne radi";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "Korisnička pravila";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "Ovde unesite vaša pravila, odvojena novim redovima";
+
+/* YES Button caption in alert */
+"common_action_yes" = "Da";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "Zaštita je uključena";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "Neki blokatori sadržaja su isključeni";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "Zaštita je isključena";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "Isprobati besplatno\n7 dana besplatno, zatim %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/mesečno";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/godišnje";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "Oporavi kupovinu";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "Mesečno";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "Godišnje";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "Doživotno";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "Idi na moj nalog";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "Izbriši moj nalog";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "Bićete preusmereni na podešavanja vašeg AdGuard naloga da potvrdite brisanje<br><br>Nakon što obrišete nalog, nećete moći ponovo da se prijavite koristeći vašu email adresu";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "Kupi";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "Planovi pretplate nisu dostupni. Proverite vašu Internet vezu i pokušajte ponovo.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Crni petak 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "50% popusta na prvu godinu! Za godišnje pretplate";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Pretplati se";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, zatim %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ besplatno";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ za %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ po %@ za %d perioda";
+
+/* (LoginController) lost password button title */
+"lost_password" = "Izgubili ste lozinku?";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "Korisnik sa ovom adresom elektronske pošte nije pronađen. molimo vas da se najpre upišete na %@.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "Koristi AdGuard nalog";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Nastavi sa Apple-om";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Nastavi sa Google-om";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Nastavi sa Facebook-om";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "Vaš premium nalog je istekao";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "Pažnja";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "Uspešno ste se prijavili na svoj AdGuard nalog, ali u njemu nema licenci koje vam dozvoljavaju da aktivirate premium verziju.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "Uspešno ste se prijavili u vaš AdGuard nalog! Vaša premium licenca je uspešno aktivirana.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "Uspešno ste se prijavili u svoj AdGuard nalog, ali licenčni ključevi za aktivaciju premium naloga su istekli.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "Dogodila se greška prilikom pokušaja oporavka kupovine.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "Kupovina je oporavljena! Premium verzija AdGuard-a za iOS je aktivirana.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "Nema kupovina koje se mogu oporaviti";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "Kupovina je uspešno dovršena! Premium verzija AdGuard-a za iOS je aktivirana.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "Dogodila se greška prilikom obrade vaše kupovine.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "Prilagođeno";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "Uključeni filteri: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "Ažurirano filtera: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "Ovde možete dodati vaša pravila<br>Pročitajte ovu <a href=\"%@\">napomenu o sintaksi pravila</a>.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "Ovde unesite imena domena. AdGuard će isključiti filtriranje u Safariju za ove sajtove.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "Ovde unesite domen. AdGuard će uključiti filtriranje u Safariju samo za te sajtove.";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "Ovde unesite domene. AdGuard neće blokirati te domene";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "Ovde unesite domene. AdGuard će sprečiti sve aplikacije i preglednike da učitaju te domene. Ova crna lista podržava <a href=\"%@\">AdGuard's DNS sintaksu</a>";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "Ažuriram...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "Dodaj pravilo";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "Dodaj domen";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "Vaše Wi-Fi ime";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "Pravilo:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "Domen:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Vaše Wi-Fi ime:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "Ne mogu da pošaljem izveštaj o grešci jer nemate podešen nijedan email nalog.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "Greška prilikom ažuriranja filtera";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "Ažuriranja nisu pronađena.";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "Filteri su ažurirani: %lu ";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "verzija %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "Split-Tunnel, kompatibilan sa “ličnim VPN” aplikacijama";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Full-Tunnel, nekompatibilan sa drugim VPN aplikacijama";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Full-Tunnel (bez VPN ikonice), nekompatibilan sa drugim VPN aplikacijama, manje stabilno";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "Domaće";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "Uključeno %1$d od %2$d";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "Uobičajeno";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "Jeste li sigurni da želite da se odjavite?";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "Došlo je do problema sa VPN konfiguracijom. Kontaktirajte naš tim podrške.";
+
+/* login error message */
+"login_error_message" = "Došlo je do greške prilikom prijavljivanja";
+
+/* purchase secription format */
+"purchase_description_format" = "O AdGuard pretplati:<br><br>• Naplata će biti izvršena preko vašeg iTunes naloga nnakon potvrde kupovine.<br>• Pretplata će se automatski obnavljati, ali ukoliko je automatska obnova isključena najmanje 24 časa pre isteka trenutnog perioda onda se neće obnoviti.<br>• Obnova pretplate će biti izvršena 24-časa pre isteka trenutnog perioda. Vašom pretplatom kao i automatskom obnovom možete upravljati na vašem iTunes nalogu nakon kupovine pretplate.<br><br><a href=%1$@>Politika privatnosti</a> <br><br><a href=%2$@>Uslovi korišćenja</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "<a href=%1$@>Politika privatnosti</a> <br><br><a href=%2$@>Uslovi korišćenja</a>";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "U redu";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "Politika privatnosti";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "VPN će biti napravljen";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "VPN je obavezan kako biste podesili prilagođeni DNS. Napravljeni VPN je lokalni, što znači da vaš saobraćaj neće biti preusmeren kroz druge servere.\nMi ne prikupljamo nikakve podatke kada koristite ovaj VPN profil.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "Molim sačekajte...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "Tema";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "Ostalo";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6 blokatora sadržaja, svaki sa po do 50,000 pravila";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6 blokatora sadržaja, svaki sa po do 150,000 pravila, plus napredna zaštita";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "Filter:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "Napredna zaštita";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "Blokatori sadržaja";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "Opšta";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "Privatnost";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "Društvene mreže";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "Ostalo";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "Prilagođeno";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "Bezbednost";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "Potrebno je da najpre omogućite VPN";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "Resetuj statistiku";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "Sva statistika će biti obrisana!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "Resetuj";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "Izbriši";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "Ukloni VPn profil";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "Jeste li sigurni da želite da uklonite vaš VPN profil i isključite DNS zaštitu?";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "Došlo je do greške";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "Nešto je pošlo naopako dok smo brisali vaš VPN profil";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "%@ pravila se koristi";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Isključi u postavkama Safarija";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "Isključeno u postavkama zaštite";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Učitavam u Safari...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "Ograničenje od %1$@ pravila je dosegnuto. Aplikacija možda neće ispravno raditi. Molimo vas da isključite dodatna pravila. Trenutno %2$@ od %3$@ pravila se koristi; %4$@ pravila je isključeno.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "Filteri nisu ažurirani";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "Ova licenca je aktivirana na maksimalnom broju uređaja";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "Pre nego što budete mogli da koristite ovu radnju proširenja, %1$@ treba da izvrši početno postavljanje. Pokrenite glavnu %2$@ aplikaciju i dopustite joj da uradi to.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "Imajte na umu da je blokator sadržaja isključen. To znači da reklame neće biti filtrirane bez obzira na AdGuard postavke. Molimo vas da uključite AdGuard blokator sadržaja u postavkama Safarija kako bi filtriranje započelo.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "Ime hosta nije dobijeno. Verovatno stranica još uvek nije učitana.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "Bezbednosna politika ovog sajta ne dozvoljava pokretanje AdGuard pomoćnika.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "Dogodila se neočekivana greška prilikom pokretanja proširenja za Safari.. Molimo vas da kontaktirate AdGuard podršku ako se ovo ponovi.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "Upozorenje";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "Dostigli ste najveći broj dozvoljenih pravila.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "Uključeno";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "Isključeno";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "Početna stranica:";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "Izbriši filter";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "Jeste li sigurni da želite da izbrišete ovaj filter?";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "Verzija %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009–%@. Adguard Software Ltd.\nSva prava zadržana";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "Prijavi se";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "Odjavi se";
+
+/* (AboutViewController) Login title */
+"common_license" = "Licenca";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "Netačna adresa elektronske pošte ili lozinka";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "Nalog je blokiran";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "Nalog je privremeno zaključan";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "Netačan 2FA token";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Wi-Fi izuzeci";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "Zaštita sistema neće raditi na Wi-Fi mrežama koje su izlistane ispod";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "Dodaj izuzetak";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "Filtriraj mobilne podatke";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Filtriraj Wi-Fi";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "Zaštita sistema na mobilnim podacima";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "Sistemska zaštita na Wi-Fi";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "Lista dozvoljenih";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "Bela lista";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "Crna lista";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Safari korisnička pravila";
+
+/* (ListOfRulesModel) title for export */
+"export" = "Izvezi";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "Otvori korisnički filter";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Dodaj Safari korisnička pravila";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "Dodaj korisnička pravila na listu dozvoljenih";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "Dodaj korisnička pravila na listu dozvoljenih";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "Dodaj korisnička pravila na listu DNS dozvoljenih";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "Dodaj korisnička pravila na listu DNS blokiranih pravila";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "Očisti";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "Sačuvaj";
+
+/* (ListOfRulesModel) title for import */
+"import" = "Uvezi";
+
+/* "Disabled" title */
+"disabled" = "Isključeno";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "Ukloni sa bele liste";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "Ukloni sa crne liste";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "Dodaj na belu listu";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "Dodaj na crnu listu";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "Dozvoli blokiranje fišing sajtova i drugih opasnih domena. Dostupno za Premium korisnike";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "Dozvoljava dodavanje filtera trećih strana. Dostupno za premium korisnike";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "Audio i video plejeri";
+
+/*(LogCategory) comments category*/
+"comments" = "Komentari";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "Korisnička interakcija";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "Pornvertising";
+
+/*(LogCategory) advertising category*/
+"advertising" = "Oglašavanje";
+
+/*(LogCategory) essential category*/
+"essential" = "Neophodno";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "Analitika sajta";
+
+/*(LogCategory) social media category*/
+"social_media" = "Društvene mreže";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "Razno";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "Mobilna analitika";
+
+/*(LogCategory) hosting category*/
+"hosting" = "Hosting";
+
+/*(LogCategory) unknown category*/
+"unknown" = "Nepoznato";
+
+/*(LogCategory) extensions category*/
+"extensions" = "Proširenja";
+
+/*(ListOfRules) Select title */
+"common_select" = "Izaberi";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "Izmeni";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "Izbriši";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "Izaberi sve";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "Dodaj domen";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "Dodaj novo pravilo";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "Dodaj filter";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "Filtriraj listu koja uklanja reklame";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "Filter liste koje sprečavaju praćenje";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "Filter liste koje skrivaju vidžete društvenih mreža (“Sviđa mi se” dugmiće i tako to)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "Filter liste koje blokiraju iritirajuće elemente na veb stranicama. Definicija “iritirajućeg” može biti subjektivna i zavisi od autora liste";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "Filter liste koje blokiraju poznate pretnje na mreži";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "Razne filter liste za različite svrhe";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "Filter liste koje ciljaju sajtove na određenim jezicima";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "Filter liste koje ste ručno dodali";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "Sve postavke, uključujući korisnička pravila, sistemsku zaštitu, okruženje i postavke autorizacije, biće vraćene na podrazumevane vrednosti. Ova radnja se ne može opozvati. Želite li da nastavite?";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "Resetuj dnevnik aktivnosti";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "Svi zapisi sa aktivnostima će biti izbrisani!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 časa";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "Danas";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 dana";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 dana";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "Sve vreme";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "Blokatori sadržaja se ažuriraju...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "Učitavanje filtera...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "Pravila se pretvaraju...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "Novi korisnički filter";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "Novi DNS filter";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "Nešto je pošlo naopako, ili je format datoteke sa korisničkim filtriranjem pogrešan";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "Izmeni prilagođeni filter";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "Dodaj";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "Zaštita je isključena";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "Zaštita je uključena";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "Safari i sistemska zaštita";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "Safari blokiranje sadržaja";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "Svi podprogrami zaštite su isključeni";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "Sistemska zaštita";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d zahteva, %2$d blokirano";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "Ove informacije su učitane sa usluge WhoTrackMe.com";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "Više";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "Pokušali ste da dodate postojeći filter. Ovaj filter je već na listi.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@ pravila su uključena";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "Previše pravila je uključeno: %@. Neka od njih će biti isključena";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "Isključite neke filtere za ispravan rad";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "Neki oglasi se mogu pojaviti";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "Otvorite AdGuard da ažurirate svoje filtere i blokirate novije oglase";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "Otvorite AdGuard Pro da biste ažurirali svoje filtere i blokirali novije oglase";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "Filteri";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "Blokirano";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "Obrađeno";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "Šifrovano";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "Dozvoljeno";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "dodato na belu listu";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "dodato na crnu listu";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "uklonjeno sa bele liste";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "uklonjeno sa crne liste";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "Otvorite <b>postavke</b>";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "Otvorite <b>postavke</b>";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "Dodirnite <b>Safari</b> i izaberite <b>\"blokatori sadržaja\"</b>";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "Idite na <b>Safari > proširenja</b>.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "Idite na <b>Aplikacije > Safari > Proširenja</b>.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>Uključite sve blokatore sadržaja</b> pa se vratite u našu aplikaciju!";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "Podesite sve AdGuard prekidače na <b>uključeno</b>. Spremni ste za pokret!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "Za <b>Naprednu</b> zaštitu, otvorite Safari, dodirnite ikonicu na levoj strani URL polja,<br><br> %@ <br><br>pa dodirnite <b>Upravljaj proširenjima</b> i uključite <b>AdGuard</b> prekidač.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "Blokiraj zahtev";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "Stavi zahtev na belu listu";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "Video uputstvo";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "Uneli ste nevažeći upstream";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "Uneli ste nevažeću IP adresu";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "Nevažeći DNS protokol";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ još uvek nije podržan od strane iOS-a. Pokušajte da dodate drugi upstream.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "Pokušali ste da dodate dupli DNS server. Server sa tim upstreamoms je već na spisku";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "Sačuvaj i izaberi";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "Sačuvaj";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "Otkaži";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "Izbriši";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "Dodaj korisnički DNS server";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "Izmeni prilagođeni DNS server";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "Crna lista sistema";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "Bela lista sistema";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "Detalji praćenja";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "Opšte";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "Filtriranje";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "Kategorija";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "Ime";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "Sajt";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "Domen";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "Server";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "Status";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "Vreme";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "Veličina";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "Proteklo";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "Vrsta";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "DNS status";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNS upstream";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS odgovor";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "Filter poklapanja";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "Pravilo poklapanja";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "Izvorni odgovor";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "Prazno";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "Slanje izveštaja o grešci nije uspelo. Molimo vas pokušajte kasnije";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "Vaš izveštaj o grešci je uspešno poslat!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "Ako nastavite sa korišćenjem, prihvatate<br /><a href=%2$@>Uslove korišćenja</a> i <a href=%1$@>Politiku privatnosti</a>";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "Zahtevi";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "Svaki put kada posetite sajt, zahtev je poslat. Sajtovi mogu slati skrivene zahteve kroz koje mogu da procure lični podaci. Korisno je znati ukupan broj zahteva kako bi se shvatila širina ovog problema.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "Blokirani zahtevi";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard filtrira većinu DNS zahteva vašeg telefona, blokira praćenje i opasne\n\nEvo ukupnog broja zahteva koje je AdGuard blokirao za izabrani vremenski period";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "Šifrovani zahtevi";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "Broj šifrovanih DNS zahteva. Potrebno je da koristite šifrovani DNS server kako bi vaš DNS saobraćaj bio šifrovan.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "Prosečno vreme";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "Prosečno vreme koje je potrebno za obradu DNS zahteva. Što brži DNS server koristite, ono će biti manje.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "Sačuvani podaci";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard sprečava uređaj da učitava tragače u aplikacijama, smanjujući korišćenje podataka uređaja\n\nEvo ukupne količine podataka koje je AdGuard sačuvao za izabrani vremenski period";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "Broj kompanija";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "Ovo je broj kompanija na koje su zahtevi prosleđeni.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "Svi zahtevi";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "Samo blokirano";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "Samo dozvoljeno";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "Ništa";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "Aktivnost";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d zahteva";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d blokiran";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "Uključite %@ u vašim postavkama DNS-a";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "Da biste koristili domaći DNS, izaberite <b>%@</b> u <b>sistemskim postavkama > Opšte > VPN i mreža > DNS</b>.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "Da biste koristili domaći DNS, izaberite <b>%@</b> u <b>sistemskim postavkama > Opšte > VPN i upravljanje uređajem > DNS</b>.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "Preporučujemo da isključite Connectivity Assist u <b>Sistemska podešavanja → Wi-Fi → Connectivity Assist</b>";
+"connectivity_assist_warning_badge_description" = "Preporučujemo da isključite Connectivity Assist u <b>Sistemska podešavanja → Wi-Fi → Connectivity Assist</b>";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "Recite nam kako ste zadovoljni dosadašnjim blokiranjem reklama";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "Uverite se da koristite <b>Safari preglednik</b>.<br>Trenutno, blokiranje sadržaja u drugim preglednicima tehnički nije moguće.<br> Nastavite do Safari postavki zaštite i uključite sve neophodne liste filtera.<br> Ponovo pokrenite Safari: napustite i otvorite ga ponovo.";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "Verzija";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "Ažurirano";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "Broj pravila";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "Sajt";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "URL do pretplate";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "Pokušavate da dodate pravilo koje je već na spisku";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "Obrađujem...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "Sačekajte trenutak...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "je uklonjeno sa <u style=color:%@>liste dozvoljenih</u>";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "je dodato na <u style=color:%@>liste dozvoljenih</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "ima novo pravilo blokiranja u <u style=color:%@>korisničkim pravilima</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "nema više korisničkih pravila";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "Napredna zaštita";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "Bezbednosni filteri ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS zaštita";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "Prilagođeni filteri";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "Napredni načini za blokiranje kompleksnih reklama, kao što su YouTube reklame u Safariju";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "Blokira fišing, zlonameran softver i sumnjiv sadržaj";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "Blokirajte in-app tragače koji tiho prikupljaju podatke o vama";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "Koristite filtere treće strane ili napravite vaše";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "Glavni ekran";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "Ekran zaštite";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "Ekran aktivnosti";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "Ekran postavki";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Zaštita za Safari je uključena";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Zaštita za Safari je isključena";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS zaštita je uključena";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS zaštita je isključena";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "Ažuriraj filtere";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "Broj zahteva";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "Broj šifrovanih DNS zahteva";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "Prosečno vreme za obradu DNS zahteva";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "Traži";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "Uključi DNS zaštitu";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "Izaberite vrstu pretplate";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "Ovde unesite adresu vaše elektronske pošte";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "Ovde unesite vašu lozinku";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "Dodaj korisnički filter blokiranja: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "Dodaj prilagođeni DNS filter: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "Omogući filter: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "Onemogući filter: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "Neuspelo";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "Izaberi DNS server: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "Aktivirajte premium mogućnosti sa %@ licenčnim ključem";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "Dodaj korisnička pravila";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "Dodaj DNS korisnička pravila";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "Onemogući AdGuard Player";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>UPOZORENJE!</b> Uključivanje ovih funkcija može prekinuti Internet vezu ili kompromitovati vašu bezbednost i privatnost.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "Zanimaju vas nove AdGuard funkcije? Probajte naš <a href=\"%@\">beta kanal</a>.";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "Spisak čistih DNS servera koji će se koristiti za razrešavanje DOH/DOT imena domaćina (ako ih ima)";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "Povratni DNS razrešivač koji će se koristiti kada konfigurisani server nije dostupan. Prazna niska podrazumeva korišćenje sistemskog DNS-a kao zaoštavanja. Niska \"none\" znači da uopšte nema povratka.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Bootstrap serveri";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "Bootstrap IP adresa";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Upstream adresa";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Odstupajući serveri";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "Dodaj prilagođenu adresu";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IP adresa";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "Odgovori sa ručno podešenom IP adresom";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "Filteri";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNS filteri";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "Ova opcija nije kompatibilna sa domaćim DNS načinom rada";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "Povezali ste najveći dozvoljeni broj uređaja na vaš nalog.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "Jeste li znali da je YouTube promenio svoje algoritme kako bi vam prikazivao više reklama?<br><br>Sada, kako biste ih blokirali:<br><br>1. Otvorite <a href=\"%@\">Safari</a>.<br><br>2. Otvorite youtube.com.<br><br>3. Dodirnite %@ podeli.<br><br> 4. Dodirnite \"Blokiraj YouTube reklame (sa AdGuard-om)\".";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "Jeste li znali da je YouTube promenio svoje algoritme kako bi vam prikazivao više reklama?<br><br>Sada, kako biste ih blokirali:<br><br>1. Otvorite <a href=\"%@\">Safari</a>.<br><br>2. Otvorite youtube.com.<br><br>3. Dodirnite %@ podeli.<br><br> 4. Dodirnite \"Blokiraj YouTube reklame (sa AdGuard-om)\".";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "Gotovo! Sada možete gledati YouTube bez reklama.\n\nKada je proširenje omogućeno, sličica “sa AdGuard-om” je prikazana pored YouTube logoa.<br><br><b>Ako osvežite stranicu, potrebno je da ponovite treći i četvrti korak.</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "Gotovo! Sada možete gledati YouTube bez reklama.\n\nKada je proširenje omogućeno, sličica “sa AdGuard-om” je prikazana pored YouTube logoa.<br><br><b>Ako osvežite stranicu, potrebno je da ponovite treći i četvrti korak.</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "Youtube je sada bez reklama! Ppotrebno je da svaki put pokrenete ovo proširenje kada osvežite stranicu.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "Ovo proširenje radi samo za Youtube.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "Proširenje je već izvršeno";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "Dogodila se nepoznata greška prilikom uklanjanja Youtube reklama";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "Ovo proširenje radnje je zastarelo ali je novo AdGuard veb Safari proširenje dostupno u aA meniju. Za početak korišćenja novog proširenja, otvorite aA meni, dodirnite Upravljaj proširenjima i uključite AdGuard prekidač.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "Nova verzija ovog proširenja je dostupna za iOS 15. Ima više mogućnosti i unapređeno okruženje. Ne zaboravite da ažurirate!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "Podrazumevani period";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "Svaki sat";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "Svaka 3 sata";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "Svakih 12 sati";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "Svaka 24 sata";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "Interval pozadinskog osveženja aplikacije";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "Dodaj korisnički DNS server";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNs Server";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "Možete unaprediti vašu privatnost na mreži šifrovanjem DNS saobraćaja. Kako biste ovo uradili, izaberite jednog od preporučenih DNS dobavljača.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "Server";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "Sajt";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "Nevažeći URL";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "Dajte nam link do youtube";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "Greška filtriranja";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "Nemoguće kompajliranje blokliste";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "Userscript greška";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "Nemoguće kreirati userscript";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "AdGuard Player onemogućen";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "Deljenje videa sa AdGuard-om nije dostupno";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "URL nije dat";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "Podelite YouTube video sa AdGuard kako biste gledali bez reklama";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "Nevažeći URL";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "Podelite YouTube video sa AdGuard kako biste gledali bez reklama";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "Unutrašnja greška";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "Ne mogu da podelim link sa AdGuard";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "Nepoznata greška";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "Nešto je pošlo naopako";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuard blokatori sadržaja su onemogućeni u Safari postavkama. Omogućite im da nam dozvole da blokiramo reklame i praćenja.";

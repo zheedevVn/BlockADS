@@ -1,0 +1,64 @@
+name: Build BlockADS IPA
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+env:
+  WORKSPACE: BlockADS.xcworkspace
+  SCHEME: BlockADS
+  APP_NAME: BlockADS
+
+jobs:
+  build-ipa:
+    name: Build Unsigned BlockADS.ipa
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22 and Yarn
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install -g yarn
+
+      - name: Build Web Extension assets
+        run: |
+          if [ -d "BlockADSExtension/SafariWebExtension" ] && [ -f "BlockADSExtension/SafariWebExtension/package.json" ]; then
+            cd BlockADSExtension/SafariWebExtension
+            yarn install --frozen-lockfile || yarn install
+            yarn build || true
+          fi
+
+      - name: Archive BlockADS (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild archive \
+            -workspace "${{ env.WORKSPACE }}" \
+            -scheme "${{ env.SCHEME }}" \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath "build/${{ env.APP_NAME }}.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package BlockADS.ipa
+        run: |
+          mkdir -p build/ipa/Payload
+          APP_PATH=$(find "build/${{ env.APP_NAME }}.xcarchive/Products/Applications" -maxdepth 1 -name "*.app" | head -n 1)
+          cp -R "$APP_PATH" "build/ipa/Payload/${{ env.APP_NAME }}.app"
+          cd build/ipa
+          zip -qry "../${{ env.APP_NAME }}.ipa" Payload
+
+      - name: Upload BlockADS.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BlockADS-IPA
+          path: build/BlockADS.ipa
+          retention-days: 14

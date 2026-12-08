@@ -1,0 +1,104 @@
+/* Class = "UILabel"; text = "Network settings"; ObjectID = "0ZJ-BI-849"; */
+"0ZJ-BI-849.text" = "Configurações de rede";
+
+/* Class = "UITextField"; placeholder = "Name"; ObjectID = "3BA-9g-I6J"; Note = "(Add Custom Filter) url hint"; */
+"3BA-9g-I6J.placeholder" = "Nome";
+
+/* Class = "UILabel"; text = "How to set it up?"; ObjectID = "7H8-Df-Igr"; */
+"7H8-Df-Igr.text" = "Como configurá-lo?";
+
+/* Class = "UILabel"; text = "AdGuard won't block the domains from this list"; ObjectID = "84p-U2-sd8"; */
+"84p-U2-sd8.text" = "O AdGuard não irá bloquear os domínios desta lista";
+
+/* Class = "UILabel"; text = "AdGuard will block the domains from this list"; ObjectID = "AOm-kV-l4z"; */
+"AOm-kV-l4z.text" = "O AdGuard irá bloquear os domínios nesta lista";
+
+/* Class = "UILabel"; text = "Advanced network settings"; ObjectID = "FUx-XP-SzD"; */
+"FUx-XP-SzD.text" = "Configurações avançadas de rede";
+
+/* Class = "UILabel"; text = "DNS server"; ObjectID = "LTC-71-V9S"; */
+"LTC-71-V9S.text" = "Servidor do DNS";
+
+/* Class = "UILabel"; text = "Provided by the OS itself. Inspecting DNS activity won't be possible in this mode.\n\n"; ObjectID = "Mxf-0w-5MP"; */
+"Mxf-0w-5MP.text" = "Fornecido pelo próprio sistema operacional. A inspeção da atividade de DNS não será possível neste modo.\n\n";
+
+/* Class = "UILabel"; text = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests"; ObjectID = "PFY-Cq-NFN"; Note = "No more than 100 symbols"; */
+"PFY-Cq-NFN.text" = "Melhora sua privacidade bloqueando rastreadores em aplicativos e criptografando suas solicitações de DNS";
+
+/* Class = "UILabel"; text = "AdGuard"; ObjectID = "QD7-ng-Xb6"; */
+"QD7-ng-Xb6.text" = "AdGuard";
+
+/* Class = "UILabel"; text = "DNS protection"; ObjectID = "QYv-iX-uIo"; */
+"QYv-iX-uIo.text" = "Proteção de DNS";
+
+/* Class = "UILabel"; text = "Connectivity Assist may conflict with DNS protection"; ObjectID = "RRm-qpk-V97"; */
+"RRm-qpk-V97.text" = "O Assistente de Conectividade pode entrar em conflito com a proteção de DNS";
+
+/* Class = "UIButton"; normalTitle = "Try for free"; ObjectID = "Uem-fP-tai"; */
+"Uem-fP-tai.normalTitle" = "Teste grátis";
+
+/* Class = "UILabel"; text = "Allowlist"; ObjectID = "Wml-J6-ced"; */
+"Wml-J6-ced.text" = "Lista de permissões";
+
+/* Class = "UILabel"; text = "DNS implementation"; ObjectID = "Xa6-wl-aOE"; */
+"Xa6-wl-aOE.text" = "Implementação de DNS";
+
+/* Class = "UIButton"; normalTitle = "Got it"; ObjectID = "YY9-O8t-PvX"; */
+"YY9-O8t-PvX.normalTitle" = "Entendi";
+
+/* Class = "UITextField"; placeholder = "IP, sdns://, https:// or tls://"; ObjectID = "ZgC-4d-Peb"; Note = "(Add Custom Filter) url hint"; */
+"ZgC-4d-Peb.placeholder" = "IP, sdns://, https:// ou tls://";
+
+/* Class = "UILabel"; text = "Connectivity Assist may conflict with DNS protection"; ObjectID = "caw-b4-Titl"; */
+"caw-b4-Titl.text" = "O Assistente de Conectividade pode entrar em conflito com a proteção de DNS";
+
+/* Class = "UILabel"; text = "DNS server address"; ObjectID = "dW3-zk-BPr"; */
+"dW3-zk-BPr.text" = "Endereço de servidor DNS";
+
+/* Class = "UILabel"; text = "Network settings"; ObjectID = "iPl-vI-lX5"; */
+"iPl-vI-lX5.text" = "Configurações de rede";
+
+/* Class = "UILabel"; text = "Blocklist"; ObjectID = "ihd-7R-RfE"; */
+"ihd-7R-RfE.text" = "Lista de bloqueio";
+
+/* Class = "UILabel"; text = "Works as a local \"pseudo\" VPN. Supports any DNS protocol, allows you to inspect your device DNS activity."; ObjectID = "lEg-oH-oxd"; */
+"lEg-oH-oxd.text" = "Funciona como uma VPN \"pseudo\" local. Suporta qualquer protocolo DNS, permite que você inspecione a atividade DNS do seu dispositivo.";
+
+/* Class = "UIButton"; normalTitle = "Ok"; ObjectID = "o1z-O6-Bk9"; */
+"o1z-O6-Bk9.normalTitle" = "Ok";
+
+/* Class = "UILabel"; text = "DNS filtering"; ObjectID = "pC4-RU-DaD"; */
+"pC4-RU-DaD.text" = "Filtragem de DNS";
+
+/* Class = "UILabel"; text = "Security filters, DNS privacy, custom filters, etc."; ObjectID = "pY3-X6-fFy"; */
+"pY3-X6-fFy.text" = "Filtros de segurança, privacidade do DNS, filtros personalizados, etc.";
+
+/* Class = "UILabel"; text = "DNS filters"; ObjectID = "plc-eu-aXh"; */
+"plc-eu-aXh.text" = "Filtros DNS";
+
+/* Class = "UILabel"; text = "Server name"; ObjectID = "pzP-ns-QSS"; */
+"pzP-ns-QSS.text" = "Nome do servidor";
+
+/* Class = "UILabel"; text = "Customize your DNS traffic by applying your own rules."; ObjectID = "qjN-LB-N3T"; */
+"qjN-LB-N3T.text" = "Personalize seu tráfego de DNS, aplicando suas próprias regras.";
+
+/* Class = "UILabel"; text = "Native"; ObjectID = "sQQ-5p-EfW"; */
+"sQQ-5p-EfW.text" = "Nativo";
+
+/* Class = "UIBarButtonItem"; title = "Select"; ObjectID = "uCw-Mi-HiJ"; */
+"uCw-Mi-HiJ.title" = "Selecionar";
+
+/* Class = "UILabel"; text = "DNS filtering"; ObjectID = "vDF-5j-uJn"; */
+"vDF-5j-uJn.text" = "Filtragem de DNS";
+
+/* Class = "UILabel"; text = "Protocol"; ObjectID = "vJt-Jd-BI2"; */
+"vJt-Jd-BI2.text" = "Protocolo";
+
+/* Class = "UILabel"; text = "Implementation"; ObjectID = "xgN-x2-EfQ"; */
+"xgN-x2-EfQ.text" = "Implementação";
+
+/* Class = "UILabel"; text = "Filters and exceptions"; ObjectID = "xiD-h8-XrC"; */
+"xiD-h8-XrC.text" = "Filtros e exceções";
+
+/* Class = "UILabel"; text = "About iOS settings"; ObjectID = "xyt-oO-rhI"; */
+"xyt-oO-rhI.text" = "Sobre as configurações do iOS";

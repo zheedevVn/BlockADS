@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "予期しないエラーが発生しました。 サポートチームにお問い合わせください。";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "ルールを変換できません。予期しないエラーが発生しました。サポートチームにお問い合わせください。";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "コンバータをJSON形式に初期化できません！";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "キャンセル";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "フィルタルールを変換できません。 ルールテキストが無効です。";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "このユーザールールSafariに追加できません。";
+
+/* Alert title. On error. */
+"common_error_title" = "エラー";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "すみません、なにか不具合が生じたようです。";
+
+/* Unknown error desription */
+"unknown_error_description" = "このエラーをサポートに報告してください。";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "フィルタをSafariに読み込ませることができず、最近の変更は適用されませんでした。";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "フィルタをSafariに読み込みすることができません。ルールとホワイトリストをクリアしたり、使用中のフィルタを変更したりして解決するかをお試しください。";
+
+/* NO Button caption in alert */
+"common_action_no" = "いいえ";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "逆ホワイトリスト";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "変更を適用中...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ ms";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ s";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@M";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@K";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@億";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@万";
+
+/* Bytes infromation unit */
+"b_unit" = "%@B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ Kb";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ Mb";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ Gb";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "ネイティブDNS作動中";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "ネイティブDNSは動作していません。";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "ユーザーフィルタ";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "ここでは独自のルールを改行で区切って入力してください。";
+
+/* YES Button caption in alert */
+"common_action_yes" = "はい";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "保護はオンです。";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "端末の設定→Safari→コンテンツ\nブロッカーでAdGuardが一部オフ\nになっています。";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "保護はオフです。";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "無料で試してみる\n7日間無料、その後 %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/月";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/年";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "購入を復元";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "月額版";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "年額版";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "永続版";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "マイ・アカウントへ";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "アカウントの削除";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "削除を確定するため、AdGuardアカウントの設定画面にリダイレクトされます。<br><br>アカウントを削除しますと、現在のメールアドレスで再度ログインすることはできなくなります。";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "購入する";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "料金プランは利用できません。インターネット接続環境を確認の上、再度お試しください。";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "ブラックフライデー 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "初年度50%オフ！年間サブスクリプション対象";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "サブスクライブする";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@、その後 %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@無料";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@/%@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@/%@×%d回";
+
+/* (LoginController) lost password button title */
+"lost_password" = "パスワードをお忘れですか？";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "このメールアドレスを持つユーザーは見つかりませんでした。%@でアカウントを登録してください。";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "AdGuardアカウントを使う";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Appleで続ける";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Googleで続ける";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Facebookで続ける";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "プレミアムアカウントが有効期限切れです。";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "注意";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "AdGuardアカウントにログインできましたが、プレミアム版のライセンスキーがありません。";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "AdGuardアカウントでログインでき、プレミアム版が有効になりました。";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "AdGuardアカウントにログインできましたが、プレミアム版用のライセンスキーが有効期限切れです。";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "購入を復元中にエラーが発生しました。";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "ご購入が復元され、AdGuard for iOSのプレミアム版が有効になりました。";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "購入を復元できせん。";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "ご購入が完了し、プレミアム版が有効化されました。";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "購入中のエラーが発生しました。";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "カスタム";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "有効なフィルタ　%d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "最終フィルタアップデート: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "ここでは独自のルールを入力し追加できます。<br>ルール構文に関する通知は<a href=\"%@\">こちら</a>でご覧になれます。";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "広告ブロックしたくないドメイン（サイト）をここに入力してください。※このリストは他のどの設定よりも優先されます。";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "ドメイン名を入力して、それだけで広告をブロック。";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "ここにドメイン名を入力できます。AdGuardはこちらに入力されたドメイン名をブロックしません。";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "このブラックリストは<a href=\"%@\">AdGuard DNS構文</a>をサポートします。こちらに改行で区切って入力したルールに従って、AdGuardはドメインへのコネクションをブロックします。";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "アップデート中…";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "ルールを追加する";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "ドメインを追加する";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "お使いのWi-Fi名";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "ルール";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "ドメイン";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Wi-Fi名：";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "バグ報告を送信できません。恐らく、あなたのデバイスにEメールが設定されていないことが原因です。";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "フィルタ更新エラー";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "アップデートはありません";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "%lu本のフィルタが更新済み";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "バージョン%@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "Split-Tunnel、「パーソナルVPN」アプリと互換性あり";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Full-Tunnel、他のVPNアプリと互換性なし";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Full-Tunnel (VPNアイコンなし)、他のVPNアプリと互換性なし、安定度:低い";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "ネイティブ";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "有効フィルタ数：%1$d/%2$d";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "標準";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "ログアウトしてよろしいですか？";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "VPN設定に問題がありました。サポートチームにお問い合わせください。";
+
+/* login error message */
+"login_error_message" = "ログイン中にエラーが発生しました";
+
+/* purchase secription format */
+"purchase_description_format" = "【AdGuardサブスクリプションについて】<br><br>・支払いは購入の確認時にiTunesアカウントに請求されます。<br><br>・現在のサブスクリプション期間が終了する少なくとも24時間前に自動更新がオフにされない限り、サブスクリプションは、自動的に更新されます。<br><br>・サブスクリプション更新料金は、現在の期間終了前の24時間以内に請求されます。<br><br>・サブスクリプション購入後、iTunesアカウント設定においてサブスクリプション管理が可能になり、自動更新もそちらで無効にすることができます。<br><br>AdGuardの<a href=%2$@>利用規約</a>と<a href=%1$@>プライバシーポリシー</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "AdGuardの<a href=%1$@>プライバシーポリシー</a>と<a href=%2$@>EULA（使用許諾書）</a>";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "OK";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "プライバシーポリシー";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "VPNが作成されます";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "VPNは、カスタムDNS設定をセットアップするために必要です。作成されたVPNはローカルです。つまり、トラフィックはどのサーバーも経由したりすることはありません。\n本VPNプロファイルをお使いになっても、私たちは一切データを収集することはありません。";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "少々お待ちください...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "テーマ";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "その他";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6つのコンテンツブロッカー（それぞれに最大50,000のルールが含まれます）";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6つのコンテンツブロッカー（それぞれに最大150,000のルールが含まれます）と高度な保護機能";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "フィルタ：";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "高度な保護機能";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "コンテンツブロッカー";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "一般";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "トラッキング";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "ソーシャル";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "その他";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "カスタム";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "保護";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "先にVPNを有効にする必要があります";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "統計をリセット";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "注：すべての統計がクリアされます。";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "リセット";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "削除する";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "VPNプロファイルの除去";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "VPNプロファイルを削除して「DNS通信を保護」をオフにしてもよろしいですか？";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "エラーが発生しました。";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "VPNプロファイル除去中に何かの問題が発生しました。";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "使用ルール数：%@";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Safari設定でOFFになっています";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "設定で無効になっています。";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Safariへ読み込み中...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "ルール数上限%1$@を達成しました。アプリの動作に不具合発生の可能性があります。余分なルールを無効にしてください。現在使用ルール数：%2$@/%3$@（%4$@本無効）";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "フィルタ更新できませんでした。";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "本ライセンスは、アクティブなデバイス数の上限に達しています。\nウェブサイトadguard.comのマイ・アカウントで、未使用のデバイスからライセンスのバインドを解除し、新デバイスにバインドし直すことができます。";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "このアクション拡張機能を使用できる前に、%1$@は初期設定を実行する必要があります。それを許可するには、メイン%2$@アプリを起動してください。";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "コンテンツブロッカーは無効になっています。広告はAdGuardの設定に関わらず、フィルタリングされません。 フィルタリングを開始するには、Safariの設定でAdGuardコンテンツブロッカーを有効にしてください。";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "ホスト名が取得されていません。ページがまだ読み込まれていない可能性があります。";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "本ウェブサイトのセキュリティポリシーにより、AdGuardアシスタントの起動は許可されていません。";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "Safari拡張機能を設定中に予期しないエラーが発生しました。 再度この問題が発生した場合は、AdGuardサポートにお問い合わせください。";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "警告";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "使用可能なフィルタルール数の上限を越えました。";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "ON";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "OFF";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "ホームページ: ";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "フィルタの削除";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "このフィルタを削除してもよろしいですか？";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "バージョン %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009 — %@ AdGuard Software Ltd.\nAll rights reserved. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "ログイン";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "ログアウト";
+
+/* (AboutViewController) Login title */
+"common_license" = "ライセンス";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "メールアドレスもしくはパスワードが間違っています";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "アカウントがブロックされています";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "アカウントが一時的にロックされています";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "2段階認証トークンが無効です";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Wi-Fiの除外";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "下記のWi-Fiネットワークに対し「DNS通信を保護」はオフになります。";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "除外項目を追加する";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "モバイル通信をフイルタリング";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Wi-Fiをフィルタリング";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "モバイル通信接続時の「DNS通信を保護」";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "Wi-Fi接続時の「DNS通信を保護」";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "ホワイトリスト";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "ホワイトリスト";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "ブラックリスト";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Safariユーザールール";
+
+/* (ListOfRulesModel) title for export */
+"export" = "エクスポート";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "エディタを開く";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Safari用ユーザールーを追加できます。";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "カスタムホワイトリストルールを追加できます。";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "カスタム逆ホワイトリストルールを追加できます。";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "カスタムDNSホワイトリストルールを追加できます。";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "カスタムDNSブラックリストルールを追加できます。";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "クリア";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "保存";
+
+/* (ListOfRulesModel) title for import */
+"import" = "インポート";
+
+/* "Disabled" title */
+"disabled" = "オフ";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "ホワイトリストから削除する";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "ブラックリストから削除する";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "ホワイトリストに追加する";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "ブラックリストに追加する";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "フィッシング詐欺や他の危険なドメインをブロック。※プレミアム版で利用可";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "サードパーティのフィルタを追加。※プレミアム版で使用可";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "オーディオ・ビデオプレイヤー";
+
+/*(LogCategory) comments category*/
+"comments" = "コメント";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "カスタマーインタラクション";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "アダルト系広告";
+
+/*(LogCategory) advertising category*/
+"advertising" = "広告";
+
+/*(LogCategory) essential category*/
+"essential" = "Essential";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "サイト分析ソフト";
+
+/*(LogCategory) social media category*/
+"social_media" = "SNS";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "その他";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "モバイル分析ソフト";
+
+/*(LogCategory) hosting category*/
+"hosting" = "ホスティング";
+
+/*(LogCategory) unknown category*/
+"unknown" = "不明";
+
+/*(LogCategory) extensions category*/
+"extensions" = "拡張機能";
+
+/*(ListOfRules) Select title */
+"common_select" = "選択";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "編集";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "削除";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "すべて選択";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "ドメインを追加する";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "新しいルールを追加する";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "フィルタを追加する";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "広告を削除するフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "個人情報追跡を防止するフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "SNSウィジェット(いいね! ボタンなど)を非表示にするフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "ウェブページ上の不快な要素をブロックするフィルタリスト（※「不快」の定義は主観的で、リスト作成者によって異なります）";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "既知のオンライン脅威をブロックするフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "あらゆる目的に応じた様々なフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "特定の言語のウェブサイトを対象としたフィルタリスト";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "ユーザー様のカスタムフィルタリストを追加いただけます。";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "ユーザールール、「DNS通信を保護」、インターフェイスおよび認証設定を含むすべての設定がリセットされます。この操作を取り消すことはできません。設定をリセットしますか？";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "アクティビティ・ログのリセット";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "注：アクティビティ記録が全部削除されます！";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24時間";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "今日";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7日間";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30日間";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "全期間";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "コンテンツブロッカーを更新中…";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "フィルターを読み込み中...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "ルールを変換中...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "新規カスタムフィルタ";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "新規DNSフィルタ";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "何か問題が発生したのか、もしくはカスタムフィルタのファイルのフォーマットが正しくありません";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "カスタムフィルタの編集";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "追加";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "保護はオフです。";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "保護はオンです。";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "「Safariでブロック」と\n「DNS通信を保護」がONです。";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "「Safariでブロック」がONです。";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "「Safariでブロック」と\n「DNS通信を保護」がOFFです。";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "「DNS通信を保護」がONです。";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "リクエスト数 %1$d、暗号化済み数 %2$d";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "この情報は、「WhoTrackMe.com」サービスからロードされました。";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "詳細";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "重複するフィルターを追加しようとしました。このフィルターは既にリストに登録されています。";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@本のルールが有効になっています。";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "有効ルール数が多すぎています：%@。 一部のルールは無効になります。";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "正しく動作するにはフィルタを一部オフにしてください";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "広告が表示される可能性があります";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "新しい広告にも対応するよう、AdGuardを開いてフィルタを更新してください。";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "新しい広告にも対応するよう、AdGuard Pro を開いてフィルタを更新してください。";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "DNSフィルタ";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "ブロック済";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "処理済み";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "暗号化済み";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "許可済み";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "ホワイトリストに追加済み";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "ブラックリストに追加済み";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "ホワイトリストから削除済み";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "ブラックリストから削除済み";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "<b>設定</b>アプリを開く";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "<b>設定</b>アプリを開き";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "<b>Safari</b> → <b>コンテンツブロッカー</b> をタップ";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "<b>Safari</b> → <b>機能拡張</b>";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "<b>アプリ</b> → <b>Safari</b> → <b>拡張機能</b>";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>AdGuard機能拡張のスイッチ</b>をすべて<b>オン</b>にする";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "AdGuardスイッチをすべて<b>オン</b>にします。完了です！";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "<b>高度な保護機能</b>を有効にするには、<br>① Safariを開く → URL欄の左側にあるアイコンをタップ:<br><br> %@ <br><br>②「<b>機能拡張を管理</b> 」をタップ →「<b>AdGuard</b>」のスイッチをオンにします。";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "リクエストをブロック";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "ドメインをホワイトリストに追加する";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "使い方（動画）";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "入力されたアップストリームは無効です";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "入力されたIPアドレスは無効です";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "無効なDNSプロトコル";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ はまだiOSでサポートされておりません。別のアップストリームの追加を試してください。";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "重複するDNSサーバーを追加しようとしました。このアップストリームを持つサーバーは、すでにリストに入っています。";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "保存して選択";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "保存";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "キャンセル";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "削除";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "カスタムDNSサーバーを追加";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "カスタムDNSサーバーを編集";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "システム・ブラックリスト";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "システム・ホワイトリスト";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "詳細情報";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "一般";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "フィルタリング";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "カテゴリ";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "フィルタ名";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "ウェブサイト";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "ドメイン";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "サーバー";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "ステータス";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "時刻";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "サイズ";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "経過時間";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "種類";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "DNSステータス";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNSアップストリーム";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS応答";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "マッチしたフィルタ";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "マッチしたルール";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "元の応答";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "未定義";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "不具合報告の送信が失敗しました。もう一度お試しください。";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "お客様の不具合報告は送信完了しました！";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "AdGuardの<a href=%2$@>利用規約</a>および<br /><a href=%1$@>プライバシーポリシー</a>に同意する";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "リクエスト数";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "それぞれのWebサイトにアクセスするたびに、リクエストが送信されます。そこで、Webサイトは隠されたリクエストを送信することがあり、個人情報を漏洩する可能性があります。この問題の範囲を把握するには、リクエストの総数を知っておくと便利です。";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "ブロック済みリクエスト数";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard は、お使いのiPhone/iPadのほぼ全てのDNSリクエストをフィルタリングし、トラッキングや危険なものをブロックします。\n\n選択した期間において AdGuard がブロックしたリクエストの総数は以下の通りです。";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "暗号化済みリクエスト数";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "暗号化されたDNSリクエストの数です。DNS通信を暗号化するには、暗号化されたDNSサーバーを使用する必要があります。";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "平均時間";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "DNSリクエスト処理にかかる平均時間。使用しているDNSサーバーが高速であるほど、この平均時間は短くなります。";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "節約したデータ通信量";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard は、不要なウェブ要素やアプリ内トラッカーの読み込みを防ぐため、iPhone/iPadのデータ通信量を削減します。\n\n選択した期間において AdGuard が節約したデータ通信量の合計は以下の通りです。";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "企業数";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "リクエストの転送先企業の数です。";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "すべてのリクエスト";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "ブロック済みのみ";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "許可済みのみ";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "なし";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "アクティビティ";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "リクエスト数: %d";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "ブロック済み数: %d";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "iOSのDNS設定で「%@」を有効にしてください。";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "ネイティブDNSを有効には、 <b>設定</b>アプリ → <b>一般</b> → <b>VPN & ネットワーク</b> → <b>DNS</b> へ移動して「<b>%@</b>」を選択してください。";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "ネイティブDNSを使用するには、<b>iOS設定→一般→VPNとデバイス管理→DNS</b> で「<b>%@</b>」を選んでください。";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "<b>システム設定 → Wi-Fi → 接続アシスト</b>で接続アシストを無効にすることをお勧めします";
+"connectivity_assist_warning_badge_description" = "<b>システム設定 → Wi-Fi → 接続アシスト</b>で接続アシストを無効にすることをお勧めします";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "これまでのAdGuardによる広告ブロックに満足しているかどうかを教えてください。";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "1. ブラウザは<b>Safari</b>を使用していることを確認してください。他のブラウザでコンテンツブロックすることは現在技術的に難しいです。<br>\n2. 「Safariでブロック」設定で必要なフィルターを有効にしてください。<br>\n3. Safariの再起動が必要な場合もあります。アプリを終了して再び開いてください。";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "バージョン";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "最終更新";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "ルール数";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "ウェブサイト";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "サブスクリプションURL";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "すでにリストにあるルールを追加しようとしています。";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "処理中…";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "少々お待ちください…";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "が<u style=color:%@>ホワイトリスト</u>から削除されました。";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "が<u style=color:%@>ホワイトリスト</u>に追加されました。";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "に対して<u style=color:%@>ユーザールール</u>で新ブロックルールが追加されました。";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "に対するユーザールールが削除されました。";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "高度な保護機能";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "セキュリティ・フィルタ ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS通信を保護";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "カスタムフィルタ";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "高度なブロック技術で複雑な広告（SafariのYouTube広告など）にも対応";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "フィッシング詐欺、マルウェア、怪しいコンテンツをブロック";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "オンライン行動を無断で追跡するアプリ内トラッカーをブロック";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "好みの外製フィルタを使用したり、自分のものを作成したり";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "メイン画面";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "保護画面";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "アクティビティ画面";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "設定画面";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Safariでブロックがオンです。";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Safariでブロックがオフです。";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS通信を保護がオンになっています。";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS通信を保護はオフになっています。";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "フィルターを更新する";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "リクエスト数";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "暗号化済みDNSリクエストの数";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "DNSリクエストの処理にかかる平均時間";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "検索";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "DNS通信を保護をオンにする";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "サブスクリプションの種類を選択してください";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "お使いのメールアドレスを入力してください";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "パスワードを入力してください";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "カスタムコンテンツブロッカーフィルタ「%@」を追加する";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "カスタムDNSフィルタ「%@」を追加する";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "フィルタ「%@」を有効にする";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "フィルタ「%@」を無効にする";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "インポート失敗";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "DNSサーバー「%@」を選択する";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "ライセンスキー「%@」でプレミアム版を有効化する";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "ユーザールールを追加する";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "DNSユーザールールを追加する";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "AdGuard プレイヤーを無効化";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>【警告】</b> これらの機能を有効にすると、インターネット接続が切断されたり、セキュリティー、プライバシーが危険に晒される可能性があります。";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "新しくてクールなAdGuard機能に興味ありますか？ぜひ <a href=\"%@\">ベータチャンネル</a>をお試しください。";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "DOH/DOTホストネーム（あれば）を解決するのに使うべき簡潔なDNSサーバーのリスト";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "設定されたサーバーが利用できない場合に使用されるフォールバックDNSリゾルバ。空の文字列は、システムデフォルトDNSをフォールバックとして使用することを意味します。 文字列「none」は、フォールバックが一切ないことを意味します。";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Bootstrap servers";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "Bootstrap IP address";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Upstream address";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Fallback servers";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "カスタムIPを追加する";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IPアドレス";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "手動で設定されたIPアドレスで応答します";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "フィルタ";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNSフィルタ";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "このオプションは、「ネイティブ」DNSモードと互換性がありません。";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "Setappアカウントに最大数のデバイスを接続しています。";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "より多くの広告を表示するためにYouTubeがアルゴリズムを変えたことをご存知ですか？<br><br>その影響で、完全に広告をブロックするには以下を行なってください:<br><br>1. <a href=\"%@\">Safari</a>を開く<br><br>2. youtube.comを開く <br><br>3. 共有ボタン %@ をタップ<br><br>4. 「YouTube広告をブロック (AdGuard)」をタップ";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "より多くの広告を表示するためにYouTubeがアルゴリズムを変えたことをご存知ですか？<br><br>その影響で、完全に広告をブロックするには以下を行なってください:<br><br>1. Safariで<a href=\"%@\">youtube.com</a>を開く<br><br>2. 共有ボタン %@ をタップ<br><br>3. 「YouTube広告をブロック (AdGuard)」をタップ";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "完了！広告なしでYouTubeを閲覧いただけます。\n\nこの拡張機能が有効の時は、サイトのYouTubeロゴの横に「AdGuard作動中」と表示されます。<br><br><b>※YouTubeページを再読み込みした場合、ステップ3と4をもう一度行ってください。</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "完了！広告なしでYouTubeを閲覧いただけます。\n\nこの拡張機能が有効の時は、サイトのYouTubeロゴの横に「AdGuard作動中」と表示されます。<br><br><b>※YouTubeページを再読み込みした場合、ステップ2と3をもう一度行ってください。</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "YouTubeが広告なしになりました！※YouTubeページを再読み込みした場合は、この拡張機能をSafari共有メニューから再度実行する必要があります。";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "この拡張機能は、YouTubeのみで動作します";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "この拡張機能は既に実行されています";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "YouTube広告削除中に不明なエラーが発生しました";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "このAdGuard拡張機能は古くなっています。「ぁあ」メニューで新しいAdGuard Safari Web機能拡張をご利用いただけます。（Safari→「ぁあ」メニュー→「機能拡張を管理」でAdGuardをオンにしますと、「ぁあ」メニューに新しい機能拡張「AdGuard」が現れます。）";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "この拡張機能のiOS 15用新バージョンが利用可能です。機能が増え、UIも改善されています。ぜひアップデートしてください。";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "デフォルト期間";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "毎時";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "3時間ごと";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "12時間ごと";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "24時間ごと";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "バックグラウンドでのアプリ更新間隔";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "カスタムDNSサーバーを追加する";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNSサーバー";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "DNS通信を暗号化することにより保護します。有効にするには、以下の推奨DNSプロバイダーのいずれを選択してください。";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "サーバー";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "ウェブサイト";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "URLが無効です";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "YouTubeへのリンクを入力してください";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "フィルタリングエラー";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "ブラックリストのコンパイルに失敗しました";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "ユーザースクリプトエラー";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "ユーザースクリプトの作成に失敗しました";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "AdGuard プレイヤーは無効化されています";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "この機能は無効化されています";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "URL指定がありません";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "YouTubeアプリから動画をAdGuardに共有しますと広告なしで閲覧いただけます。";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "URLが無効です";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "YouTubeアプリから動画をAdGuardに共有しますと広告なしで閲覧いただけます。";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "内部エラー";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "AdGuardへのリンク共有が失敗しました";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "不明なエラーが発生しました";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "すみません、なにか不具合が生じたようです。";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuardコンテンツブロッカーはSafariの設定で無効になっています。広告とトラッキングをブロックするには、有効にしてください。";

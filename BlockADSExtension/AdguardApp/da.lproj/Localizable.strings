@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "En uventet fejl opstod. Kontakt supportteamet.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "Kan ikke konvertere regler. En uventet fejl opstod. Kontakt supportteamet.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "Kan ikke initialisere konverteringen til JSON format.";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "Annullér";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "Kan ikke konvertere filterreglen. Regeltekst er ugyldig.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "Kan ikke føje disse brugerregler til Safari";
+
+/* Alert title. On error. */
+"common_error_title" = "Fejl";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "Noget gik galt";
+
+/* Unknown error desription */
+"unknown_error_description" = "Anmeld venligst denne fejl til supporten.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "Filtre kunne ikke indlæses i Safari, og dine seneste ændringer er derfor ikke effektueret.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "Filtre kunne ikke indlæses i Safari. Prøv at rydde dine regler og Hvidliste eller ændre det sæt af filtre, der bruges.";
+
+/* NO Button caption in alert */
+"common_action_no" = "NEJ";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "Hvidliste (inverteret)";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "Effektuerer ændringer...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ ms";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ s";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@ Mio.";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@ K";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100 Mio";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10 K";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ KB";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ MB";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ GB";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "Indbygget DNS i drift";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "Indbygget DNS ikke i drift";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "Brugerregler";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "Angiv egne regler her adskilt af linjeskift";
+
+/* YES Button caption in alert */
+"common_action_yes" = "Ja";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "Beskyttelsen er slået til";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "Nogle indholdsblockere er deaktiverede";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "Beskyttelsen er slået fra";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "Prøv gratis\n7 dage gratis, derefter %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/måned";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/år";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "Gendan køb";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "Månedlig";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "Årlig";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "Livstid";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "Gå til min konto";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "Slet konto";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "Du omdirigeres til dine AdGuard-kontoindstillinger for at bekræfte sletningen <br><br> Der vil efter sletningen af din konto ikke længere kunne logges ind med e-mailadressen ";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "Køb";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "Abonnementer er utilgængelige. Tjek internetforbindelsen og forsøg igen.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Black Friday 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "50% rabat på det første år! For årlige abonnementer";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Abonnér";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, derefter %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ gratis";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ for %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ pr. %@ i %d perioder";
+
+/* (LoginController) lost password button title */
+"lost_password" = "Glemt adgangskode?";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "Ingen bruger med denne e-mailadresse fundet. Tilmeld dig først på %@.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "Brug AdGuard-konto";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Fortsæt med Apple";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Fortsæt med Google";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Fortsæt med Facebook";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "Din Premium-konto er udløbet";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "Bemærk";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "Du er logget ind på din AdGuard-konto, men der er ingen licensnøgler, som lader dig aktivere Premium-versionen.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "Du er logget ind på din AdGuard-konto! AdGuard Premium til iOS er nu aktiveret.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "Du er logget ind på din AdGuard-konto, men licensnøglerne, som lader dig aktivere Premium, er udløbet.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "En fejl opstod under forsøget på at gendanne købet.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "Køb gendannet! AdGuard Premium til iOS er nu aktiveret.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "Ingen køb at gendanne";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "Køb gennemført! AdGuard Premium til iOS er nu aktiveret.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "En fejl opstod under behandlingen af dit køb.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "Tilpasset";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "Aktiveret filtre: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "Filtre opdateret: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "Du kan tilføje egne tilpassede regler her<br>Læs dette <a href=\"%@\">notat om regelsyntaks</a>.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "Domæner, du ikke ønsker skal filtreres af AdGuard, kan tilføjes hér. Denne liste har forrang over andre indstillinger.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "Angiv domænenavnene her. AdGuard aktiverer kun filtrering i Safari for disse websteder.";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "Angiv domænenavne adskilt med linjeskift her. AdGuard tillader alle forbindelser til disse domæner.";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "Denne Sortliste understøtter <a href=\"%@\">AdGuards DNS-syntaks</a>. Angiv reglerne adskilt med linjeskift. AdGuard blokerer alle forbindelser til domæner, matchende disse regler.";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "Opdaterer...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "Tilføj en ny regel";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "Tilføj et domæne";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||eksempel.dk^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "eksempel.dk";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "Navn på Wi-Fi";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "Regel:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "Domæne:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Navn:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "Kan ikke indsende fejlrapport. E-mail er muligvis ikke opsat på din enhed.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "Filteropdateringsfejl";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "Ingen opdateringer fundet";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "Filtre opdateret: %lu ";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "Version %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "Split-Tunnel, kompatibel med \"Personlige VPN\"-apps";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Full-Tunnel, inkompatibel med andre VPN-apps";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Full-Tunnel (uden VPN-ikon), inkompatibel med andre VPN-apps, mindre stabil";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "Indbygget";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "%1$d ud af %2$d aktiveret";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "Almindelig";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "Sikker på, at du vil logge ud?";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "Der var et problem med VPN-opsætningnen, kontakt vores supportteam.";
+
+/* login error message */
+"login_error_message" = "En fejl opstod under indlogningen";
+
+/* purchase secription format */
+"purchase_description_format" = "AdGuard-abonnementsbetingelser:<br><br>• Betaling opkræves fra din iTunes-konto ved købsbekræftelse.<br><br>• Abonnementet fornyes automatisk, medmindre autofornyelse deaktiveres mindst 24 timer inden udløb af den aktuelle periode.<br><br>• Betalingen for abonnementsfornyelse opkræves på din iTune-konto inden for 24 timer inden udløb af den aktuelle periode.<br><br>Abonnementer kan håndteres, og autofornyelse kan slås fra ved at gå til dine Kontoindstillinger efter købet.<br><br>AdGuard <a href=%2$@>EULA</a> og <a href=%1$@>Fortrolighedspolitik</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "AdGuard <a href=%2$@>EULA</a> og <a href=%1$@>Fortrolighedspolitik</a>";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "OK";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "Fortrolighedspolitik";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "Et VPN oprettes";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "VPN kræves for at kunne oprette tilpassede DNS-indstillinger. Det oprettede VPN er lokalt, hvilket betyder, at din trafik ikke dirigeres gennem nogle servere.\nVi indsamler ikke ingen data, når du bruger denne VPN-profil.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "Vent venligst...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "Tema";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "Andre";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6 indholdsblockere, hver med op til 50.000 regler";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6 indholdsblockere, hver med op til 50.000 regler, samt Avanceret beskyttelse";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "Filtre:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "Avanceret beskyttelse";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "Indholdsblockere";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "Generalt";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "Fortrolighed";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "Social";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "Andre";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "Tilpasset";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "Sikkerhed";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "Du skal først aktivere VPN";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "Nulstil statistikker";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "Alt statistik fjernes!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "Nulstil";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "Slet";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "Fjern VPN-profil";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "Sikker på, at du vil slette din VPN-profil og deaktivere DNS-beskyttelsen?";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "En fejl opstod";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "Noget gik galt under sletningen af din VPN-profil";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "%@ regler bruges";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Deaktiveret i Safaris indstillinger";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "Deaktiveret i Beskyttelsesindstillinger";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Indlæser i Safari...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "Grænsen på %1$@ regler er nået. Appen vil muligvis ikke fungere korrekt. Deaktivér de ekstra regler. Pt. bruges %2$@ ud af %3$@ regler: %4$@ regler er deaktiveret.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "Filtre er ikke blevet opdateret";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "Denne licens er blevet aktiveret på det maksimale antal enheder.\nDu kan fjerne licenstilknytningen fra ubrugte enheder i din personlige konto på adguard.com-webstedet";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "Inden brug af denne handlingsudvidelse, skal %1$@ udføre en indledende opsætning. Start %2$@ hoved-appen for at lade den gøre dette.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "Bemærk, at Indholdsblockeren er deaktiveret. Det betyder, at annoncer ikke filtreres uanset AdGuards indstillinger. Aktivér AdGuard Indholdsblocker i Safari-indstillingerne for at starte filtreringen.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "Værtsnavnet ikke hentet. Siden er måske endnu ikke indlæst.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "Webstedets sikkerhedspolitik tillader ikke AdGuard Assistent at starte.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "En uventet fejl opstod under initialisering af Safari-handlingsudvidelsen. Kontakt AdGuard Support, hvis fejlen fortsætter.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "Advarsel";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "Du har overskredet det maksimale antal filterregler.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "Aktiveret";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "Dektiveret";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "Hjemmeside:";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "Slet filter";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "Sikker på, at du vil slette dette filter?";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "Version %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "©2009 — %@ Adguard Software Ltd.\nAlle rettigheder forbeholdes. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "Log ind";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "Log ud";
+
+/* (AboutViewController) Login title */
+"common_license" = "Licens";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "Forkert e-mail eller adgangskode";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "Konto er blokeret";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "Konto er midlertidigt låst";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "Ugyldigt 2FA-token";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Wi-Fi undtagelser";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "DNS-beskyttelse vil ikke fungere for de nedenfor anførte Wi-Fi netværk";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "Tilføj en undtagelse";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "Filtrér mobildata";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Filtrér Wi-Fi";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "DNS-beskyttelse under brug af mobildata";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "DNS-beskyttelse under brug af Wi-Fi";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "Hvidliste";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "Hvidliste";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "Sortliste";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Safari-brugerregler";
+
+/* (ListOfRulesModel) title for export */
+"export" = "Eksportér";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "Åbn editor";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Tilføj Safari-brugerregler";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "Tilføj tilpassede hvidlsteregler";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "Tilføj tilpassede, inverterede hvidlsteregler";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "Tilføj tilpassede DNS-hvidlsteregler";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "Tilføj tilpassede DNS-sortlisteregler";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "Ryd";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "Gem";
+
+/* (ListOfRulesModel) title for import */
+"import" = "Importér";
+
+/* "Disabled" title */
+"disabled" = "Deaktiveret";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "Fjern fra hvidliste";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "Fjern fra sortliste";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "Føj til hvidliste";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "Føj til sortliste";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "Tillad at blokere phishing-websteder og andre farlige domæner. Tilgængelig for Premium-brugere";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "Tillader tilføjelse af filtre fra tredjeparter. Tilgængelig for Premium-brugere";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "Lyd- og videoafspillere";
+
+/*(LogCategory) comments category*/
+"comments" = "Kommentarer";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "Kundeinteraktion";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "Pornoreklame";
+
+/*(LogCategory) advertising category*/
+"advertising" = "Reklame";
+
+/*(LogCategory) essential category*/
+"essential" = "Essentiel";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "Webstedsanalyse";
+
+/*(LogCategory) social media category*/
+"social_media" = "Sociale medier";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "Diverse";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "Mobil-analyse";
+
+/*(LogCategory) hosting category*/
+"hosting" = "Hosting";
+
+/*(LogCategory) unknown category*/
+"unknown" = "Ukendt";
+
+/*(LogCategory) extensions category*/
+"extensions" = "Udvidelser";
+
+/*(ListOfRules) Select title */
+"common_select" = "Vælg";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "Redigér";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "Slet";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "Vælg alle";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "Tilføj et domæne";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "Tilføj en ny regel";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "Tilføj filter";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "Filterlister, som fjerner annoncer";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "Filterlister, som forhindrer sporing";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "Filterlister, som skjuler socialmedie-widgets (\"Like\"-knapper mv.)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "Filterlister, som blokerer irriterende websideelementer. Definitionen af \"irriterende\" kan være subjektiv og afhænger af listeforfatteren";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "Filterlister, som blokerer kendte onlinetrusler";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "Div. filterlister til forskellige formål";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "Filtrerlister målrettet websteder på bestemte sprog";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "Filtrerlister, som tilføjes manuelt";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "Alle indstillinger, inkl. brugerregler, DNS-beskyttelse, brugerflade og godkendelsesindstillinger nulstilles. Handlingen er irreversibel. Nulstil indstillingerne?";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "Nulstil aktivitetslog";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "Alle aktivitetsposter slettes!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 timer";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "I dag";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 dage";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 dage";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "Samlet";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "Indholdsblockere opdateres...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "Indlæser filtre...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "Regler konverteres...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "Nyt tilpasset filter";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "Nyt DNS-filter";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "Noget gik galt, eller forkert format på filen for tilpasset filtrering";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "Redigér tilpasset filter";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "Tilføj";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "Beskyttelsen er slået fra";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "Beskyttelsen er slået til";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "Safari- og DNS-beskyttelse er slået til";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "Safari-beskyttelse er slået til";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "Safari- og DNS-beskyttelse er slået fra";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "DNS-beskyttelse";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d forespørgsler, %2$d krypterede";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "Denne information blev indlæst fra tjenesten WhoTrackMe.com";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "Mere";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "Du har forsøgt at tilføje et dubletfilter. Filtret er allerede på listen.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@ regler er aktiveret";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "For mange regler er aktiveret: %@. Nogle af dem vil blive deaktiveret";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "Slå nogle filtre fra for korrekt funktion";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "Nogle annoncer kan blive vist";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "Åbn AdGuard for at opdatere filtrene og blokere nyere annoncer";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "Åbn AdGuard Pro for at opdatere filtrene og blokere nyere annoncer";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "DNS-filtre";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "Blokeret";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "Behandlet";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "Krypteret";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "Hvidlistet";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "føjet til hvidlisten";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "føjet til sortlisten";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "fjernet fra hvidlisten";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "fjernet fra sortlisten";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "Åbn <b>Indstillingerne</b>.";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "Åbn <b>Indstillinger</b>.";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "Tryk på <b>Safari</b>, stryg nedad og tryk på <b>Indholdsblockere</b>.";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "Gå til <b>Safari > Udvidelser</b>.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "Gå til <b>Apps > Safari > Udvidelser</b>.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>Aktivér</b> alle AdGuard-udvidelser.";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "Sæt alle AdGuard-omskiftere på <b>Til</b>. Alt er nu klar!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "For <b>Avanceret</b> beskyttelse, så åbn Safari, tryk på ikonet i venstre side af URL-feltet,<br><br> %@ <br><br>, tryk derefter på Håndtér udvidelser og slå <b>AdGuard</b>-omskifteren til.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "Blokér forespørgsel";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "Føj domæne til hvidlisten";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "Videovejledning";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "Du har angivet en ugyldig upstream";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "Du har angivet en ugyldig IP-adresse";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "Ugyldig DNS-protokol";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ understøttes ikke af iOS endnu. Prøv at tilføje en anden upstream.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "En dublet DNS-server er forsøgt tilføjet. Serveren med den angivne upstream findes allerede på listen";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "Gem og vælg";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "Gem";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "Afbryd";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "Slet";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "Tilføj en tilpasset DNS-server";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "Redigere tilpasset DNS-server";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "Systemsortliste";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "Systemhvidliste";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "Detaljer";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "Generelt";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "Filtrering";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "Kategori";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "Navn";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "Websted";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "Domæne";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "Server";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "Status";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "Tidspunkt";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "Størrelse";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "Varighed";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "Type";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "DNS-status";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNS-upstream";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS-svar";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "Matchende filter";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "Matchende regel";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "Oprindeligt svar";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "Tomt";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "Kunne ikke indsende fejlrapport. Forsøg igen senere";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "Din fejlrapport er indsendt!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "Jeg accepterer AdGuards <a href=%2$@>EULA</a> og <a href=%1$@>Fortrolighedspolitik</a>.";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "Forespørgsler";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "Hver gang du besøger et websted, sendes en forespørgsel. Websteder sender muligvis skjulte forespørgsler og lækker personlige data. Det er nyttigt at kende det samlede antal af forespørgsler for at forstå omfanget af dette problem.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "Blokerede forespørgsler";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard filtrerer de fleste af mobilens DNS-forespørgsler og blokerer sporing og farlige forespørgsler\n\nHer er det samlede antal forespørgsler blokeret af AdGuard i den valgte tidsperiode";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "Krypterede forespørgsler";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "Antallet af krypterede DNS-forespørgsler. Du skal bruge en krypteret DNS-server for at få din DNS-trafik krypteret.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "Gennemsnitlig tid";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "Gns. behandlingstid for en DNS-forespørgsel. Jo hurtigere DNS-server, du bruger, jo kortere behandlingstid.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "Sparet data";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard forhindrer enheden i at indlæse in-app trackere, hvilket reducerer enhedens dataforbrug\n\nHer er den samlede mængde data, som er blevet sparet med AdGuard i den valgte tidsperiode";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "Antal virksomheder";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "Dette er antallet af virksomheder, hvortil forespørgsler er videresendt.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "Alle forespørgsler";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "Kun blokerede";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "Kun tilladte";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "Ingen";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "Aktivitet";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d forespørgsler";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d blokeret";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "Aktivér %@ i system DNS-indstillingerne";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "For brug af indbygget DNS, vælg <b>%@</b> i <b>Systemindstillinger > Generelt > VPN og Netværk > DNS</b>.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "For at bruge indbygget DNS, så vælg <b>%@</b> i <b>Systemindstillinger > Generelt > VPN- og Enhedshåndtering > DNS</b>.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "Vi anbefaler, at du deaktiverer Hjælp til forbindelse i <b>Systemindstillinger → Wi-Fi → Hjælp til forbindelse</b>";
+"connectivity_assist_warning_badge_description" = "Vi anbefaler, at du deaktiverer Hjælp til forbindelse i <b>Systemindstillinger → Wi-Fi → Hjælp til forbindelse</b>";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "Fortæl os, om du er tilfreds med adblockingen indtil videre";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "Sørg for at benytte <b>Safari-browseren</b>.<br>Det er pt. teknisk umuligt at blokere indhold i andre browsere.<br>Fortsæt til Safari-beskyttelsesindstillingerne, og aktivér alle nødvendige filterlister.<br>Genstart Safari-appen (afslut og åbn den igen).";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "Version";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "Opdateret";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "Antal regler";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "Websted";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "Abonnements-URL";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "En regel, der allerede findes på listen, forsøges tiføjet";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "Behandler...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "Et øjeblik...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "er fjernet fra <u style=color:%@>hvidlisten</u>";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "er føjet til <u style=color:%@>hvidlisten</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "har en ny blokeringsregel i <u style=color:%@>brugerregler</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "har ikke flere brugerregler";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "Avanceret beskyttelse";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "Sikkerhedsfiltre ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS-beskyttelse";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "Tilpassede filtre";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "Forbedrede metoder til kompleks adblocking, såsom YouTube-annoncer i Safari";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "Blokér phishing, malware og mistænkeligt indhold";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "Bloker in-app-trackere, der lydløst indsamler data om dig";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "Benyt tredjepartsfiltre eller opret selv nogle";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "Hovedskærm";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "Beskyttelsesskærm";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "Aktivitetsskærm";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "Indstillingsskærm";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Safari-beskyttelse aktiveret";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Safari-beskyttelse deaktiveret";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS-beskyttelse aktiveret";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS-beskyttelse deaktiveret";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "Opdatér filtre";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "Antal forespørgsler";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "Antallet af krypterede DNS-forespørgsler";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "Gns. behandlingstid for en DNS-forespørgsel";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "Søg";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "Aktivér DNS-beskyttelse";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "Vælg din abonnementstype";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "Angiv din e-mail hér";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "Angiv din adgangskode hér";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "Tilføj det tilpassede indholdsblokeringsfilter: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "Tilføj det tilpassede DNS-filter: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "Aktivér filter: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "Deaktivér filter: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "Mislykkedes";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "Vælg DNS-server: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "Aktivér Premium-funktioner med %@ licensnøgle";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "Tilføj Brugerregler";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "Tilføj DNS-brugerregler";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "Slå AdGuard Player fra";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>ADVARSEL!</b> Aktivering af disse funktioner kan muligvis afbryde Internetforbindelsen eller kompromittere din sikkerhed og fortrolighed.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "Interesseret i nye, seje AdGuard-funktioner? Prøv vores <a href=\"%@\">beta-kanal</a>.";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "Liste over almindelige DNS-servere til brug for opløsning af DOH/DOT-værtsnavne (om nogle)";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "En fallback DNS-resolver, der vil blive brugt, når den opsatte server ikke er tilgængelig. En tom streng betyder, at systemets standard DNS bruges som en fallback. En \"none\" streng indikerer ingen fallback overhovedet.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Bootstrap-servere";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "Bootstrap IP-adresse";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Upstream-adresse";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Fallback-servere";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "Tilføj en tilpasset IP";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IP-adresse";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "Svar med en manuelt indstillet IP-adresse";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "Filtre";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNS-filtre";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "Denne indstilling er inkompatibel med den indbygget DNS-tilstand";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "Du har det maksimale antal enheder forbundet til din Setapp-konto.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "Vidste du, at YouTube har ændret sine algoritmer for at vise dig flere annoncer?<br><br>For at blokere dem skal du nu:<br><br> 1. Åbne <a href=\"%@\">youtube.com</a> i Safari.<br><br>2. Åbne youtube.com.<br><br>3. Trykke på %@ Del.<br><br>3. Trykke på \"Blokér YouTube-annoncer (fra AdGuard)\".";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "Vidste du, at YouTube har ændret sine algoritmer for at vise dig flere annoncer?<br><br>For at blokere dem skal du nu:<br><br> 1. Åbne <a href=\"%@\">youtube.com</a> i Safari.<br><br>2. Trykke på %@ Del.<br><br>3. Trykke på \"Blokér YouTube-annoncer (fra AdGuard)\".";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "Færdig! Nu kan der kigges YouTube uden annoncer.\n\nNår udvidelsen er aktiveret, vises billedteksten \"med AdGuard\" ved siden af YouTube-logoet.<br><br><b>Genindlæses siden, skal trin 3 og 4 gentages.</b >";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "Færdig! Nu kan der kigges YouTube uden annoncer.\n\nNår udvidelsen er aktiveret, vises billedteksten \"med AdGuard\" ved siden af YouTube-logoet.<br><br><b>Genindlæses siden, skal trin 3 og 4 gentages.</b >";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "YouTube er nu annoncefri! Bemærk, at denne udvidelse skal eksekveres, hver gang siden genindlæses.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "Denne udvidelse fungerer kun til YouTube.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "Udvidelse er allerede eksekveret";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "Unkendt fejl opstod under fjernelse af YouTube-annoncer";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "Denne handlingsudvidelse er forældet, men den nye AdGuard Web Safari-udvidelse er tilgængelig i aA-menuen. For at begynde at bruge den nye udvidelse, så åbn aA-menuen, tryk på Håndtér udvidelser og slå AdGuard-omskifteren til.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "En ny version af denne udvidelse er tilgængelig til iOS 15. Den har flere muligheder og en forbedret brugerflade. Husk at opdatere!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "Standardperiode";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "Hver time";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "Hver 3. time";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "Hver 12. time";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "Hver 24. time";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "Baggrunds-app opdateringsinterval";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "Tilføj en bruger-DNS-server";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNS-server";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "Onlinefortroligheden kan forbedres ved at kryptere DNS-trafik. Dette gøres ved at vælge en af de anbefalede DNS-udbydere.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "Server";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "Websted";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "Ugyldig URL";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "Angiv et link til YouTube";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "Filtreringsfejl";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "Blokeringslistekompilering mislykkedes";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "Bruger-script fejl";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "Bruger-script oprettelse mislykkedes";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "AdGuard Player slået fra";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "Videodeling med AdGuard er ikke tilgængelig";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "Ingen URL angivet";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "Del YouTube-videoer til AdGuard for at kigge dem uden annoncer";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "Ugyldig URL";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "Del YouTube-videoer til AdGuard for at kigge dem uden annoncer";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "Intern fejl";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "Deling af linket til AdGuard mislykkedes";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "Ukendt fejl";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "Noget gik galt";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuard-indholdsblockere er deaktiveret i Safari-indstillinger. Aktivér dem for at muliggøre annonce- og tracker-blokeringer.";

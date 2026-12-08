@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "Сталася неочікувана помилка. Будь ласка, зверніться до служби підтримки.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "Неможливо конвертувати правила. Сталася неочікувана помилка. Будь ласка, зверніться до служби підтримки.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "Неможливо ініціалізувати конвертер у формат JSON.";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "Скасувати";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "Неможливо конвертувати правило. Неправильний текст правила.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "Не вдається додати Правила користувача до Safari";
+
+/* Alert title. On error. */
+"common_error_title" = "Помилка";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "Щось пішло не так";
+
+/* Unknown error desription */
+"unknown_error_description" = "Будь ласка, повідомте нашій службі підтримки про цю помилку.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "Неможливо завантажити фільтри в Safari. Тому ваші останні зміни не вдалось застосувати.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "Неможливо завантажити фільтри в Safari. Спробуйте очистити свої правила та Список дозволів, або ж вимкніть деякі фільтри.";
+
+/* NO Button caption in alert */
+"common_action_no" = "НІ";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "Список дозволів (інвертований)";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "Застосування змін...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ мс";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ с";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@ млн";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@ тис.";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100 млн";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10 тис.";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ Б";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ КБ";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ МБ";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ ГБ";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "Вбудований DNS працює";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "Вбудований DNS не працює";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "Правила користувача";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "Вводьте власні правила тут - кожне правило в новому рядку";
+
+/* YES Button caption in alert */
+"common_action_yes" = "Так";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "Захист увімкнено";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "Деякі блокувальники вмісту вимкнено";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "Захист вимкнено";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "Спробувати безкоштовно\n7 днів безкоштовно, потім %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/місяць";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/рік";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "Відновити покупку";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "Місячна";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "Річна";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "Постійний";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "Перейти до облікового запису";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "Видалити обліковий запис";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "Вас буде перенаправлено до налаштувань вашого облікового запису AdGuard для підтвердити видалення<br><br>Після того, як ви Видалити свій обліковий запис, ви не зможете увійти знову, використовуючи вашу адресу електронної пошти";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "Придбати";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "Передплати недоступні. Будь ласка, перевірте з'єднання з інтернетом та спробуйте ще раз.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Чорна п'ятниця 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "Знижка 50% на перший рік! Для річних підписок";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Додати";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, потім %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ безкоштовно";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ за %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ за %@ протягом %d періодів";
+
+/* (LoginController) lost password button title */
+"lost_password" = "Забули пароль?";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "Не знайдено користувача з такою електронною адресою. Спочатку зареєструйтесь на %@.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "Обліковий запис AdGuard";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Увійти через Apple";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Увійти через Google";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Увійти через Facebook";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "Термін дії Преміум завершився";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "Увага";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "Ви успішно увійшли в облікового запису AdGuard, проте у вас немає ліцензійних ключів, які можуть активувати преміум-версію.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "Ви успішно увійшли в обліковий запис AdGuard! Преміум-версію AdGuard для iOS активовано.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "Ви успішно увійшли в обліковий запис AdGuard, але завершився термін дії ліцензійних ключів, які б дозволили активувати преміум-версію.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "Під час відновлення покупки сталася помилка.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "Придбання успішно відновлено! Преміум-версію AdGuard для iOS активовано.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "Немає покупок для відновлення";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "Купівлю успішно завершено! Преміум-версію AdGuard для iOS активовано.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "Під час обробки вашої покупки сталася помилка.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "Власні фільтри";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "Увімкнені фільтри: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "Фільтри оновлено: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "Ви можете додавати свої правила.<br>Ознайомтеся з <a href=\"%@\">документацією щодо синтаксису правил</a>.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "Додавайте домени, якщо бажаєте, щоб AdGuard їх не фільтрував. Цей список буде застосовано, як пріоритетний.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "Додавайте домени тут. AdGuard увімкне фільтрування в Safari лише для цих вебсайтів.";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "AdGuard дозволить всі з'єднання для доменів з цього списку.";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "Цей список блокування підтримує <a href=\"%@\">DNS-синтаксис AdGuard</a>. AdGuard заблокує всі з'єднання, що відповідають правилам зі списку.";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "Оновлення...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "Додати правило";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "Додати домен";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "Назва Wi-Fi";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "Правило:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "Домен:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Назва:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "Неможливо надіслати звіт про помилку. Схоже, ви не налаштували електронну пошту на вашому пристрої.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "Помилка оновлення фільтрів";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "Оновлень не знайдено";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "Фільтрів оновлено: %lu ";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "Версія %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "Split-Tunnel. Сумісний з «Personal VPN» програмами";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Full-Tunnel, несумісний з іншими VPN-додатками";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Full-Tunnel (без піктограми VPN), несумісний з іншими VPN-додатками, менш стабільний";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "Вбудований";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "Увімкнено %1$d з %2$d";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "Звичайний";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "Ви впевнені, що хочете вийти?";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "Проблема з VPN-налаштуванням. Будь ласка, зверніться до нашої служби підтримки.";
+
+/* login error message */
+"login_error_message" = "Під час входу сталася помилка";
+
+/* purchase secription format */
+"purchase_description_format" = "Умови передплати AdGuard:<br><br>• Платіж буде стягнуто з вашого облікового запису iTunes під час підтвердження купівлі.<br><br>• Передплата автоматично продовжується, доки не буде вимкнена принаймні за 24 години до завершення поточного періоду.<br><br>• Оплата за продовження буде стягнута впродовж 24 годин до завершення поточного періоду.<br><br>Ви можете керувати своїми передплатами та вимкнути автоматичне продовження в налаштуваннях свого облікового запису iTunes після придбання передплати.<br><br><a href=%2$@>Ліцензійна угода</a> та <a href=%1$@>Політика конфіденційності </a> AdGuard";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "<a href=%2$@>Ліцензійна угода</a> та <a href=%1$@>Політика конфіденційності</a> AdGuard";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "Добре";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "Політика конфіденційності";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "Буде створено VPN";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "VPN необхідний для встановлення власних налаштувань DNS. Створений VPN є локальним, отже ваш трафік не передаватиметься через будь-які сервери.\nМи не збираємо жодних даних під час використання цього профілю VPN.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "Будь ласка, зачекайте...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "Тема";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "Інше";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6 блокувальників вмісту, кожен містить до 50 тисяч правил";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6 блокувальників вмісту, кожен містить до 150 тисяч правил, а також Розширений захист";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "Фільтри:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "Розширений захист";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "Блокувальники вмісту";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "Загальні";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "Приватність";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "Соціальні";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "Інше";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "Власні";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "Безпека";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "Спочатку потрібно ввімкнути VPN";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "Скинути статистику";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "Вся статистика очиститься!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "Скинути";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "Видалити";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "Вилучити VPN-профіль";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "Ви впевнені, що хочете видалити VPN-профіль і вимкнути DNS-захист?";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "Сталася помилка";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "Під чапс вилучення VPN-профілю щось пішло не так";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "%@ правил використовуються";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Вимкнено в параметрах Safari";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "Вимкнено в параметрах Захисту";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Завантаження в Safari...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "Досягнуто обмеження %1$@ правил. Програма може працювати неправильно. Будь ласка, вимкніть зайві правила. Зараз використовуються %2$@ з %3$@ правил; %4$@ правил вимкнено.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "Не вдалось оновити фільтри";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "Цю ліцензію активовано на максимальній кількості пристроїв.\nВи можете відкріпити ліцензію з пристроїв, якими не користуєтесь, у своєму обліковому запису на сайті adguard.com";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "Перед тим, як використовувати це розширення, %1$@ повинен виконати початкову конфігурацію. Відкрийте основну програму %2$@, щоб дозволити зробити це.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "Зверніть увагу, що блокувальник вмісту вимкнено. Це означає, що реклама не буде фільтруватися незалежно від налаштувань AdGuard. Щоб почати фільтрування, увімкніть блокувальник вмісту для AdGuard в налаштуваннях Safari.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "Ім'я домену не отримано. Можливо, цю сторінку ще не завантажено.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "Політика безпеки цього сайту не дозволяє запускати помічника AdGuard.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "Сталася неочікувана помилка під час ініціалізації розширення Safari. Зверніться до служби підтримки AdGuard, якщо це повториться.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "Попередження";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "Ви перевищили обмеження кількості правил фільтрування.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "Увімкнено";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "Вимкнено";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "Домашня сторінка: ";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "Видалити фільтр";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "Ви впевнені, що хочете видалити цей фільтр?";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "Версія %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009 — %@ AdGuard Software Ltd.\nУсі права захищено. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "Увійти";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "Вийти";
+
+/* (AboutViewController) Login title */
+"common_license" = "Ліцензія";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "Невірна електронна адреса або пароль";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "Обліковий запис заблоковано";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "Обліковий запис тимчасово заблоковано";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "Недійсний маркер 2FA";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Wi-Fi винятки";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "DNS-захист не працюватиме у вказаних нижче мережах Wi-Fi";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "Додати виняток";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "Фільтрувати мобільні дані";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Фільтрувати Wi-Fi";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "DNS-захист в мобільній мережі";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "DNS-захист в мережі Wi-Fi";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "Список дозволів";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "Список дозволів";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "Список блокування";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Правила користувача для Safari";
+
+/* (ListOfRulesModel) title for export */
+"export" = "Експорт";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "Відкрити редактор";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Додати до користувацьких правил Safari";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "Додати користувацьке правило до списку дозволів";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "Додати користувацьке правило до інвертованого списку дозволів";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "Додати користувацьке правило до списку DNS-дозволів";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "Додати користувацьке правило до списку DNS-блокування";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "Очистити";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "Зберегти";
+
+/* (ListOfRulesModel) title for import */
+"import" = "Імпорт";
+
+/* "Disabled" title */
+"disabled" = "Вимкнено";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "Вилучити зі Списку дозволів";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "Вилучити зі списку блокування";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "Додати до Списку дозволів";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "Додати до списку блокування";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "Дозволити блокування фішингових сайтів та інших небезпечних доменів. Доступно для Преміум-користувачів";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "Додавання сторонніх фільтрів. Доступно для Преміум-користувачів";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "Програвачі аудіо та відео";
+
+/*(LogCategory) comments category*/
+"comments" = "Коментарі";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "Взаємодія з клієнтом";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "Порнореклама";
+
+/*(LogCategory) advertising category*/
+"advertising" = "Реклама";
+
+/*(LogCategory) essential category*/
+"essential" = "Основне";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "Аналітика сайту";
+
+/*(LogCategory) social media category*/
+"social_media" = "Соціальні мережі";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "Різне";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "Мобільна аналітика";
+
+/*(LogCategory) hosting category*/
+"hosting" = "Хостинг";
+
+/*(LogCategory) unknown category*/
+"unknown" = "Невідомо";
+
+/*(LogCategory) extensions category*/
+"extensions" = "Розширення";
+
+/*(ListOfRules) Select title */
+"common_select" = "Вибрати";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "Редагувати";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "Видалити";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "Вибрати все";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "Додати домен";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "Додати нове правило";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "Додати фільтр";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "Фільтри, які видаляють рекламу";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "Фільтри, які запобігають стеженню";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "Фільтри, які ховають віджети соціальних мереж (кнопки «Поширити» тощо)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "Фільтри, які блокують надокучливі елементи на вебсторінках. Визначення «надокучливості» суб'єктивне та залежить від автора фільтра";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "Фільтри, які блокують відомі онлайн-загроз";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "Фільтри для різних цілей";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "Фільтри, що працюють на сайтах певною мовою";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "Фільтри, які ви додаєте самостійно";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "Всі налаштування, зокрема правила користувача, DNS-захист, інтерфейс та авторизація, буде скинуто. Цю операцію не можна буде скасувати. Скинути параметри?";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "Скинути журнал активності";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "Всі записи журналу будуть видалені!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 години";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "Сьогодні";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 днів";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 днів";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "За весь час";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "Оновлення блокувальників вмісту...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "Завантаження фільтрів...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "Конвертація правил...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "Новий власний фільтр";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "Новий DNS-фільтр";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "Щось пішло не так, або ж формат вашого власного фільтра неправильний";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "Змінити власний фільтр";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "Додати";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "Захист вимкнено";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "Захист увімкнено";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "Захист Safari та DNS-захист увімкнено";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "Захист Safari увімкнено";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "Захист Safari та DNS-захист вимкнено";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "DNS-захист";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d запитів, %2$d зашифровано";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "Цю інформацію завантажено з сервісу WhoTrackMe.com";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "Більше";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "Ви намагалися додати дублікат фільтра. Цей фільтр вже наявний.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@ правил увімкнено";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "Увімкнено забагато правил: %@. Деякі з них буде вимкнено";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "Вимкніть деякі фільтри для правильної роботи";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "Можуть з'являтися деякі рекламні оголошення";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "Відкрийте AdGuard, щоб оновити фільтри та заблокувати нові оголошення";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "Відкрийте AdGuard Pro, щоб оновити ваші фільтри та блокувати новішу рекламу";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "DNS-фільтри";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "Заблоковано";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "Оброблено";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "Зашифровано";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "Дозволено";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "додано до Списку дозволів";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "додано до списку блокування";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "видалено зі списку дозволів";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "видалено зі списку блокування";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "Відкрийте <b>Параметри</b>";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "Відкрийте <b>Параметри</b>.";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "Виберіть <b>Safari</b>, а потім — <b>Блокувальники вмісту</b>.";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "Перейдіть до <b>Safari > Розширення</b>.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "Перейдіть до <b>Додатки > Safari > Розширення</b>.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>Увімкніть</b> усі розширення AdGuard.";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "<b>Увімкніть</b> кожен перемикач для AdGuard. Готово!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "Щоб увімкнути <b>Розширений захист</b>, відкрийте Safari, торкніть значка ліворуч від поля адреси, <br><br> %@ <br><br>потім торкніть <b>Керувати розширеннями</b> та увімкніть <b>AdGuard</b>.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "Блокувати запит";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "Додати домен до Списку дозволів";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "Відеоінструкція";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "Ви ввели недійсний upstream";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "Ви ввели неправильну IP-адресу";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "Недійсний DNS-протокол";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ ще не підтримується в iOS. Спробуйте додати інший сервер.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "Ви спробували додати дублікат DNS-сервера. Сервер з такою адресою уже в списку";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "Зберегти та вибрати";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "Зберегти";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "Скасувати";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "Видалити";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "Додати власний DNS-сервер";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "Змінити власний DNS-сервер";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "Системний список блокування";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "Системний Список дозволів";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "Подробиці";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "Загальні";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "Фільтрування";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "Категорія";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "Назва";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "Вебсайт";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "Домен";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "Сервер";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "Стан";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "Час";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "Розмір";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "Витрачений час";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "Тип";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "DNS-статус";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNS upstream";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS-відповідь";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "Відповідний фільтр";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "Відповідне правило";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "Початкова відповідь";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "Порожньо";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "Не вдалося відправити звіт про помилку, повторіть спробу";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "Ваш звіт про помилку успішно надіслано!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "Я приймаю <a href=%2$@>Ліцензійну угоду</a> та <a href=%1$@>Політику конфіденційності</a> AdGuard.";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "Запити";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "Щоразу при відвідуванні сайту надсилається запит. Вебсайти можуть надсилати приховані запити і викривати особисті дані. Корисно знати кількість таких запитів для розуміння проблеми.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "Заблоковані запити";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard фільтрує більшість DNS-запитів вашого телефону, блокуючи стеження та небезпечні запити\n\nОсь загальна кількість запитів, заблокованих AdGuard за обраний проміжок часу";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "Зашифровані запити";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "Кількість зашифрованих DNS-запитів. Для шифрування DNS-трафіку необхідно використовувати DNS-сервер з шифруванням.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "Середній час";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "Середній час обробки DNS-запиту. Чим швидший DNS-сервер, тим краще, і тим нижче буде це значення.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "Заощаджено трафіку";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard запобігає завантаженню вбудованих трекерів, зменшуючи використання даних вашого пристрою\n\nОсь загальний обсяг даних, який AdGuard заощадив за вибраний проміжок часу";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "Кількість компаній";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "Це кількість компаній, до яких було перенаправлено запити.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "Всі запити";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "Лише заблоковані";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "Лише дозволені";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "Немає";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "Активність";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d запитів";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d заблоковано";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "Увімкніть %@ в системних параметрах DNS";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "Щоб увімкнути вбудований DNS, виберіть <b>%@</b> у системних <b>Параметрах > Загальні > VPN і мережа > DNS</b>.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "Щоб використовувати вбудований DNS, виберіть <b>%@</b> у системних <b>Параметрах > Загальні > VPN і керування пристроями > DNS</b>.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "Рекомендуємо вимкнути Connectivity Assist у <b>Системних параметрах → Wi-Fi → Connectivity Assist</b>";
+"connectivity_assist_warning_badge_description" = "Рекомендуємо вимкнути Connectivity Assist у <b>Системних параметрах → Wi-Fi → Connectivity Assist</b>";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "Розкажіть нам чи задоволені ви роботою блокування реклами";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "Упевніться, що ви використовуєте <b>браузер Safari.</b><br> Наразі технічно неможливо блокувати рекламу в інших браузерах.<br> Відкрийте параметри захисту Safari та увімкніть всі необхідні списки фільтрів.<br> Перезапустіть Safari: вийдіть та відкрийте знову.";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "Версія";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "Оновлено";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "Кількість правил";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "Вебсайт";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "URL-адреса фільтра";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "Ви намагаєтесь додати правило, яке уже в списку";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "Обробка...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "Зачекайте, будь ласка...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "видалено з <u style=color:%@>списку дозволів</u>";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "додано до <u style=color:%@>списку дозволів</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "нове правило блокування в <u style=color:%@>правилах користувача</u>";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "немає правил користувача";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "Розширений захист";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "Фільтри безпеки ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS-захист";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "Власні фільтри";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "Підтримка користувацьких скриптів, блокування реклами на YouTube в Safari тощо";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "Блокування фішингу та зловмисних програм";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "Блокуйте запити стеження різних програм, які тихо збирають дані про вас";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "Використовуйте сторонні фільтри або ж створюйте власні";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "Головний екран";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "Екран захисту";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "Екран активності";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "Екран параметрів";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Захист Safari увімкнено";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Захист Safari вимкнено";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS-захист увімкнено";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS-захист вимкнено";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "Оновити фільтри";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "Кількість запитів";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "Кількість зашифрованих DNS-запитів";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "Середній час обробки DNS-запиту";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "Пошук";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "Увімкнути DNS-захист";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "Виберіть тип передплати";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "Введіть свою електронну адресу";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "Введіть свій пароль";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "Додайте власний фільтр блокування вмісту: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "Додати власний DNS-фільтр: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "Увімкнути фільтр: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "Вимкнути фільтр: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "Безуспішно";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "Вибрати DNS-сервер: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "Активувати преміум-функції ліцензійним ключем %@";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "Додати Правила користувача";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "Додати DNS-Правила користувача";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "Вимкнути програвач AdGuard";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>ПОПЕРЕДЖЕННЯ!</b> Увімкнення цих функцій може пошкодити інтернет-з'єднання або порушити вашу безпеку та приватність.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "Вас цікавлять нові функції AdGuard? Спробуйте наш <a href=\"%@\">канал бета</a>.";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "Список DNS-серверів для визначення вузлів DOH/DOT (якщо такі є)";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "Резервний DNS-сервер, який буде використано, якщо налаштований сервер недоступний. Порожній рядок означає, що системний DNS-сервер буде використовуватись в якості резервного. Рядок «none» означає, що резервний DNS-сервер не потрібно використовати взагалі.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Bootstrap-сервери";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "Bootstrap IP-адреса";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Upstream-адреса";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Fallback-сервери";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "Додати власну IP-адресу";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IP-адреса";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "Відповідати IP-адресою, встановленою самостійно";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "Фільтри";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNS-фільтри";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "Ця функція несумісна з режимом Вбудованого DNS";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "Ви досягли обмеження кількості підʼєднаних пристроїв для свого облікового запису.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "А ви знали, що YouTube змінив свої алгоритми, щоб показувати більше реклами?<br><br>І тепер, щоб блокувати її, вам треба:<br><br>1. Відкрити <a href=\"%@\">Safari</a>.<br><br>2. Open youtube.com.<br><br> Натиснути %@ «Поділитись».<br><br>3. Натиснути «Блокувати рекламу YouTube (з AdGuard)».";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "А ви знали, що YouTube змінив свої алгоритми, щоб показувати більше реклами?<br><br>І тепер, щоб блокувати її, вам треба:<br><br>1. Відкрити <a href=\"%@\">youtube.com</a> у Safari.<br><br>2. Натиснути %@ «Поділитись».<br><br>3. Натиснути «Блокувати рекламу YouTube (з AdGuard)».";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "Готово! Тепер вы можете дивитись YouTube без реклами.\n\nКоли розширення увімкнено, поруч з логотипом YouTube буде «з AdGuard».<br><br><b>Якщо ви перезавантажите сторінку, необхідно повторити кроки 3 та 4 знову.</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "Готово! Тепер вы можете переглядати YouTube без реклами.\n\nКоли розширення увімкнено, поруч з логотипом YouTube буде «з AdGuard».<br><br><b>Якщо ви перезавантажите сторінку, необхідно повторити кроки 2 та 3 знову.</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "Тепер YouTube без реклами! Проте після перезавантаження сторінки необхідно знову запустити це розширення.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "Це розширення слід запускати лише на YouTube.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "Це розширення вже виконується";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "Під час видалення реклами на YouTube трапилась невідома помилка";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "Це розширення AdGuard застаріло. В меню «аА» ви знайдете нове розширення AdGuard. Щоб почати користуватись ним, торкніть «аА», потім торкніть «Керувати розширеннями» та увімкніть AdGuard.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "Доступна нова версія розширення для iOS 15. Вона має більше можливостей та покращений інтерфейс. Не забудьте оновитись!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "Усталений інтервал";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "Щогодини";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "Кожні 3 години";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "Кожні 12 годин";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "Кожні 24 години";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "Інтервал оновлення програми";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "Додати власний DNS-сервер";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNS-сервер";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "Ви можете покращити приватність в інтернеті, зашифрувавши DNS-трафік. Для цього виберіть один із рекомендованих DNS-провайдерів.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "Сервер";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "Вебсайт";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "Недійсна URL-адреса";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "Введіть, будь ласка, посилання на YouTube";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "Помилка фільтрування";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "Не вдалось скомпілювати список блокування";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "Помилка користувацького скрипту";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "Не вдалось створити користувацький скрипт";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "AdGuard Player вимкнено";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "Обмін відео за допомогою AdGuard недоступний";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "Не вказано URL-адресу";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "Поділіться відео з YouTube до AdGuard, щоб дивитись його без реклами";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "Недійсна URL-адреса";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "Поділіться відео з YouTube до AdGuard, щоб дивитись його без реклами";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "Внутрішня помилка";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "Не вдалось поділитись посиланням до AdGuard";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "Невідома помилка";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "Щось пішло не так";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "Блокувальники вмісту AdGuard вимкнено в Параметрах — Safari. Увімкніть їх, щоб блокувати рекламу та стеження.";

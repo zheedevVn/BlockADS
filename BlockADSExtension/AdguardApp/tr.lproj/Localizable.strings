@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "Beklenmeyen bir hata oluştu. Destek ekibiyle iletişime geçin.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "Beklenmeyen bir hata nedeniyle kurallar dönüştürülemiyor. Destek ekibi ile iletişime geçin.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "Dönüştürücü JSON biçiminde başlatılamıyor.";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "İptal";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "Filtre kuralı dönüştürülemiyor. Kural metni geçersiz.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "Bu kullanıcı kuralları Safari'ye eklenemiyor";
+
+/* Alert title. On error. */
+"common_error_title" = "Hata";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "Bir şeyler ters gitti";
+
+/* Unknown error desription */
+"unknown_error_description" = "Lütfen bu hatayı desteğe bildirin.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "Filtreler Safari'ye yüklenemedi, bu nedenle son değişiklikleriniz uygulanmadı.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "Filtreler Safari'ye yüklenemedi. Kurallarınızı ve İzin Listenizi temizlemeyi deneyin veya kullanılan filtreler grubunu değiştirin.";
+
+/* NO Button caption in alert */
+"common_action_no" = "HAYIR";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "İzin listesi (ters çevrilmiş)";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "Değişiklikler uygulanıyor ...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ ms";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ s";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@M";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@K";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100M";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10K";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ KB";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ MB";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ GB";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "Yerel DNS çalışıyor";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "Yerel DNS çalışmıyor";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "Kullanıcı kuralları";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "Kendi kurallarınızı satır sonları ile ayırarak buraya girin";
+
+/* YES Button caption in alert */
+"common_action_yes" = "Evet";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "Koruma açık";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "Bazı içerik engelleyiciler devre dışı";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "Koruma kapalı";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "Ücretsiz deneyin\n7 gün ücretsiz, ardından %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/ay";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/yıl";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "Satın alımı geri yükle";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "Aylık";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "Yıllık";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "Ömür boyu";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "Hesabıma git";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "Hesabı sil";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "Silme işlemini onaylamak için AdGuard hesap ayarlarınıza yönlendirileceksiniz<br><br>Hesabınızı sildikten sonra e-posta adresinizi kullanarak tekrar giriş yapamazsınız";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "Satın al";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "Abonelik planları mevcut değildir. Lütfen internet bağlantınızı kontrol edin ve tekrar deneyin.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "Efsane Cuma 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "İlk yıl %50 indirim! Yıllık abonelikler için";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "Abone ol";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@, ardından %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ ücretsiz";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ / %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ başına %@, %d dönem boyunca";
+
+/* (LoginController) lost password button title */
+"lost_password" = "Parolanızı mı unuttunuz?";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "Bu e-posta adresine sahip kullanıcı bulunamadı. Lütfen önce %@ adresinden kaydolun.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "AdGuard hesabını kullan";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "Apple ile devam et";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "Google ile devam et";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "Facebook ile devam et";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "Premium hesabınızın süresi sona erdi";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "Dikkat";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "AdGuard hesabınıza başarıyla giriş yaptınız, ancak Premium sürümü etkinleştirmenize izin veren lisans anahtarı yok.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "AdGuard hesabınıza başarıyla giriş yaptınız! iOS için AdGuard Premium sürümü etkinleştirildi.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "AdGuard hesabınıza başarıyla giriş yaptınız, ancak Premium sürümü etkinleştirmenize izin veren lisans anahtarlarının süresi sona erdi.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "Satın alma işlemini geri yüklemeye çalışırken bir hata oluştu.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "Satın alma işlemi geri yüklendi! iOS için AdGuard Premium sürümü etkinleştirildi.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "Geri yüklenecek satın alma yok";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "Satın alma işlemi başarıyla tamamlandı! iOS için AdGuard Premium sürümü etkinleştirildi.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "Satın alma işleminiz gerçekleştirilirken bir hata oluştu.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "Özel";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "Etkin filtreler: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "Filtreler güncellendi: %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "Kendi kurallarınızı buraya ekleyebilirsiniz <a href=\"%@\">Kural söz dizimi hakkında </a> bu notu okuyun.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "AdGuard'ın filtrelemesini istemediğiniz alan adlarını buraya girin. Bu liste diğer ayarlara göre önceliklidir.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "Alan adlarını buraya girin. AdGuard, yalnızca bu siteler için Safari'de filtrelemeyi etkinleştirir.";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "Buraya satır sonları ile ayrılmış alan adlarını girin. AdGuard, bu alan adlarına tüm bağlantılara izin verir.";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "Bu Engel listesi <a href=\"%@\">AdGuard'ın DNS söz dizimini</a> destekler. Buraya satır sonları ile ayrılmış kuralları girin. AdGuard, bu kurallara uyan alan adlarına yapılan tüm bağlantıları engeller.";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "Güncelleniyor...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "Yeni kural ekle";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "Alan adı ekle";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||örnek.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "örnek.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "Wi-Fi adınız";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "Kural:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "Alan adı:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "Adı:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "Hata bildirimi gönderilemiyor. Cihazınızda e-posta yapılandırılmamış olabilir.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "Filtre güncelleme hatası";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "Güncelleme bulunamadı";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "Filtre güncellendi: %lu ";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "Sürüm %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "\"Kişisel VPN\" uygulamalarıyla uyumlu Bölünmüş Tünel";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "Diğer VPN uygulamalarıyla uyumlu olmayan Tam Tünel";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "Tam Tünel (VPN simgesi olmadan), diğer VPN uygulamalarıyla uyumsuz, daha az kararlı";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "Yerel";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "%2$d filtreden %1$d filtre etkin";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "Normal";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "Çıkış yapmak istediğinize emin misiniz?";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "VPN yapılandırması ile ilgili bir sorun var, lütfen destek ekibimizle iletişime geçin.";
+
+/* login error message */
+"login_error_message" = "Giriş yapılırken bir hata oluştu";
+
+/* purchase secription format */
+"purchase_description_format" = "AdGuard Aboneliği Şartları<br><br>• Ödeme, satın alma onayı ile iTunes Hesabınızdan tahsil edilecektir.<br><br>• Abonelik, geçerli sürenin bitiminden en az 24 saat önce otomatik yenileme kapatılmadığı sürece otomatik olarak yenilenir.<br><br>• Abonelik yenileme ücreti, geçerli sürenin bitiminden itibaren 24 saat içinde iTunes Hesabınızdan tahsil edilecektir.<br><br>• Satın aldıktan sonra Hesap Ayarlarınıza giderek aboneliğinizi yönetebilir ve otomatik yenilemeyi kapatabilirsiniz.<br><br>AdGuard <a href=%2$@>SKLS</a> ve <a href=%1$@>Gizlilik politikası</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "AdGuard'ın <a href=%2$@>SKLS</a> ve <a href=%1$@>Gizlilik Politikası</a>";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "Tamam";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "Gizlilik Politikası";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "Bir VPN oluşturulacaktır";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "Özel DNS ayarlarını kurmak için VPN gerekmektedir. Oluşturulan VPN yereldir, yani trafiğiniz herhangi bir sunucu üzerinden yönlendirilmeyecektir. Bu VPN profilini kullandığınızda herhangi bir veri toplamayız.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "Lütfen bekleyin...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "Tema";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "Diğer";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "Her biri 50.000'e kadar kural içeren 6 içerik engelleyici";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "Her biri 150.000'e kadar kural içeren 6 içerik engelleyici ve Gelişmiş koruma";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "Filtreler:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "Gelişmiş koruma";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "İçerik Engelleyicileri";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "Genel";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "Gizlilik";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "Sosyal";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "Diğer";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "Özel";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "Güvenlik";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "Önce VPN'i etkinleştirmeniz gerek";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "İstatistikleri sıfırla";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "Tüm istatistikler temizlenecektir!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "Sıfırla";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "Sil";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "VPN profilini kaldır";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "VPN profilinizi silmek ve DNS korumasını devre dışı bırakmak istediğinize emin misiniz?";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "Bir hata oluştu";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "VPN profiliniz silinirken bir şeyler ters gitti";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "%@ kural kullanılıyor";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "Safari ayarlarında devre dışı bırakılmış";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "Koruma ayarlarında devre dışı";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "Safari'ye yükleniyor...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "%1$@ kural sınırına ulaşıldı. Uygulama doğru çalışmayabilir. Lütfen ekstra kuralları devre dışı bırakın. Şu anda %3$@ kuraldan %2$@ kadarı kullanılmakta; %4$@ kural devre dışı bırakıldı.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "Filtreler güncellenmedi";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "Bu lisans, çok fazla cihazda etkinleştirildi.\nLisansın kullanılmayan cihazlarla olan bağlantısını sitedeki kişisel hesabınızda kaldırabilirsiniz: adguard.com";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "Bu işlem uzantısını kullanabilmeniz için önce, %1$@ ilk yapılandırmayı gerçekleştirmek zorundadır. Bunu yapmak için ana %2$@ uygulamasını başlatın.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "İçerik engelleyicinin devre dışı bırakıldığını unutmayın. Bu, reklamların AdGuard ayarlarına bakılmaksızın filtrelenmeyeceği anlamına gelir. Filtrelemeye başlamak için lütfen Safari ayarlarından AdGuard İçerik Engelleyiciyi etkinleştirin.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "Ana makine adı temin edilemedi. Sayfa henüz yüklenmemiş olabilir.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "Bu sitenin güvenlik politikası AdGuard Asistanı başlatmanıza izin vermiyor.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "Safari işlem uzantısı başlatılırken beklenmeyen bir hata oluştu. Bu tekrar olursa lütfen AdGuard Destek ile iletişime geçin.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "Uyarı";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "Azami filtre kuralı miktarını aştınız.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "Etkin";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "Devre dışı";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "Ana sayfa: ";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "Filtreyi sil";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "Bu filtreyi silmek istediğinizden emin misiniz?";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "Sürüm %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009 — %@ AdGuard Software Ltd.\nTüm hakları saklıdır. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "Giriş yap";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "Çıkış";
+
+/* (AboutViewController) Login title */
+"common_license" = "Lisans";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "Yanlış e-posta veya parola";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "Hesap engellenmiştir";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "Hesap geçici olarak kilitlenmiştir";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "Geçersiz 2FKD tokenı";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "Wi-Fi istisnaları";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "DNS koruması, aşağıda listelenen Wi-Fi ağları için çalışmaz";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "İstisna ekle";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "Mobil veriyi filtrele";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "Wi-Fi'yi filtrele";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "Mobil verideyken DNS koruması";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "Wi-Fi'deyken DNS koruması";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "İzin listesi";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "İzin listesi";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "Engel listesi";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "Safari kullanıcı kuralları";
+
+/* (ListOfRulesModel) title for export */
+"export" = "Dışa aktar";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "Düzenleyiciyi aç";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "Safari kullanıcı kuralları ekle";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "Özel izin listesi kuralları ekle";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "Özel ters çevrilmiş izin listesi kuralları ekle";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "Özel DNS izin listesi kuralları ekle";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "Özel DNS engel listesi kuralları ekle";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "Temizle";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "Kaydet";
+
+/* (ListOfRulesModel) title for import */
+"import" = "İçe aktar";
+
+/* "Disabled" title */
+"disabled" = "Devre dışı";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "İzin listesinden kaldır";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "Engel listesinden kaldır";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "İzin listesine ekle";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "Engel listesine ekle";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "Kimlik avı sitelerinin ve diğer tehlikeli alan adlarının engellenmesine izin verin. Premium kullanıcılar tarafından kullanılabilir";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "Üçüncü taraf filtreleri eklemeye izin verir. Premium kullanıcılar için kullanılabilir";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "Ses ve video oynatıcılar";
+
+/*(LogCategory) comments category*/
+"comments" = "Yorumlar";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "Müşteri etkileşimi";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "Porno reklamcılığı";
+
+/*(LogCategory) advertising category*/
+"advertising" = "Reklamcılık";
+
+/*(LogCategory) essential category*/
+"essential" = "Temel";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "Site analizleri";
+
+/*(LogCategory) social media category*/
+"social_media" = "Sosyal medya";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "Diğer";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "Mobil analizleri";
+
+/*(LogCategory) hosting category*/
+"hosting" = "Barındırma";
+
+/*(LogCategory) unknown category*/
+"unknown" = "Bilinmeyen";
+
+/*(LogCategory) extensions category*/
+"extensions" = "Uzantılar";
+
+/*(ListOfRules) Select title */
+"common_select" = "Seç";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "Düzenle";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "Sil";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "Hepsini seç";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "Alan adı ekle";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "Yeni kural ekle";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "Filtre ekle";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "Reklamları kaldıran filtre listeleri";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "İzlemeyi önleyen filtre listeleri";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "Sosyal medya araçlarını gizleyen filtre listeleri (\"Beğen\" düğmeleri, vb.)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "Web sayfalarındaki rahatsız edici öğeleri engelleyen filtre listeleri. \"Rahatsız edici\" tanımı öznel olabilir ve listenin yazarına bağlıdır";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "Bilinen çevrimiçi tehditleri engelleyen filtre listeleri";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "Farklı amaçlar için çeşitli filtre listeleri";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "Belirli dillerdeki siteleri hedefleyen filtre listeleri";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "El olarak eklediğiniz filtre listeleri";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "Kullanıcı kuralları, DNS koruması, arayüz ve yetkilendirme ayarları dâhil tüm ayarlar sıfırlanacaktır. Bu işlem geri alınamaz. Ayarlar sıfırlansın mı?";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "Etkinlik günlüğünü sıfırla";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "Bütün etkinlik kayıtları silinecektir!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 saat";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "Bugün";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 gün";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 gün";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "Her zaman";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "İçerik engelleyiciler güncelleniyor...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "Filtreler yükleniyor...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "Kurallar dönüştürülüyor...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "Yeni özel filtre";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "Yeni DNS filtresi";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "Bir şeyler ters gitti veya özel filtrelemeye sahip dosyanın biçimi yanlış";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "Özel filtreyi düzenle";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "Ekle";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "Koruma kapalı";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "Koruma açık";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "Safari ve DNS koruması açık";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "Safari Koruması açık";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "Safari ve DNS koruması kapalı";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "DNS koruması";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d istek, %2$d şifrelenmiş";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "Bu bilgi WhoTrackMe.com hizmetinden yüklendi";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "Daha fazla";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "Yinelenen bir filtre eklemeye çalıştınız. Bu filtre zaten listede var.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@ kural etkin";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "Çok fazla kural etkin: %@. Bazı kurallar devre dışı bırakılacaktır";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "Doğru çalışma için bazı filtreleri kapatın";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "Bazı reklamlar görünebilir";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "Filtrelerinizi güncellemek ve yeni reklamları engellemek için AdGuard'ı açın";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "Filtrelerinizi güncellemek ve yeni reklamları engellemek için AdGuard Pro'yu açın";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "DNS filtreleri";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "Engellenen";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "İşlendi";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "Şifrelenmiş";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "İzin verilen";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "izin listesine eklendi";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "engel listesine eklendi";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "izin listesinden kaldırıldı";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "engel listesinden kaldırıldı";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "<b>Ayarları</b> açın";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "<b>Ayarları</b> açın.";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "<b>Safari'ye</b> dokunun, aşağı kaydırın ve <b>İçerik engelleyiciler'e</b> dokunun.";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "<b>Safari > Uzantılar</b> öğesine gidin.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "<b>Uygulamalar > Safari > Uzantılar</b> öğesine gidin.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "Tüm AdGuard uzantılarını <b>etkinleştirin</b>.";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "Tüm AdGuard geçişlerini <b>açık</b> olarak ayarlayın. Başlayabilirsiniz!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "<b>Gelişmiş</b> koruma için Safari'yi açın, URL alanının sol tarafındaki simgesine dokunun,<br><br> %@ <br><br>sonra <b>Uzantıları yönet</b> öğesine dokunun ve <b>AdGuard</b> geçişini açın.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "İsteği engelle";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "İzin listesine alan adı ekle";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "Video Eğitimi";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "Geçersiz üst sunucu girdiniz";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "Geçersiz bir IP adresi girdiniz";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "Geçersiz DNS protokolü";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ henüz iOS tarafından desteklenmiyor. Farklı üst kaynak eklemeyi deneyin.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "Yinelenen bir DNS sunucusu eklemeye çalıştınız. Belirtilen üst kaynağa sahip sunucu zaten listede var";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "Kaydet ve seç";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "Kaydet";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "İptal";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "Sil";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "Özel DNS sunucusu ekle";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "Özel DNS sunucusunu düzenle";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "Sistem Engel Listesi";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "Sistem İzin listesi";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "Ayrıntılar";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "Genel";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "Filtreleme";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "Kategori";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "Adı";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "Site";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "Alan adı";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "Sunucu";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "Durum";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "Süre";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "Boyut";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "Geçen süre";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "Tür";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "DNS durumu";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "DNS üst sunucusu";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "DNS yanıtı";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "Eşleşen filtre";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "Eşleşen kural";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "Gerçek yanıt";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "Boş";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "Hata raporu gönderilemedi, lütfen tekrar deneyin";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "Hata bildiriminiz başarıyla gönderildi!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "AdGuard'ın <a href=%2$@>SKLS</a> ve <a href=%1$@>Gizlilik Politikasını</a> kabul ediyorum.";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "İstekler";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "Bir siteyi her ziyaret ettiğinizde, bir istek gönderilir. Siteler gizli istekler gönderebilir ve kişisel verileri sızdırabilir. Bu sorunun kapsamını gerçekleştirmek için toplam istek sayısını bilmek yararlıdır.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "Engellenen istekler";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard, telefonunuzun DNS isteklerinin çoğunu filtreleyerek izleme ve tehlikeli olanları engeller\n\nİşte seçilen zaman aralığı için AdGuard tarafından engellenen toplam istek sayısı";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "Şifrelenmiş istekler";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "Şifrelenmiş DNS isteklerinin sayısı. DNS trafiğinizin şifrelenebilmesi için şifrelenmiş bir DNS sunucusu kullanmanız gerekir.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "Ortalama süre";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "Bir DNS isteğininin işlenmesi için geçen ortalama süre. Ne kadar hızlı DNS sunucusu kullanırsanız, o kadar düşük olur.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "Veri tasarrufu";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard, cihazınızın uygulama içi izleyicileri yüklenmesini önleyerek cihazınızın veri kullanımını azaltır.\n\nİşte seçilen zaman aralığı için AdGuard tarafından tasarruf edilen toplam veri miktarı";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "Şirket sayısı";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "Bu istekleri yönlendiren şirketlerin sayısıdır.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "Tüm istekler";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "Yalnızca engellenenler";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "Yalnızca izin verilenler";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "Hiçbiri";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "Etkinlik";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d istek";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d engellendi";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "DNS ayarlarınızda %@ uygulamasını etkinleştirin";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "Yerel DNS'i kullanmak için <b>Sistem ayarları > Genel > VPN ve Ağ > DNS'de <b>%@</b> öğesini seçin</b>.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "Yerel DNS'i kullanmak için <b>Sistem ayarları > Genel > VPN ve Cihaz Yönetimi > DNS'de <b>%@</b> öğesini seçin</b>.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "<b>Sistem ayarları → Wi-Fi → Bağlantı Yardımı</b> öğesinden Bağlantı Yardımı özelliğini devre dışı bırakmanızı öneririz";
+"connectivity_assist_warning_badge_description" = "<b>Sistem ayarları → Wi-Fi → Bağlantı Yardımı</b> öğesinden Bağlantı Yardımı özelliğini devre dışı bırakmanızı öneririz";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "Şimdiye kadarki reklam engelleme deneyiminden memnun olup olmadığınızı bize söyleyin";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "<b>Safari tarayıcısını</b> kullandığınızdan emin olun.<br>Şu anda diğer tarayıcılarda içeriği engellemek teknik olarak imkansızdır.<br>Safari koruma ayarlarına ilerleyin ve gerekli tüm filtre listelerini etkinleştirin.<br>Safari uygulamasını yeniden başlatın: çıkın ve tekrar açın.";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "Sürüm";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "Güncellendi";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "Kural sayısı";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "Site";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "Abonelik URL'si";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "Zaten listede olan kuralı eklemeye çalışıyorsunuz";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "İşleniyor...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "Lütfen, bir saniye bekleyin...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "<u style=color:%@>izin listesinden</u> kaldırıldı";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "<u style=color:%@>izin listesine</u> eklendi";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "<u style=color:%@>kullanıcı kurallarında</u> yeni bir engelleme kuralı var";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "başka kullanıcı kuralı yok";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "Gelişmiş koruma";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "Güvenlik filtreleri ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "DNS koruması";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "Özel filtreler";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "Safari'deki YouTube reklamları gibi karmaşık reklamları engellemek için geliştirilmiş yöntemler";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "Kimlik avını, kötü amaçlı yazılımları ve şüpheli içeriği engelleyin";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "Sizin hakkınızda sessizce veri toplayan uygulama içi izleyicileri engelleyin";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "Üçüncü taraf filtreleri kullanın veya kendinizinkini oluşturun";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "Ana ekran";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "Koruma ekranı";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "Aktivite ekranı";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "Ayarlar ekranı";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "Safari koruması etkin";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "Safari koruması devre dışı";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "DNS koruması etkin";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "DNS koruması devre dışı";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "Filtreleri güncelle";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "İstek sayısı";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "Şifrelenmiş DNS isteklerinin sayısı";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "DNS isteğini işlemek için ortalama süre";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "Ara";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "DNS korumasını etkinleştir";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "Abonelik türünüzü seçin";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "E-postanızı buraya girin";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "Parolanızı buraya girin";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "Özel içerik engelleyici filtresi ekle: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "Özel DNS filtresi ekle: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "Filtreyi etkinleştir: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "Filtreyi devre dışı bırak: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "Başarısız";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "DNS sunucusu seç: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "Premium özelliklerini %@ lisans anahtarıyla etkinleştir";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "Kullanıcı Kuralı Ekle";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "DNS Kullanıcı Kuralı Ekle";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "AdGuard Oynatıcıyı devre dışı bırak";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>UYARI!</b> Bu özelliklerin etkinleştirilmesi İnternet bağlantısını kesebilir veya güvenliğinizi ve gizliliğinizi tehlikeye atabilir.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "Harika yeni AdGuard özellikleriyle ilgileniyor musunuz? <a href=\"%@\">Beta kanalımızı</a> deneyin.";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "DOH/DOT ana makine adlarını (varsa) çözmek için kullanılacak düz DNS sunucularının listesi";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "Yapılandırılmış sunucu mevcut olmadığında kullanılacak olan bir DNS çözümleyicisi. Boş bırakırsanız, yedek olarak sistem DNS'sini kullanmak anlamına gelir. \"none\" ifadesi, hiçbir şekilde geri dönüş olmadığı anlamına gelir.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "Önyükleme sunucuları";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "IP adresi önyükleme";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "Üst kaynak adresi";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "Yedek sunucular";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "Özel IP ekle";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "IP adresi";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "Elle ayarlanmış bir IP adresi ile yanıt verin";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "Filtreler";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "DNS Filtreleri";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "Bu seçenek yerel DNS moduyla uyumlu değil";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "Setapp hesabınıza maksimum sayıda cihaz bağladınız.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "YouTube'un size daha fazla reklam göstermek için algoritmasını değiştirdiğini biliyor muydunuz?<br><br>Şimdi onları engellemek için yapmanız gerekenler:<br><br>1. <a href=\"%@\">Safari'yi</a> açın.<br><br>2. youtube.com'u açın.<br><br>3. %@ Paylaş düğmesine dokunun.<br><br>4. \"YouTube Reklamlarını Engelle (AdGuard tarafından)\" öğesine dokunun.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "YouTube'un size daha fazla reklam göstermek için algoritmasını değiştirdiğini biliyor muydunuz?<br><br>Şimdi onları engellemek için yapmanız gerekenler:<br><br>1. Safari'de <a href=\"%@\">youtube.com'u</a> açın.<br><br>2. %@ Paylaş düğmesine dokunun.<br><br>3. \"YouTube Reklamlarını Engelle (AdGuard tarafından)\" öğesine dokunun.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "Bitti! Artık YouTube'u reklamsız izleyebilirsiniz.\n\nUzantı etkinleştirildiğinde, YouTube logosunun yanında \"AdGuard ile\" bir başlık görüntülenir.<br><br><b>Sayfayı yeniden yüklerseniz 3. ve 4. adımları yeniden yapmanız gerekir.</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "Bitti! Artık YouTube'u reklamsız izleyebilirsiniz.\n\nUzantı etkinleştirildiğinde, YouTube logosunun yanında \"AdGuard ile\" bir başlık görüntülenir.<br><br><b>Sayfayı yeniden yüklerseniz 2. ve 3. adımları yeniden yapmanız gerekir.</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "YouTube artık reklamsız! Sayfayı her yeniden yüklediğinizde bu uzantıyı yeniden çalıştırmanız gerekecek.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "Bu uzantı yalnızca YouTube için çalışır.";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "Uzantı zaten yürütüldü";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "YouTube reklamları kaldırılırken bilinmeyen bir hata oluştu";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "Bu eylem uzantısı güncel değil ancak yeni AdGuard Web Safari eklentisi aA menüsünde mevcut. Yeni uzantıyı kullanmaya başlamak için aA menüsünü açın, Uzantıları Yönet'e dokunun ve AdGuard düğmesini açın.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "Bu uzantının yeni bir sürümü iOS 15 için mevcut. Daha fazla özelliğe ve geliştirilmiş bir kullanıcı arayüzüne sahiptir. Güncellemeyi unutmayın!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "Varsayılan süre";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "Her saat";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "Her 3 saatte";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "Her 12 saatte";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "Her 24 saatte";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "Arka planda uygulama yenileme sıklığı";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "Özel DNS sunucusu ekle";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "DNS sunucusu";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "DNS trafiğini şifreleyerek çevrimiçi gizliliğinizi artırabilirsiniz. Bunu yapmak için önerilen DNS sağlayıcılarından birini seçin.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "Sunucu";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "Site";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "Geçersiz URL";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "Lütfen YouTube'a bir bağlantı sağlayın";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "Filtreleme hatası";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "Engel listesi derlenemedi";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "Kullanıcı betiği hatası";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "Kullanıcı betiği oluşturulamadı";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "AdGuard Oynatıcı devre dışı";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "AdGuard ile video paylaşımı mevcut değil";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "URL sağlanmadı";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "YouTube videolarını reklamsız izlemek için AdGuard ile paylaşın";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "Geçersiz URL";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "YouTube videolarını reklamsız izlemek için AdGuard ile paylaşın";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "Dâhili hata";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "AdGuard bağlantısı paylaşılamadı";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "Bilinmeyen hata";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "Bir şeyler ters gitti";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "AdGuard içerik engelleyicileri, Safari ayarlarında devre dışı bırakılmış. Reklamları ve izleyicileri engellememize izin vermek için etkinleştirin.";

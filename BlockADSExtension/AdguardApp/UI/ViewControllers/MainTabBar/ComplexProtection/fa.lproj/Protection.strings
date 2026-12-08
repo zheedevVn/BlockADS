@@ -1,0 +1,74 @@
+/* Class = "UILabel"; text = "premium"; ObjectID = "7ma-TB-Yab"; */
+"7ma-TB-Yab.text" = "پریمیوم";
+
+/* Class = "UILabel"; text = "Safari protection"; ObjectID = "884-Hm-mb6"; */
+"884-Hm-mb6.text" = "حفاظت سافاری";
+
+/* Class = "UILabel"; text = "Enhanced functionality for ultimate ad blocking and content filtering"; ObjectID = "9wg-p1-Dh8"; */
+"9wg-p1-Dh8.text" = "عملکرد بهبودیافته برای مسدودکردن تبلیغات نهایی و پالایش محتوا";
+
+/* Class = "UILabel"; text = "YouTube ad blocking"; ObjectID = "AZY-QZ-8d9"; */
+"AZY-QZ-8d9.text" = "مسدودسازی تبلیغات یوتیوب";
+
+/* Class = "UILabel"; text = "AdGuard VPN"; ObjectID = "Hnw-bh-Bgh"; */
+"Hnw-bh-Bgh.text" = "AdGuard VPN";
+
+/* Class = "UILabel"; text = "Advanced protection"; ObjectID = "Lsa-74-hd5"; */
+"Lsa-74-hd5.text" = "حفاظت پیشرفته";
+
+/* Class = "UILabel"; text = "Advanced protection"; ObjectID = "OxY-0X-J4W"; */
+"OxY-0X-J4W.text" = "حفاظت پیشرفته";
+
+/* Class = "UILabel"; text = "premium"; ObjectID = "P9C-72-GAw"; */
+"P9C-72-GAw.text" = "پریمیوم";
+
+/* Class = "UILabel"; text = "This Safari extension removes ads and ad leftovers, and revives the Autoplay feature on YouTube"; ObjectID = "Sry-3f-FQj"; */
+"Sry-3f-FQj.text" = "این افزونه Safari تبلیغات و اگهی‌های باقی‌مانده را حذف می‌کند و ویژگی Autoplay را در YouTube احیا می‌کند";
+
+/* Class = "UILabel"; text = "Uses enhanced functionality for ultimate ad blocking and content filtering"; ObjectID = "WOG-Hk-11z"; */
+"WOG-Hk-11z.text" = "استفاده از عملکرد بهبود یافته برای مسدود کردن تبلیغات و پالایش محتوا";
+
+/* Class = "UILabel"; text = "Block YouTube Ads (by AdGuard)"; ObjectID = "XXP-EO-M4h"; */
+"XXP-EO-M4h.text" = "مسدود کردن تبلیغات YouTube (توسط AdGuard)";
+
+/* Class = "UILabel"; text = "Blocks ads even on the websites that try to circumvent ad blocking"; ObjectID = "ZgQ-6Q-ytX"; */
+"ZgQ-6Q-ytX.text" = "مسدودسازی تبلیغات حتی در تارنماهایی که سعی در دور زدن مسدودسازی تبلیغات دارند";
+
+/* Class = "UILabel"; text = "Connectivity Assist may conflict with DNS protection"; ObjectID = "caw-n1-Lb1"; */
+"caw-n1-Lb1.text" = "Connectivity Assist ممکن است با محافظت DNS تعارض داشته باشد";
+
+/* Class = "UILabel"; text = "DNS protection"; ObjectID = "cnF-td-Ba1"; */
+"cnF-td-Ba1.text" = "محافظت DNS";
+
+/* Class = "UILabel"; text = "Requires access to web pages' contents but uses it only for ad blocking"; ObjectID = "i0Z-fi-Rc0"; */
+"i0Z-fi-Rc0.text" = "نیاز به دسترسی به محتوای صفحات وب دارد اما فقط برای مسدود کردن تبلیغات استفاده می‌شود";
+
+/* Class = "UILabel"; text = "YouTube ad blocking"; ObjectID = "kDM-2d-bRK"; */
+"kDM-2d-bRK.text" = "مسدودسازی تبلیغات یوتیوب";
+
+/* Class = "UILabel"; text = "free"; ObjectID = "l1g-hs-4EK"; */
+"l1g-hs-4EK.text" = "رایگان";
+
+/* Class = "UIButton"; normalTitle = "Purchase license"; ObjectID = "pv0-hE-9gb"; */
+"pv0-hE-9gb.normalTitle" = "خرید مجوز";
+
+/* Class = "UILabel"; text = "Blocks complex ads, such as YouTube ads in Safari"; ObjectID = "rm0-Ip-riS"; */
+"rm0-Ip-riS.text" = "مسدود کردن تبلیغات پیچیده مانند تبلیغات یوتیوب در Safari";
+
+/* Class = "UILabel"; text = "Uses sophisticated multi-level filtering rules"; ObjectID = "rr4-ic-Pg8"; */
+"rr4-ic-Pg8.text" = "از رویه‌های پالایش چند سطحی پیشرفته استفاده می‌کند";
+
+/* Class = "UILabel"; text = "Works alongside the AdGuard ad blocker"; ObjectID = "tKQ-Yn-fgL"; */
+"tKQ-Yn-fgL.text" = "در کنار مسدود کننده تبلیغات AdGuard کار می کند";
+
+/* Class = "UILabel"; text = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests"; ObjectID = "teo-vm-NRJ"; */
+"teo-vm-NRJ.text" = "این ماژول حریم خصوصی شما را با مسدود کردن ردیاب های درون برنامه و رمزگذاری درخواست DNS شما افزایش می‌دهد";
+
+/* Class = "UILabel"; text = "Not installed"; ObjectID = "vNo-hV-l4c"; */
+"vNo-hV-l4c.text" = "نصب نشده است";
+
+/* Class = "UILabel"; text = "Blocks ads and trackers on websites opened in Safari"; ObjectID = "vlx-BS-A2y"; */
+"vlx-BS-A2y.text" = "این ماژول، تبلیغات و ردیاب ها را در تارنماهایی که در مرورگر Safari گشایش می یابند، مسدود می کند";
+
+/* Class = "UILabel"; text = "Protection"; ObjectID = "wyK-CX-EwT"; */
+"wyK-CX-EwT.text" = "حفاظت";

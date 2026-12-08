@@ -1,0 +1,1318 @@
+/* (AEService) The default message for an unknown error. */
+"support_unexpected_error" = "یک خطای غیرمنتظره رخ داده است.لطفا با تیم پشتیبانی تماس بگیرید.";
+
+/* (AESFilterConverter) Error occured when checking of the result from JSON converter. */
+"support_rule_converting_error" = "دستورات را نمیتوان تبدیل کرد.خطای غیر منتظره رخ داد.لطفا با تیم پشتیبانی تماس بگیرید.";
+
+/* (AEService) Service errors descriptions */
+"json_converting_error" = "تبدیلگر به جی فرمت اِس اُ اِن را نمیتوان مقدار دهی اولیه کرد!";
+
+/* (Action Extension - Adguard Assistant) Assistant UI. Title for 'close icon' button */
+"common_action_cancel" = "لغو";
+
+/* (AEService) Service errors descriptions */
+"rule_converting_error" = "دستور فیلتر را نمیتوان تبدیل کرد.دستور متن نامعتبر است.";
+
+/* (AEUIUtils) User filter convertering error description. */
+"filter_rules_converting_error" = "دستورات فیلتر کاربر را نمیتوان فیلتر کرد.یکی از دستورات حاوی خطا است.دستور بعدی در موقعیت فعلی مکان نما را بررسی کنید.";
+
+/* Alert title. On error. */
+"common_error_title" = "خطا";
+
+/* Something went wrong title for unknown error */
+"something_went_wrong_title" = "مشکلی وجود دارد";
+
+/* Unknown error desription */
+"unknown_error_description" = "لطفاً این خطا را به پشتیبانی گزارش دهید.";
+
+/* (AEService) Service errors descriptions */
+"safari_filters_loading_error" = "فیلترها را نمی‌توان در سافاری بارگیری کرد. بنابراین، تغییرات اخیر شما اعمال نخواهد شد.";
+
+/* (AppDegelate) Alert message. When converting rules process finished in foreground updating. */
+"load_to_safari_error" = "فیلترها را نمی‌توان در سافاری بارگیری کرد. سعی کنید دستورات خود را پاک کرده و در لیست سفید قرار دهید یا مجموعه فیلترهای مورد استفاده را تغییر دهید.";
+
+/* NO Button caption in alert */
+"common_action_no" = "خیر";
+
+/* Main Controller. Inverted whitelist cell caption */
+"inverted_whitelist_title" = "لیست سفید (معکوس شده)";
+
+/* (MainPageController) Text to indicate changes processing */
+"applying_changes" = "اِعمال تغییرات...";
+
+/* (MainPageController) Text for seconds units (ms) milliseconds */
+"ms_unit" = "%@ هـ ثــ";
+
+/* (MainPageController) Text for seconds units (s) seconds */
+"s_unit" = "%@ ثانیه";
+
+/* (MainPageController) Text for data units (M) Millions */
+"millions_unit" = "%@مـ";
+
+/* (MainPageController) Text for data units (K) Kilo, Thousands */
+"thousands_unit" = "%@هـ";
+
+/* (MainPageController) Text for data units 100000000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"hundred_millions_unit" = "%@100M";
+
+/* (MainPageController) Text for data units 10000 for China, Korea and Japan, it shouldn't be translated in other languages */
+"ten_thousands_unit" = "%@10K";
+
+/* Bytes infromation unit */
+"b_unit" = "%@ B";
+
+/* Kilobytes infromation unit */
+"kb_unit" = "%@ کیلوبایت";
+
+/* Megabytes infromation unit */
+"mb_unit" = "%@ مگابایت";
+
+/* Gigabytes infromation unit */
+"gb_unit" = "%@ گیگابایت";
+
+/* (MainPageController) Native DNS is working title */
+"native_dns_working" = "DNS بومی در حال استفاده است";
+
+/* (MainPageController) Native DNS is not working title */
+"native_dns_not_working" = "DNS بومی استفاده نمی‌شود";
+
+/* (User Filter Screen) Title */
+"user_filter_title" = "فیلتر کاربر";
+
+/* (User Filter Screen) User Filter input helper */
+"user_filter_helper" = "دستورات دستی خود را اینجا وارد کنید، با شکستن خط از هم جدا میشوند";
+
+/* YES Button caption in alert */
+"common_action_yes" = "بله";
+
+/* (MainController) login status caption on main screen */
+"protection_enabled_caption" = "حفاظت فعال شده است";
+
+/* (MainController) login status caption on main screen */
+"protection_partly_enabled_caption" = "برخی مسدودسازی های محتوا غیرفعال شده اند";
+
+/* (MainController) login status caption on main screen */
+"protection_disabled_caption" = "حفاظت غیرفعال شده است";
+
+/* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
+"upgrade_button_title" = "رایگان امتحان کنید\n7 روز رایگان، سپس %@";
+
+/* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
+"upgrade_button_subscription_price_month" = "%@/ماه";
+
+/* (GetProTableController) upgrade button title for year; looks like '$1.00/year' */
+"upgrade_button_subscription_price_year" = "%@/سال";
+
+/* (LicenseProductChoiceCell) restore purchase button title */
+"restore_purchase_button_title" = "بازیابی خرید";
+
+/* (FreeLicenseStateTableViewModel) One month subscription title */
+"one_month_subscription_title" = "ماهانه";
+
+/* (FreeLicenseStateTableViewModel) One year subscription title */
+"one_year_subscription_title" = "سالانه";
+
+/* (FreeLicenseStateTableViewModel) title for permanent subscription */
+"permanent_subscription_title" = "دائمی";
+
+/* (PremiumLicenseStateView) Title for button that leads to account page in Safari */
+"go_to_my_account_title" = "به حساب کاربری من برو";
+
+/* (LicensePageViewController) Delete account action title */
+"license_delete_account_title" = "حذف حساب";
+
+/* (DeleteAccountBottomAlertController) Delete account description */
+"delete_account_description_format" = "شما به تنظيمات حساب کاربری AdGuard خود هدایت می‌شوید تا تایید حذف را انجام دهید<br><br>بعد از حذف حساب کاربری خود، دیگر قادر به ورود مجدد با رایانشانی نخواهید بود";
+
+/* (GetProTableController) upgrade button title for lifetime license */
+"upgrade_lifetime_button_title" = "خرید";
+
+/* (GetProTableController) missing purchase alert message */
+"upgrade_missing_purchase_message" = "طرح‌های اشتراک در دسترس نیست. لطفاً اتصال اینترنت خود را بررسی کنید و دوباره امتحان کنید.";
+
+/* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
+"intro_offer_banner_title" = "جمعه سیاه 2026";
+
+/* (LicenseProductChoiceCell) message of the fixed introductory offer banner creative */
+"intro_offer_banner_message" = "50% تخفیف برای سال اول! برای اشتراک‌های سالانه";
+
+/* (FreeLicenseStateTableViewModel) subscribe button title when a paid intro offer is active */
+"intro_offer_button_title" = "اشتراک";
+
+/* (FreeLicenseStateTableViewModel) subscribe button secondary text when a paid intro offer is active, e.g. '$0.99 for 1 month, then $29.99/year' */
+"intro_offer_button_secondary_format" = "%@، سپس %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary for a free trial, e.g. '7 days free' */
+"intro_offer_summary_free_trial_format" = "%@ رایگان";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid up front, e.g. '$2.99 for 1 month' */
+"intro_offer_summary_pay_up_front_format" = "%@ برای %@";
+
+/* (FreeLicenseStateTableViewModel) introductory offer summary paid as you go, e.g. '$0.99 per 1 month for 3 periods' */
+"intro_offer_summary_pay_as_you_go_format" = "%@ در هر %@ برای %d دوره";
+
+/* (LoginController) lost password button title */
+"lost_password" = "رمزعبور را گم کرده اید؟";
+
+/* (SignInController) user not found message */
+"user_not_found_message" = "هیچ کاربری با این آدرس ایمیل پیدا نشد. لطفا ابتدا در %@ ثبت‌نام کنید.";
+
+/* (SignInController) SignIn via AdGuard account title */
+"sign_in_via_adguard_title" = "از حساب ادگارد استفاده کنید";
+
+/* (SignInController) SignIn via Apple account title */
+"sign_in_via_apple_title" = "با حساب اپل پیش روید";
+
+/* (SignInController) SignIn via Google account title */
+"sign_in_via_google_title" = "با حساب گوگل پیش روید";
+
+/* (SignInController) SignIn via Facebook account title */
+"sign_in_via_facebook_title" = "با حساب فیسبوک پیش روید";
+
+/* (AEUIGetProViewController) message that appears if the account has expired */
+"premium_expired_message" = "اکانت پریمیوم شما منقضی شده است";
+
+/* (AEUIGetProViewController) title of the message that appears if the account has expired */
+"premium_expired_title" = "توجه";
+
+/* (AEUIGetProViewController) message that appears if the account is not premium */
+"not_premium_message" = "شما با موفقیت وارد اکانت AdGuard شده اید اما کلید مجوزی که اجازه فعالسازی نسخه پریمیوم را بدهد وجود ندارد";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in */
+"login_success_message" = "شما با موفقیت وارد اکانت AdGuard شده اید! نسخه پریمیوم AdGuard for iOS فعال شد.";
+
+/* (AEUIGetProViewController) message that appears when the user successfully logs in but all premium keys have expired */
+"login_premium_expired_message" = "شما با موفقیت وارد اکانت AdGuard شده اید اما کلیدهای مجوز نسخه پریمیوم منقضی شده اند.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase restoring */
+"restore_purchases_failure_message" = "یک خطا حین بازگرداندن خرید رخ داده است.";
+
+/* (AEUIGetProViewController) message that appears when purchase successfully restored */
+"restore_success_message" = "خرید بازگردانده شد! نسخه پریمیوم AdGuard for iOS فعال شد.";
+
+/* (AEUIGetProControllerViewController) this message showes when user try ro restore purchases but there is nothing to restore. */
+"nothing_to_restore_message" = "خریدی برای بازگرداندن وجود ندارد";
+
+/* (AEUIGetProViewController) message that appears when the purchase is successful */
+"purchase_success_message" = "خرید با موفقیت کامل شد!نسخه پریمیوم AdGuard for iOS فعال شد.";
+
+/* (AEUIGetProViewController) message that appears when an error occurred during purchase */
+"purchase_failure_message" = "یک خطا حین پردازش خرید شما رخ داد.";
+
+/* (GroupsController) Custom filter group name */
+"custom_group_name" = "دستي";
+
+/* (GroupsController) Filter group filter count format */
+"filter_group_filters_count_format" = "فیلترهای فعال شده: %d/%d";
+
+/* (GroupsController) Filters update time format */
+"filter_date_format" = "فیلتر بروز رسانی شده  : %@";
+
+/* (UserFilterController) blacklist description format */
+"blacklist_text_format" = "دستورات دستی خود را اینجا وارد کنید<br>این نکته <a href=\"%@\">درباره نحو دستور را بخوانید</a>.";
+
+/* (UserFilterController) whitelist description */
+"whitelist_text" = "نام دامنه ها را جداشده با خط جدید در اینجا وارد کنید. AdGuard برای این وب‌سایت‌ها فیلترینگ را در سافاری غیر فعال می‌کند.";
+
+/* (UserFilterController) inverted whitelist description */
+"inverted_whitelist_text" = "نام دامنه را اینجا وارد کنید.AdGuard فیلترینگ را در سافاری فقط برای این وبسایت ها فعال می کند.";
+
+/* (UserFilterController) dns whitelist description */
+"dns_whitelist_text" = "نام های دامنه را جداشده با خط جدید در اینجا وارد کنید. AdGuard همه ارتباطات به این دامنه ها را اجازه خواهد داد.";
+
+/* (UserFilterController) dns blocklist description */
+"dns_blacklist_text_format" = "این لیست سیاه از <a href=\"%@\">AdGuard's DNS نحو</a> پشتیبانی می کند. هر دستور را در خط جدید اینجا وارد کنید. AdGuard همه ارتباطات به دامنه های تطبیقی دستورات را فیلتر می کند.";
+
+/* (MainController) message that appers when filters updating */
+"update_filter_start_message" = "بروز رسانی...";
+
+/* (UserFilterController) add blocklist rule button title */
+"add_blacklist_rule_title" = "افزودن یک دستور";
+
+/* (UserFilterController) add whitelist domain button title */
+"add_whitelist_domain_title" = "افزودن یک دامنه";
+
+/* (UserFilterController) add blacklist rule placeholder */
+"add_blacklist_rule_placeholder" = "||example.org^";
+
+/* (UserFilterController) add whitelist domain placeholder */
+"add_whitelist_domain_placeholder" = "example.org";
+
+/* (UserFilterController) add wifi name placeholder */
+"add_wifi_name_placeholder" = "نام Wi-Fi شما";
+
+/* (UserFilterController) add blacklist rule caption */
+"add_blacklist_rule_caption" = "دستور:";
+
+/* (UserFilterController) add whitelist domain caption */
+"add_whitelist_domain_caption" = "دامنه:";
+
+/* (UserFilterController) add wifi name caption */
+"add_wifi_name_caption" = "نام:";
+
+/* (AESupport) Alert message if user have no e-mail account on device */
+"bug_report_sending_error" = "گزارش مشکل را نمیتوان ارسال کرد چون ایمیل بدرستی در دستگاه شما پیکربندی نشده است.";
+
+/* (MainController) Error on check filter uspdates */
+"filter_updates_error" = "خطای بروز رسانی فیلترها";
+
+/* (MainController) Message on main screen during update */
+"filters_noUpdates" = "بروز رسانی یافت نشد";
+
+/* (MainController) Message on main screen during update - count of updated filters */
+"filters_updated_format" = "%lu فیلتر بروز رسانی شده";
+
+/* (FiltersController) Filter Version format */
+"filter_version_format" = "نسخه %@";
+
+/* (DnsSettingController) split tunel mode description */
+"tunnel_mode_split_description" = "تقسیم تونل،سازگار با برنامه های \"وی پی اِن شخصی\"";
+
+/* (DnsSettingController) Full tunel mode description */
+"tunnel_mode_full_description" = "تونل-کامل،ناسازگار با سایر برنامه های VPN";
+
+/* (DnsSettingController) Full (without VPN icon) mode description */
+"tunnel_mode_full_without_icon_description" = "تونل-کامل(بدون آیکون VPN)،ناسازگار با سایر برنامه های VPN،کمتر پایدار";
+
+/* (DnsSettingController) AdGuard DNS implementation title */
+"adguard_dns_implementation_title" = "AdGuard";
+
+/* (DnsSettingController) Native DNS implementation title */
+"native_dns_implementation_title" = "بومی";
+
+/* MainMenuController - filters menu description */
+"filters_description_format" = "فعال شده %1$d از %2$d";
+
+/* DnsProviderDetailsController - regular dns protocol */
+"regular_dns_protocol" = "عادی";
+
+/* DnsProviderDetailsController - dns crypt protocol */
+"dns_crypt_protocol" = "DNSCrypt";
+
+/* DnsProviderDetailsController - dns over https protocol */
+"doh_protocol" = "DNS-over-HTTPS";
+
+/* DnsProviderDetailsController - dns over https rotocol */
+"dot_protocol" = "DNS-over-TLS";
+
+/* DnsProviderDetailsController - dns over quic rotocol */
+"doq_protocol" = "DNS-over-QUIC";
+
+/* GetProController - confirm logout text */
+"confirm_logout_text" = "آیا واقعا میخواهید خارج شوید؟";
+
+/* (APVPNManager)  PRO version. Error, which may occur in DNS Filtering module. When user turns on DNS Filtering functionality. */
+"support_vpn_configuration_problem" = "مشکلی با پیکربندی وی پی اِن وجود دارد.لطفا با تیم پشتیبانی تماس بگیرید.";
+
+/* login error message */
+"login_error_message" = "یک خطا حین ورود رخ داده است";
+
+/* purchase secription format */
+"purchase_description_format" = "شرایط اشتراک آدگارد<br><br>• پرداخت از حساب iTunes شما در هنگام تأیید خرید کسر می‌شود.<br><br>• اشتراک به‌طور خودکار تمدید می‌شود مگر اینکه تمدید خودکار حداقل ۲۴ ساعت قبل از پایان دوره جاری خاموش شود.<br><br>• هزینه تمدید اشتراک ظرف ۲۴ ساعت از پایان دوره جاری به حساب iTunes شما کسر می‌شود.<br><br>• می‌توانید اشتراک‌های خود را مدیریت کرده و تمدید خودکار را با مراجعه به تنظیمات حساب پس از خرید غیر فعال کنید.<br><br>آدگارد <a href=%2$@>EULA</a> و <a href=%1$@>سیاست حفظ حریم خصوصی</a>";
+
+/* lifetime purchase secription format */
+"lifetime_purchase_description_format" = "<a href=%2$@>قرارداد مجوز کاربر نهایی</a> و <a href=%1$@>سیاست حفظ حریم خصوصی</a> AdGuard\n";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"common_action_ok" = "تأیید";
+
+/* DnsSettingsController - alert button. This message is shown when the user first starts the VPN. */
+"privacy_policy_action" = "سیاست حریم خصوصی";
+
+/* DnsSettingsController - alert title. This message is shown when the user first starts the VPN. */
+"vpn_confirm_title" = "یک VPN ایجاد خواهد شد";
+
+/* DnsSettingsController - alert message. This message is shown when the user first starts the VPN. */
+"vpn_confirm_message" = "برای راه اندازی تنظیم DNS دستی، VPN نیاز است. VPN ایجاد شده محلی هست،یعنی ترافیک شما توسط هیچ سرور دیگری وقتی از این پروفایل VPN استفاده می کنید تغیییر مسیر داده نمی شود. ما هیچ داده ای جمع آوری نمی کنیم.";
+
+/* this message is shown during the login on the license screen */
+"loading_message" = "منتظر بمانید...";
+
+/* (AdvancedSettingsController) "Theme" header view title*/
+"theme_header_title" = "پوسته";
+
+/* (AdvancedSettingsController) "Other" header view title*/
+"other_header_title" = "ساير";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_common" = "6 مسدودکننده محتوا، هر کدام با حداکثر 50000 قانون";
+
+/* (AdvancedSettingsController) Content blocker description text */
+"cb_description_advanced_protection" = "6 مسدودکننده محتوا، هر کدام با حداکثر 150000 قانون، به علاوه محافظت پیشرفته";
+
+/* (ContentBlockerStateController) Enabled filters */
+"content_blocker_filters" = "فيلترها:";
+
+/* (ContentBlockersTableController) - Advanced protection title */
+"cb_screen_advanced_protection_title" = "حفاظت پیشرفته";
+
+/* (ContentBlockersTableController) - Content Blockers title */
+"cb_screen_content_blockers_title" = "مسدودکننده‌های محتوا";
+
+/* (ContentBlockersTableController) - General content blocker name */
+"cb_screen_content_blockers_general_name" = "عمومي";
+
+/* (ContentBlockersTableController) - Privacy content blocker name */
+"cb_screen_content_blockers_privacy_name" = "حریم خصوصی";
+
+/* (ContentBlockersTableController) - Social content blocker name */
+"cb_screen_content_blockers_social_name" = "اجتماعی";
+
+/* (ContentBlockersTableController) - Other content blocker name */
+"cb_screen_content_blockers_other_name" = "ساير";
+
+/* (ContentBlockersTableController) - Custom content blocker name */
+"cb_screen_content_blockers_custom_name" = "دستي";
+
+/* (ContentBlockersTableController) - Security content blocker name */
+"cb_screen_content_blockers_security_name" = "امنیت";
+
+/* (AdvancedSettingsController) Restart when network changes error */
+"general_settings_restart_tunnel_error" = "شما ابتدا باید VPN را فعال کنید";
+
+/* (AdvancedSettingsController) Reset statistics title */
+"reset_stat_title" = "بازنشانی آمار";
+
+/* (AdvancedSettingsController) Reset statistics description */
+"reset_stat_descr" = "همه آمارها پاک خواهد شد!";
+
+/* (AdvancedSettingsController) Reset button title */
+"reset_title" = "بازنشانی";
+
+/* (AdvancedSettingsController) Remove button title */
+"delete_title" = "حذف";
+
+/* (AdvancedSettingsController) Remove Vpn profile title */
+"remove_vpn_profile_title" = "حذف پروفایل VPN";
+
+/* (AdvancedSettingsController) Delete Vpn profile message */
+"delete_vpn_profile_message" = "مطمئنید که می خواهید پروفایل VPN را حذف و حفاظت DNS را غیرفعال کنید؟";
+
+/* (AdvancedSettingsController) Remove Vpn profile error title */
+"remove_vpn_profile_error_title" = "خطا رخ داده است";
+
+/* (AdvancedSettingsController) Remove Vpn profile error message */
+"remove_vpn_profile_error_message" = "مشکلی حین حذف پروفایل VPN رخ داده است";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when enabled  */
+"enabled_current_content_blocker_state_label" = "%@ دستور در حال استفاده است";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when disabled  */
+"disabled_current_state_label" = "در تنظیمات سافاری غیرفعال شده است";
+
+/* (ContentBlockerStateCell) Description for advanced protection disabled state */
+"disabled_current_state_advanced_protection" = "در تنظیمات حفاظت غیرفعال شده است";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when updating  */
+"update_current_state_label" = "بررسی برای بروز رسانی...";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when over limited  */
+"over_limit_current_state_label" = "محدودیت %1$@ دستور به سر رسید. برنامه امکان دارد درست کار نکند. لطفا دستورات اضافه را غیرفعال کنید. اکنون %2$@ از %3$@ دستور در حال استفاده است; %4$@ دستور غیرفعال است.";
+
+/* (ContentBlockerStateCell) text is shown in currentFilterStateLabel when failed updating */
+"failed_updating_current_state_label" = "فیلترها بروز رسانی نشده است";
+
+/* (GetProController) login error message text */
+"login_max_computers_exceeded" = "این مجوز در حداکثر تعداد دستگاه مجاز فعال شده است. شما میتوانید مجوز را از دستگاه های استفاده نشده در حساب شخصی در وبسایت adguard.com جدا کنید";
+
+/* (Action Extension - ActionViewController) An error which occurs if the action extension is launched before the main Adguard app. */
+"action_extension_no_configuration_message_format" = "قبل از استفاده شما از این اقدام افزونه، %1$@ پیکربندی اولیه را اِجرا می کند. برای انجام آن برنامه اصلی %2$@ را اجرا کنید.";
+
+/* (Action Extension - AEAUIMainController) error occurs when content blocker is disabled. */
+"content_blocker_disabled_format" = "توجه کنید که مسدودساز محتوا غیرفعال شده است. این یعنی صرف نظر از تنظیمات AdGuard چیزی فیلتر نخواهد شد. لطفا AdGuard Content blocker را در تنظیمات سافاری برای شروع فیلترینگ فعال کنید.";
+
+/* (Action Extension - ActionViewController) Can't obtain hostname when starting. */
+"hostname_obtaining_error" = "نام میزبان گرفته نشد. شاید صفحه هنوز بارگیری نشده است.";
+
+/* (Action Extension - AEAUIMainController) error occurs when click on Block Element button. */
+"assistant_launching_unable" = "سیاست امنیتی این وبسایت اجازه اِجرای AdGuard Assistant را نمی دهد.";
+
+/* (Action Extension - ActionViewController) Some errors when starting. */
+"support_error_safari_extension" = "خطای غیر منتظره حین مقدار دهی اولیه اقدام افزونه سافاری رخ داد. لطفا اگر دوباره رخ داد با تیم پشتیبانی AdGuard تماس بگیرید.";
+
+/* (APUIAdguardDNSController) PRO version. Alert title. On warning. */
+"common_warning_title" = "هشدار";
+
+/* (Action Extension - AEAUIMainController) error occurs when try turn off filtration on site. */
+"filter_rules_maximum" = "شما از حداکثر تعداد دستورات فیلتر تخطی کرده اید.";
+
+/* (FiltersController) Enabled state in groups section */
+"on_state" = "روشن";
+
+/* (FiltersController) Disabled state in groups section */
+"off_state" = "خاموش";
+
+/* (NewCustomFilterDetailedController) homepage string */
+"homepage_title" = "صفحه خانگي:";
+
+/* (FilterDetailsController) delete filter title */
+"delete_filter_title" = "حذف فیلتر";
+
+/* (FilterDetailsController) delete filter message */
+"delete_filter_message" = "آیا واقعاً می‌خواهید این فیلتر را حذف کنید؟";
+
+/* (AboutViewController) current app version format */
+"about_version_format" = "نسخه %@";
+
+/* (AboutViewController) AdGuard copyright string */
+"copyright_format" = "© 2009 — %@ AdGuard Software Ltd.\nتمامی حقوق محفوظ است. AdGuard.com";
+
+/* (LicensePageViewController) Login title */
+"common_login" = "ورود";
+
+/* (AboutViewController) Logout title */
+"common_logout" = "خروج";
+
+/* (AboutViewController) Login title */
+"common_license" = "مجوز";
+
+/* (LoginController) incorrect email/passsword mesage */
+"bad_credentials_error" = "رمزعبور یا ایمیل اشتباه است";
+
+/* (LoginController) disabled account mesage */
+"account_is_disabled_error" = "حساب مسدود شده است";
+
+/* (LoginController) locked account mesage */
+"account_is_locked_error" = "حساب موقتا قفل شده است";
+
+/* (Confirm2faController) Invalid 2fa token on login */
+"invalid_2fa_code_error" = "توکن احراز هویت دو مرحله ای نامعتبر است";
+
+/* (NetworkSettingsController) title for wifi exceptions */
+"wifi_exceptions_title" = "استثنائات Wi-Fi";
+
+/* (NetworkSettingsController) description for wifi exceptions */
+"wifi_exceptions_description" = "حفاظت سیستم برای شبکه های Wi-Fi لیست شده در زیر کار نمی کند";
+
+/* (NetworkSettingsController) button title for "Add an exception" */
+"add_exception_title" = "افزودن یک استثناء";
+
+/* (NetworkSettingsController) title for "Filter mobile data" */
+"filter_mobile_title" = "فیلتر داده موبایل";
+
+/* (NetworkSettingsController) title for "Filter wi-fi data" */
+"filter_wifi_title" = "فیلتر Wi-Fi";
+
+/* (NetworkSettingsController) description for mobile data */
+"mobile_data_description" = "حفاظت سیستم حین فعالیت داده موبایل";
+
+/* (NetworkSettingsController) description for wi-fi data */
+"wifi_data_description" = "حفاظت سیستم حین فعالیت Wi-Fi";
+
+/* (ListOfRulesModel) title for dns allowlist */
+"allowlist_title" = "لیست مجاز";
+
+/* (ListOfRulesModel) title safari Allowlist */
+"whitelist_title" = "لیست سفید";
+
+/* (ListOfRulesModel) title for dns block list */
+"dns_blacklist_title" = "لیست سیاه";
+
+/* (ListOfRulesModel) title for safari user filter */
+"safari_userfilter_title" = "دستورات کاربر سافاری";
+
+/* (ListOfRulesModel) title for export */
+"export" = "خروجيگيري";
+
+/* (UserRulesTableController) - title for editing user rules option  */
+"open_user_rules_editor" = "بازکردن ویرایشگر";
+
+/* (UserRulesTableController) - description for Safari user rules in editor  */
+"editor_safari_user_rules_description" = "قوانین کاربر برای سافاری را اضافه کنید";
+
+/* (UserRulesTableController) - description for allowlist rules in editor  */
+"editor_allowlist_rules_description" = "قوانین لیست مجاز سفارشی را اضافه کنید";
+
+/* (UserRulesTableController) - description for inverted allowlist rules in editor  */
+"editor_inverted_allowlist_rules_description" = "قوانین فهرست مجاز وارونه سفارشی را اضافه کنید";
+
+/* (UserRulesTableController) - description for DNS allowlist rules in editor  */
+"editor_dns_allowlist_rules_description" = "قوانین لیست مجاز DNS سفارشی را اضافه کنید";
+
+/* (UserRulesTableController) - description for DNS blocklist rules in editor  */
+"editor_dns_blocklist_rules_description" = "قوانین فهرست سیاه سفارشی را اضافه کنید";
+
+/* (ListOfRulesModel) title for Clear button*/
+"common_clear" = "پاکسازی";
+
+/* (ListOfRulesModel) title for Save button */
+"common_save" = "ذخیره";
+
+/* (ListOfRulesModel) title for import */
+"import" = "وارد کردن";
+
+/* "Disabled" title */
+"disabled" = "غير فعال شده";
+
+/*(LogRecord) "REMOVE FROM ALLOWLIST" button title */
+"remove_from_whitelist" = "حذف از لیست سفید";
+
+/*(LogRecord) "REMOVE FROM BLOCKLIST" button title */
+"remove_from_blacklist" = "حذف از لیست سیاه";
+
+/*(LogRecord) "ADD TO ALLOWLIST" button title */
+"add_to_whitelist" = "افزودن به لیست سفید";
+
+/*(LogRecord) "ADD TO BLOCKLIST" button title */
+"add_to_blacklist" = "افزودن به لیست سیاه";
+
+/*(GroupsController) Security description without premium  */
+"security_description" = "اجازه مسدودسازی سایت های فیشینگ و سایر دامنه های خطرناک را میدهد. برای کاربران پریمیوم موجود است";
+
+/*(GroupsController) Custom filters description without premium  */
+"custom_description" = "اجازه افزودن فیلترهای ثالث را میدهد. برای کاربران پریمیوم موجود است";
+
+/*(LogCategory) audio video player category*/
+"audio_video_player" = "پخش کننده صوتی و صدا";
+
+/*(LogCategory) comments category*/
+"comments" = "نظرات";
+
+/*(LogCategory) customer interaction category*/
+"customer_interaction" = "ارتباط با مشتری";
+
+/*(LogCategory) pornvertising category*/
+"pornvertising" = "تبلیغات ضد اخلاقی";
+
+/*(LogCategory) advertising category*/
+"advertising" = "تبلیغات";
+
+/*(LogCategory) essential category*/
+"essential" = "ضروری";
+
+/*(LogCategory) site_analytics category*/
+"site_analytics" = "آنالیزگر سایت";
+
+/*(LogCategory) social media category*/
+"social_media" = "رسانه اجتماعی";
+
+/*(LogCategory) miscellaneous category*/
+"misc" = "متفرقه";
+
+/*(LogCategory) DNS category*/
+"cdn" = "CDN";
+
+/*(LogCategory) mobile analytics category*/
+"mobile_analytics" = "آنالیزگر موبایل";
+
+/*(LogCategory) hosting category*/
+"hosting" = "میزبانی";
+
+/*(LogCategory) unknown category*/
+"unknown" = "ناشناخته";
+
+/*(LogCategory) extensions category*/
+"extensions" = "افزونه ها";
+
+/*(ListOfRules) Select title */
+"common_select" = "انتخاب";
+
+/*(ListOfRules) Edit title */
+"common_edit" = "ويرايش";
+
+/*(ListOfRules) Delete title */
+"common_delete" = "حذف";
+
+/*(ListOfRules) Select all title */
+"common_select_all" = "انتخاب همه";
+
+/*(ListOfRules) Add domain title */
+"add_domain" = "افزودن دامنه";
+
+/*(ListOfRules) Add new rule title */
+"add_new_rule" = "افزودن دستور جدید";
+
+/* (OneSafariGroupFiltersModel) Add new filter title */
+"add_new_filter" = "افزودن فیلتر";
+
+/* (OneSafariGroupFiltersModel) Ads filters group description */
+"ads_filters_group_description" = "فیلتر لیست‌هایی که تبلیغات را حذف می‌کنند";
+
+/* (OneSafariGroupFiltersModel) Privacy filters group description */
+"privacy_filters_group_description" = "فیلتر لیست‌هایی که از ردیابی جلوگیری می‌کنند";
+
+/* (OneSafariGroupFiltersModel) Social Widgets filters group description */
+"social_widgets_filters_group_description" = "فیلتر لیست‌هایی که ویجت‌های رسانه‌های اجتماعی را پنهان می‌کنند (دکمه‌های \"پسندیدن\" و موارد دیگر)";
+
+/* (OneSafariGroupFiltersModel) Annoyances filters group description */
+"annoyances_filters_group_description" = "فیلتر لیست‌هایی که عناصر تحریک‌کننده را در صفحات وب مسدود می‌کند. ممکن است تعریف \"تحریک‌کننده\" ذهنی باشد و به نویسنده لیست بستگی دارد";
+
+/* (OneSafariGroupFiltersModel) Security filters group description */
+"security_filters_group_description" = "لیست‌هایی را فیلتر کنید که تهدیدات آنلاین شناخته شده را مسدود می‌کند";
+
+/* (OneSafariGroupFiltersModel) Other filters group description */
+"other_filters_group_description" = "لیست فیلترهای متفرقه برای اهداف مختلف";
+
+/* (OneSafariGroupFiltersModel) Language Specific filters group description */
+"language_specific_filters_group_description" = "لیست هایی را فیلتر کنید که وب سایت هایی را به زبان‌های خاص هدف قرار می‌دهند";
+
+/* (OneSafariGroupFiltersModel) Custom filters group description */
+"custom_filters_group_description" = "لیست هایی را که به صورت دستی اضافه می کنید فیلتر کنید";
+
+/* confirm reset lert text */
+"confirm_reset_text" = "همه تنظیمات، شامل دستورات کاربر،حفاظت سیستم،رابط و تنظیمات احراز هویت، بازنشانی خواهد شد. این عملکرد غیر قابل بازگشت است. بازنشانی تنظیمات؟";
+
+/* (DnsLogContainerController) reset activity log title */
+"reset_activity_title" = "بازنشانی وقایع فعالیت";
+
+/* (DnsLogContainerController) reset activity log message */
+"reset_activity_message" = "همه سوابق فعالیت حذف خواهد شد!";
+
+/*(MainScreen) "24 hours" chart date type */
+"chart_24hours" = "24 ساعت";
+
+/*(MainScreen) "today" chart date type */
+"chart_date_today" = "امروز";
+
+/*(MainScreen) "7 days" chart date type */
+"chart_7days" = "7 روز";
+
+/*(MainScreen) "30 days" chart date type */
+"chart_30days" = "30 روز";
+
+/*(MainScreen) "all time" chart date type */
+"chart_alltime" = "همیشه";
+
+/*(SafariService) notification about loading content blockers  */
+"loading_content_blockers" = "مسدودساز محتوا در حال بروز رسانی است ...";
+
+/*(FiltersService) notification about filters laoding  */
+"loading_filters" = "بارگیری فیلترها...";
+
+/*(ContentBlockerService) notification about converting rules  */
+"converting_rules" = "دستورا در حال تبدیل ...";
+
+/*(NewCustomFilterDetailsController) title for new custom filter */
+"new_filter_title" = "فیلتر دستی جدید";
+
+/*(NewCustomFilterDetailsController) title for new dns filter */
+"new_dns_filter_title" = "فیلتر DNS جدید";
+
+/* (NewCustomFilterDetailsController) Error message when adding custom filter fails */
+"add_custom_filter_error_message" = "مشکلی پیش آمده است، یا قالب فایل با فیلتر سفارشی نادرست است";
+
+/*(NewCustomFilterDetailsController) title for editing custom filter */
+"edit_custom_filter_title" = "ویرایش فیلتر دستی";
+
+/*(NewCustomFilterDetailsController) add button title */
+"common_add" = "افزودن";
+
+/*(TodayViewController) Protection is disabled title  */
+"protection_disabled" = "حفاظت غیرفعال شده است";
+
+/*(TodayViewController) Protection is enabled title  */
+"protection_enabled" = "حفاظت فعال شده است";
+
+/*(TodayViewController) Complex protection is enabled text  */
+"complex_enabled" = "حفاظت سافاری و DNS فعال شده";
+
+/*(TodayViewController) Safari protection is enabled text  */
+"safari_enabled" = "حفاظت سافاری فعال شده";
+
+/*(TodayViewController) All protection is disabled text  */
+"complex_disabled" = "حفاظت سافاری و DNS غیرفعال شده";
+
+/*(TodayViewController) DNS protection is enabled text  */
+"system_enabled" = "حفاظت سیستم";
+
+/*(TodayViewController) Statistics format text  */
+"widget_statistics" = "%1$d درخواست، %2$d مسدود شد";
+
+/*(DnsRequestDetailsController) message for info alert  */
+"whotrackme_message" = "این اطلاعات از سرویس WhoTrackMe.com بارگذاری شده است";
+
+/*(DnsRequestDetailsController) action title for info alert  */
+"common_action_more" = "بیشتر";
+
+/*(DnsFiltersController) action title adding existing filter  */
+"filter_exists" = "شما سعی دارید فیلتر تکراری اضافه کنید. این فیلتر از قبل موجود است.";
+
+/*(DnsFiltersController) DNS filters number title */
+"dns_filters_number_title" = "%@ دستور فعال شده است";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_overlimit_title" = "دستورات زیادی فعال شده است: %@. برخی از آنها غیرفعال خواهد شد";
+
+/*(DnsFiltersController) DNS filters overlimit title */
+"dns_filters_notification_title" = "برای کارکرد صحیح برخی فیلترها را خاموش کن";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder title */
+"safari_filters_stale_notification_title" = "ممکن است برخی تبلیغات نمایش داده شوند";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body */
+"safari_filters_stale_notification_body" = "AdGuard را گشایش کنید تا فیلترهای خود را به‌روزرسانی کرده و تبلیغات جدیدتر را مسدود کنید";
+
+/*(SafariFiltersStaleNotificationHelper) stale Safari filters reminder body for Pro */
+"safari_filters_stale_notification_body_pro" = "AdGuard Pro را گشایش کنید تا فیلترهای خود را به‌روزرسانی کرده و تبلیغات جدیدتر را مسدود کنید";
+
+/* (DnsFiltersTableController) - DNS filters title */
+"dns_filters_title" = "فیلترهای DNS";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_blocked" = "مسدود شده";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_processed" = "پردازش شده";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_encrypted" = "رمزگذاری شده";
+
+/*(DnsLogController) status of dns request */
+"dns_request_status_allowlisted" = "اجازه داده شده";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_whitelist" = "به لیست سفید افزوده شده";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_added_to_blacklist" = "به لیست سیاه افزوده شده";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_whitelist" = "از لیست سفید حذف شد";
+
+/*(DnsLogController) user status of dns request */
+"dns_request_user_status_removed_from_blacklist" = "از لیست سیاه حذف شد";
+
+/* (OnboardingController) first step text*/
+"onboarding_first_step_text" = "بازکردن %@ <b>تنظیمات</b>";
+
+/* (OnboardingController) first step with advanced protection text*/
+"advanced_protection_onboarding_first_step_text" = "بازکردن %@ <b>تنظیمات</b>";
+
+/* (OnboardingController) second step text */
+"onboarding_second_step_text" = "روی آیکون %@ <b>سافاری</b> را ضربه زده و <b>\"مسدودساز محتوا\"</b> را از منو انتخاب کنید";
+
+/* (OnboardingController) second step with advanced protection text */
+"advanced_protection_onboarding_second_step_text" = "به <b>سافاری > برنامه‌های افزودنی</b> بروید.";
+
+/* (OnboardingController) second step with advanced protection text for iOS 18+ */
+"advanced_protection_onboarding_second_step_text_ios_18" = "به <b>برنامک‌ها > مرورگر سفاری > افزونه‌ها</b> بروید.";
+
+/* (OnboardingController) third step text */
+"onboarding_third_step_text" = "<b>فعال کردن</b> همه افزونه‌های AdGuard.";
+
+/* (OnboardingController) third step with advanced protection text */
+"advanced_protection_onboarding_third_step_text" = "همه گزینه‌های ادگارد را روی <b>روشن</b> تنظیم کنید. شما برای شروع آماده‌اید!";
+
+/* (OnboardingContentView) fours step. '%@' will be replaced with the share icon */
+"onboarding_fours_step_text" = "برای <b>پیشرفته</b> حفاظت، سافاری را باز کنید، روی نماد سمت چپ فیلد URL ضربه بزنید،<br><br> %@ <br><br>سپس روی <b>مدیریت برنامه های افزودنی</b> و دکمه <b>آگهی تبلیغاتی</b> ضامن.";
+
+/* (BlockRequestController) Block request title */
+"block_request" = "مسدود کردن درخواست";
+
+/* (BlockRequestController) Allowlist request title */
+"whitelist_request" = "اضافه کردن دامنه به لیست سفید";
+
+/* (AEUIPlayerViewController) Video Tutorial title */
+"video_tutorial_title" = "ویدیوی آموزشی";
+
+/* (NewDnsServerController) error message text */
+"invalid_upstream_message" = "شما جریان ارسالی نامعتبر وارد کرده اید";
+
+/* (UpstreamsController) error message text */
+"invalid_ip_message" = "شما یک آدرس IP نامعتبر وارد کرده‌اید";
+
+/* (NewDnsServerController) error title when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_title" = "پروتکل DNS نامعتبر است";
+
+/* (NewDnsServerController) error message when trying to add unsupported protocol for DNS native implementation */
+"invalid_dns_protocol_message" = "%@ هنوز توسط iOS پشتیبانی نمی‌شود. سعی کنید بالادست های مختلف اضافه کنید.";
+
+/*(DnsFiltersController) the error message that is shown when trying to add a duplicate custom dns server */
+"custom_dns_server_exists" = "شما سعی کرده‌اید یک سرور DNS تکراری اضافه کنید. سرور با بالادست مشخص شده در حال حاضر در لیست است";
+
+/* (NewDnsServerController) save and select button title */
+"save_and_select_button_title" = "ذخیره و انتخاب";
+
+/* (NewDnsServerController) save button title */
+"save_button_title" = "ذخیره";
+
+/* (NewDnsServerController) cancel button title */
+"cancel_button_title" = "لغو";
+
+/* (NewDnsServerController) delete button title */
+"delete_button_title" = "حذف";
+
+/* (NewDnsServerController) add dns server alert title */
+"add_dns_server_alert_title" = "افزودن سرور DNS دستی";
+
+/* (NewDnsServerController) edit dns server alert title */
+"edit_dns_server_alert_title" = "افزودن سرور DNS دلخواه";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_blacklist" = "لیست سیاه سیستم";
+
+/* (DnsRequestDetailsController) - matched filter name for user filter */
+"system_whitelist" = "لیست سفید سیستم";
+
+/* (DnsRequestDetailsController) "Details" title for section header */
+"tracker_details_header" = "جزئیات ردیاب";
+
+/* (DnsRequestDetailsController) "General" title for section header */
+"general_header" = "عمومی";
+
+/* (DnsRequestDetailsController) "Filtering" title for section header */
+"filtering_header" = "فیلترینگ";
+
+/* (DnsRequestDetailsController) "DNS" title for section header */
+"dns_header" = "DNS";
+
+/* (DnsRequestDetailsController) "Category" title for cell */
+"category_title" = "دسته بندی";
+
+/* (DnsRequestDetailsController) "Name" title for cell */
+"name_title" = "نام";
+
+/* (DnsRequestDetailsController) "Website" title for cell */
+"website_title" = "وبسایت";
+
+/* (DnsRequestDetailsController) "Domain" title for cell */
+"domain_title" = "دامنه";
+
+/* (DnsRequestDetailsController) "Server" title for cell */
+"server_title" = "سرور";
+
+/* (DnsRequestDetailsController) "Status" title for cell */
+"status_title" = "وضعیت";
+
+/* (DnsRequestDetailsController) "Time" title for cell */
+"time_title" = "زمان";
+
+/* (DnsRequestDetailsController) "Size" title for cell */
+"size_title" = "حجم";
+
+/* (DnsRequestDetailsController) "Elapsed" title for cell */
+"elapsed_title" = "سپری شده";
+
+/* (DnsRequestDetailsController) "Type" title for cell */
+"type_title" = "نوع";
+
+/* (DnsRequestDetailsController) "DNS status" title for cell */
+"dns_status_title" = "وضعیت DNS";
+
+/* (DnsRequestDetailsController) "DNS upstream" title for cell */
+"dns_upstream_title" = "جریان ارسالی DNS";
+
+/* (DnsRequestDetailsController) "DNS answer" title for cell */
+"dns_answer_title" = "پاسخ DNS";
+
+/* (DnsRequestDetailsController) "Matched filter" title for cell */
+"matched_filter_title" = "فیلتر تطبیقی";
+
+/* (DnsRequestDetailsController) "Matched rules" title for cell */
+"matched_rule_title" = "دستور تطبیقی";
+
+/* (DnsRequestDetailsController) "Original answer" title for cell */
+"original_answer_title" = "پاسخ اصلی";
+
+/* (DnsRequestDetailsController) - empty dns answer title */
+"empty_dns_answer" = "خالی";
+
+/* (BugReportController) Message when bug report failed */
+"bug_report_failed_message" = "گزارش اشکال ارسال نشد، لطفاً دوباره امتحان کنید";
+
+/* (BugReportController) Message when bug report successed */
+"bug_report_successed_message" = "گزارش اشکال شما با موفقیت ارسال شد!";
+
+/* (IntroductionOnboardingController) - License agreement text */
+"introduction_license_agreement" = "من با <a href=%2$@>EULA و <a href=%1$@>سیاست حفظ حریم خصوصی AdGuard موافقم.\n\n";
+
+/* (ActivityViewController) - Requests alert title */
+"requests_info_alert_title" = "درخواست";
+
+/* (ActivityViewController) - Requests alert message */
+"requests_info_alert_message" = "هر بار از وبسایتی بازدید می کنید، یک درخواست ارسال میشود. وبسایت ممکن است یک درخواست پنهان ارسال کند و داده شخصی را نشت دهد. این که مجموع تعداد درخواست ها را برای پی پردن محدوده این مشکل بدانید سودمند است.";
+
+/* (ActivityViewController) -  Blocked alret title */
+"blocked_info_alert_title" = "درخواست‌های مسدود شده";
+
+/* (ActivityViewController) -  Blocked alret message */
+"blocked_info_alert_message" = "AdGuard اکثر درخواست‌های DNS تلفن شما را فیلتر کرده و ردیابی و موارد خطرناک را مسدود می‌کند\n\nتعداد کل درخواست‌های مسدود شده توسط AdGuard برای بازه زمانی انتخاب‌شده در اینجا ذکر شده است";
+
+/* (ActivityViewController) - encrypted alert title */
+"encrypted_info_alert_title" = "درخواست‌های رمزگذاری شده";
+
+/* (ActivityViewController) - encrypted alert message */
+"encrypted_info_alert_message" = "تعداد درخواست رمزگُذاری شده DNS. شما نیاز به استفاده از یک DNS سرور رمزگُذاری شده برای اینکه ترافیک شما رمزگُذاری شود دارید.";
+
+/* (ActivityViewController) - Average time title */
+"average_info_alert_title" = "میانگین زمان";
+
+/* (ActivityViewController) - Average time message */
+"average_info_alert_message" = "میانگین زمانی که طول میکشد یک درخواست DNS پردازش شود. DNS سرور سریعتر استفاده کنید این مقدار کمتر میشود.";
+
+/* (ActivityViewController) -  Data saved alret title */
+"data_saved_info_alert_title" = "داده های ذخیره شده";
+
+/* (ActivityViewController) -  Data saved alret message */
+"data_saved_info_alert_message" = "AdGuard از بارگیری ردیاب‌های درون برنامه‌ای دستگاه شما جلوگیری می‌کند و مصرف داده دستگاه شما را کاهش می‌دهد\n\nدر اینجا کل مقدار داده ذخیره شده توسط AdGuard برای دوره زمانی انتخاب شده ذکر شده است";
+
+/* (ActivityViewController) - Companies alert title */
+"companies_info_alert_title" = "تعداد شرکت ها";
+
+/* (ActivityViewController) - Companies alert message */
+"companies_info_alert_message" = "این تعداد شرکتی است که درخواست‌هایشان فرستاده شده است.";
+
+/* (ActivityViewController) - All requests alert action */
+"all_requests_alert_action" = "همه درخواست ها";
+
+/* (ActivityViewController) - Blocked only alert action */
+"blocked_only_alert_action" = "فقط مسدود شده";
+
+/* (ActivityViewController) - Allowed only alert action */
+"allowed_only_alert_action" = "فقط مجاز";
+
+/* (ActivityViewController) - None message when there is no statistics */
+"none_message" = "هيچکدام";
+
+/* (DnsLogContainerController) - Activity title */
+"activity_title" = "فعالیت";
+
+/* (MostActiveCompaniesController) - Requests number label */
+"requests_number" = "%d درخواست";
+
+/* (MostActiveCompaniesController) - Blocked requests number label */
+"blocked_number" = "%d مسدود شده است";
+
+/* (HowToSetupController) - Native DNS setup title '%@' stands for application name */
+"native_dns_setup_title" = "%@ را در تنظیمات DNS خود فعال کنید";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name */
+"native_dns_setup_description" = "برای استفاده از DNS بومی، <b>%@</b> را در <b>تنظیمات سیستم > عمومی > VPN و شبکه > دی ان اس</b> انتخاب کنید.";
+
+/* (HowToSetupController) - Native DNS setup description '%@' stands for application name; String for iOS 15 and newer */
+"native_dns_setup_description_ios15" = "برای استفاده از DNS بومی، <b>%@</b> را در <b>تنظیمات سیستم > عمومی > VPN و مدیریت دستگاه > دی ان اس</b> انتخاب کنید.";
+
+/* (ConnectivityAssistWarningController) Connectivity Assist warning description; <br><br> stands for a paragraph break */
+"connectivity_assist_warning_summary" = "توصیه می‌کنیم Connectivity Assist را در <b>تنظیمات سیستم → Wi-Fi → Connectivity Assist</b> غیرفعال کنید";
+"connectivity_assist_warning_badge_description" = "توصیه می‌کنیم Connectivity Assist را در <b>تنظیمات سیستم → Wi-Fi → Connectivity Assist</b> غیرفعال کنید";
+
+/* (RateAppController) Rate app description text (\n) stands for new line */
+"rate_app_description" = "به ما بگویید که آیا تاکنون از تجربه مسدود کردن تبلیغات راضی هستید یا خیر";
+
+/* (RateAppProblemController) Rate app problem description text (\n) stands for new line */
+"rate_app_problem_description" = "مطمئن شوید که از <b>مرورگر سافاری</b> استفاده می‌کنید.<br>در حال حاضر از نظر فنی مسدود کردن محتوا در سایر مرورگرها غیرممکن است.<br>به تنظیمات حفاظتی Safari بروید و همه لیست‌های فیلتر لازم را فعال کنید.<br>برنامه Safari را مجدداً راه‌اندازی کنید؛ سپس آن را ببندید و دوباره اجرا کنید.";
+
+/* (FilterDetailsViewController) Version subtitle for detailed filter info */
+"detailed_filter_info_version_subtitle" = "نسخه";
+
+/* (FilterDetailsViewController) Updated subtitle for detailed filter info */
+"detailed_filter_info_updated_subtitle" = "بروز رسانی شده";
+
+/* (FilterDetailsViewController) Rules count subtitle for detailed filter info */
+"detailed_filter_info_rules_count_subtitle" = "تعداد دستور";
+
+/* (FilterDetailsViewController) Website subtitle for detailed filter info */
+"detailed_filter_info_website_subtitle" = "وبسایت";
+
+/* (FilterDetailsViewController) Subscription URL subtitle for detailed filter info */
+"detailed_filter_info_subscription_subtitle" = "آدرس اشتراک";
+
+/* (AddRuleController) Error description when adding rule that already exists */
+"user_rule_exists_error" = "شما در حال تلاش برای اضافه کردن قانون هستید که از قبل در لیست وجود دارد";
+
+// MARK: - Strings for UserRulesRedirectController
+/* (UserRulesRedirectController) - Processing state title */
+
+"user_rules_processing_title" = "در حال پردازش...";
+
+/* (UserRulesRedirectController) - Processing state description */
+"user_rules_processing_descr" = "لطفا یک لحظه صبر کنید...";
+
+/* (UserRulesRedirectController) - Description when allowlist rule is removed; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_removed" = "از <u style=color:%@>لیست مجاز</u> حذف شد";
+
+/* (UserRulesRedirectController) - Description when new allowlist rule is added; %@ stands for 'allowlist' word hex color */
+"user_rules_allowlist_rule_added" = "به <u style=color:%@>لیست مجاز</u> اضافه شد";
+
+/* (UserRulesRedirectController) - Description when blocklist rule is added; %@ stands for 'user rules' words hex color */
+"user_rules_blocklist_rule_added" = "یک قانون مسدودکننده جدید در <u style=color:%@>قوانین کاربر</u> دارد";
+
+/* (UserRulesRedirectController) - Description when blocklist rules are removed */
+"user_rules_blocklist_rules_removed" = "قوانین کاربری بیشتری وجود ندارد";
+
+// MARK: - Strings for license screen
+/* (PremiumFeature) - Advanced protection premium feature name */
+
+"advanced_protection_feature_name" = "حفاظت پیشرفته";
+
+/* (PremiumFeature) -  Security filters premium feature name */
+"security_filters_feature_name" = "فیلترهای امنیتی ";
+
+/* (PremiumFeature) - DNS privacy premium feature name */
+"dns_privacy_feature_name" = "محافظت DNS";
+
+/* (PremiumFeature) - Custom filters premium feature name */
+"custom_filters_feature_name" = "فیلترهای دستی";
+
+/* (PremiumFeature) - Advanced protection premium feature description */
+"advanced_protection_feature_description" = "روش‌های پیشرفته برای مسدود کردن تبلیغات پیچیده، مانند تبلیغات YouTube در Safari";
+
+/* (PremiumFeature) - Security filters premium feature description */
+"security_filters_feature_description" = "فیشینگ، بدافزار و محتوای مشکوک را مسدود کنید";
+
+/* (PremiumFeature) - DNS privacy premium feature description */
+"dns_privacy_feature_description" = "درخواست های داخل برنامه را که به صورت پنهانی اطلاعات راجع به شما جمع آوری می کنند مسدود کنید";
+
+/* (PremiumFeature) - Custom filters premium feature description */
+"custom_filters_feature_description" = "از فیلترهای شخص ثالث استفاده کنید یا فیلترهای خود را ایجاد کنید";
+
+// MARK: - Strings for VoiceOver -
+// MARK: - MainTabBarController
+/* (MainTabBarController) Main page tab for VoiceOver*/
+
+
+"main_page_tab" = "صفحه اصلی";
+
+/* (MainTabBarController) Protection page tab for VoiceOver*/
+"protection_page_tab" = "صفحه حفاظت";
+
+/* (MainTabBarController) Activity page tab for VoiceOver*/
+"activity_page_tab" = "صفحه فعالیت";
+
+/* (MainTabBarController) Settings page tab for VoiceOver*/
+"settings_page_tab" = "صفحه تنظیمات";
+
+
+// MARK: - MainPageController
+/* (MainPageController) safari content blocking enabled title for VoiceOver*/
+
+"safari_protection_enabled_voiceover" = "حفاظت سافاری فعال شده";
+
+/* (MainPageController) safari content blocking disabled title for VoiceOver*/
+"safari_protection_disabled_voiceover" = "حفاظت سافاری غیر فعال شده";
+
+/* (MainPageController) DNS protection enabled title for VoiceOver*/
+"tracking_protection_enabled_voiceover" = "حفاظت ردیابی فعال شده";
+
+/* (MainPageController) DNS protection disabled title for VoiceOver*/
+"tracking_protection_disabled_voiceover" = "حفاظت ردیابی غیرفعال شده";
+
+/* (MainPageController) update filters title for VoiceOver*/
+"update_filters_voiceover" = "بروز رسانی فیلتر";
+
+/* (MainPageController) requests number title for VoiceOver*/
+"requests_number_voiceover" = "تعداد درخواست";
+
+/* (MainPageController) blocked requests number title for VoiceOver*/
+"encrypted_number_voiceover" = "تعداد درخواست DNS رمزگُذاری شده";
+
+/* (MainPageController) saved data size for VoiceOver*/
+"elapsed_time_voiceover" = "میانگین زمان پردازش یک درخواست DNS";
+
+/* (AGSearchView) Placeholder text for search bar */
+"search_view_placeholder" = "جستجو";
+
+// MARK: - SystemProtectionEnablerController
+/* (SystemProtectionEnablerController) Enable DNS protection for VoiceOver*/
+
+"enable_system_protection_voiceover" = "فعال کردن محافظت DNS";
+
+
+// MARK: - GetProTableController
+/* (GetProTableController) Choose your subscription type for VoiceOver*/
+
+"choose_sub_voiceover" = "نوع عضویت را انتخاب کنید";
+
+// MARK: - LoginController
+/* (LoginController) Enter your email here title for VoiceOver*/
+
+"enter_email_voiceover" = "ایمیل خود را اینجا وارد کنید";
+
+/* (LoginController) Enter your password here title for VoiceOver*/
+"enter_password_voiceover" = "رمزعبور خود را اینجا وارد کنید";
+
+// MARK: = ImportSettingsController
+/* (ImportSettingsController) add custom content blocker filter format */
+"import_custom_cb_filter_format" = "فیلتر مسدودکننده محتوای سفارشی را اضافه کنید: %@";
+
+/* (ImportSettingsController) add custom dns filter format */
+"import_dns_filter_format" = "فیلتر DNS سفارشی را اضافه کنید: %@";
+
+/* (ImportSettingsController) enable content blocker filter format */
+"enable_cb_filter_format" = "فعال کردن فیلتر: %@";
+
+/* (ImportSettingsController) disable content blocker filter format */
+"disable_cb_filter_format" = "غیرفعال کردن فیلتر: %@";
+
+/* (ImportSettingsController) Unsuccessful */
+"import_unseccuessful" = "ناموفق";
+
+/* (ImportSettingsController) select dns title */
+"import_dns_settings_format" = "سرور DNS را انتخاب کنید: %@";
+
+/* (ImportSettingsController) activate license format */
+"import_license_format" = "ویژگی های پیشرفته را با کلید مجوز %@ فعال کنید";
+
+/* (ImportSettingsController) add user rules title */
+"import_user_rules" = "قوانین کاربر را اضافه کنید";
+
+/* (ImportSettingsController) add dns rules title */
+"import_dns_user_rules" = "قوانین کاربر DNS را اضافه کنید";
+
+/* (ImportSettingsController) disable YouTube feature title */
+"disable_youtube_feature" = "پخش کننده AdGuard را غیرفعال کنید";
+
+/* (LowLevelSettingsController) Low level settings description. <b style=color:#c23814ff> It is a color for WARNING! word*/
+"low_level_description" = "<b style=color:#c23814ff>هشدار!</b> فعال کردن این ویژگی‌ها ممکن است اتصال اینترنت را قطع کند یا امنیت و حریم خصوصی شما را به خطر بیندازد.";
+
+/* (LowLevelSettingsController) Low level settings beta channel link */
+"low_level_beta_link" = "به ویژگی های جدید و جالب AdGuard علاقه مند هستید؟ <a href=\"%@\">کانال بتا</a> ما را امتحان کنید.";
+
+/* (LowLevelSettingsController) Low level bootstraps placeholder */
+"low_level_bootstraps_placeholder" = "لیست سرورهای DNS ساده برای حل و فصل نام میزبان DOH/DOT (در صورت وجود)";
+
+/* low_level_fallbacks_placeholder
+(LowLevelSettingsController) Low level fallbacks placeholder
+
+DO NOT TRANSLATE "none" */
+"low_level_fallbacks_placeholder" = "یک حل‌کننده DNS جایگزین که زمانی که سرور پیکربندی‌شده در دسترس نباشد، استفاده می‌شود. رشته خالی به معنای استفاده از DNS سیستم به عنوان جایگزین است. رشته \"none\" به معنای عدم بازگشت مجدد است.";
+/* (UpstreamsController) bootstraps title */
+"upstreams_bootstraps_title" = "سرورهای بوت استرپ";
+
+/* (UpstreamsController) bootstraps description */
+"upstreams_bootstraps_description" = "آدرس IP بوت استرپ";
+
+/* (UpstreamsController) Fallbacks description */
+"upstreams_description" = "آدرس بالادست";
+
+/* (UpstreamsController) Fallbacks title */
+"upstreams_fallbacks_title" = "سرورهای جایگزین";
+
+/* (UpstreamsController) Custom address title */
+"upstreams_custom_address_title" = "یک IP سفارشی اضافه کنید";
+
+/* (UpstreamsController) Custom address description */
+"upstreams_custom_address_description" = "آدرس آی پی";
+
+/* (BlockingModeController) Custom ip description text */
+"custom_ip_description" = "با یک آدرس IP تنظیم شده دستی پاسخ دهید";
+
+/* (FiltersMasterController) Header Filters title */
+"navigation_item_filters_title" = "فیلترها";
+
+/* (DnsFiltersController) Header DNS Filters title */
+"navigation_item_dns_filters_title" = "فيلترهای DNS";
+
+/* (LowLevelSettingsController) - title for unsupported options */
+"unsupported_setting" = "این گزینه با حالت DNS بومی ناسازگار است";
+
+/* (SetappManager) - alert message on error during login via setapp  */
+"setapp_device_limit_reached" = "شما حداکثر تعداد دستگاه را به حساب Setapp خود متصل کرده‌اید.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_safari" = "آیا می دانستید که YouTube الگوریتم های خود را تغییر داده است تا تبلیغات بیشتری را به شما نشان دهد؟<br><br>اکنون، برای مسدود کردن آنها باید:<br><br>1. <a href=\"%@\">مرورگر سفاری</a> را باز کنید.<br><br>2. youtube.com را باز کنید.<br><br>3. روی %@ به اشتراک گذاری ضربه بزنید.<br><br> 4. روی «مسدود کردن تبلیغات YouTube (توسط AdGuard)» ضربه بزنید.";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction text  */
+"block_youtube_ads_instructions" = "آیا می دانستید که یوتوب الگوریتم خود را برای نمایش بیشتر تبلیغات به شما تغییر داده است؟<br><br>حالا،برای مسدودسازی آنها شما نیاز دارید که:<br><br>یک. youtube.com را در مرورگر سفاری باز کنید.<br><br>دوم. بزنید%@ اشتراک گذاری.<br><br>سوم. بزنید «مسدودسازی تبلیغات یوتیوب(توسط AdGuard)».";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text that is shown if youtube app is installed */
+"block_youtube_ads_instructions_done_text_safari" = "انجام شد! اکنون می‌توانید یوتیوب را بدون تبلیغات تماشا کنید.\n\nهنگامی که افزونه فعال شود، یک عنوان \"با AdGuard\" در کنار لوگوی یوتیوب نمایش داده می‌شود.<br><br><b>اگر صفحه را دوباره بارگذاری کنید، باید مراحل ۳ و ۴ را دوباره انجام دهید.</b>";
+
+/* (AdvancedYouTubeBlockingController) YouTube blocking instruction done text  */
+"block_youtube_ads_instructions_done_text" = "انجام شده! اکنون می توانید YouTube را بدون تبلیغات تماشا کنید.\n\nوقتی برنامه افزودنی فعال است، یک عنوان \"با AdGuard\" در کنار نشان‌واره YouTube نمایش داده می‌شود.<br><br><b>اگر صفحه را دوباره بارگذاری کنید، باید مراحل ۲ و ۳ را دوباره انجام دهید.</b>";
+
+// MARK: - YouTubeAdsRequestHandler
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was successfully executed */
+
+"youtube_script_success_title" = "یوتیوب اکنون بدون تبلیغ است! لطفا توجه کنید که چنانچه شما مجدد صفحه را بارگیری نمایید نیاز دارید تا دوباره افزونه را اجرا کنید";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was launched on wrong domain */
+"youtube_script_wrong_domain_title" = "این افزونه تنها برای راه اندازی بر روی یوتیوب درنطر گرفته شده است";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was already executed */
+"youtube_script_already_executed_title" = "این افزونه قبلا اجرا شده است";
+
+/* (YouTubeAdsRequestHandler) - Title for notification when YouTube ads script was executed with error */
+"youtube_script_error_title" = "در حین حذف تبلیغات یوتیوب خطایی ناشناخته رخ داد";
+
+// MARK: - ActionExtensionMainController
+/* (ActionExtensionMainController) - ActionExtension info for iOS 15>= */
+
+"action_extension_obsolete_info" = "این برنامه افزودنی اقدام قدیمی است اما افزونه جدید AdGuard Web Safari در منوی aA موجود است. برای شروع استفاده از برنامه افزودنی جدید، منوی aA را باز کنید، روی Manage Extensions ضربه بزنید و دکمه AdGuard را روشن کنید.";
+
+/* (ActionExtensionMainController) - ActionExtension info for iOS 14<= */
+"action_extension_new_version_info" = "نسخه جدیدی از این افزونه برای iOS 15 در دسترس است. دارای قابلیت‌های بیشتر و رابط کاربری بهبود یافته است. به‌روز‌رسانی را به یاد داشته باشید!";
+
+/* (BackgroundFetchController) - Background app refresh default title */
+"background_fetch_default_period" = "دوره پیش فرض";
+
+/* (BackgroundFetchController) - Background app refresh every 1 hour title */
+"background_fetch_hour_period" = "هر ساعت";
+
+/* (BackgroundFetchController) - Background app refresh every 3 hours title */
+"background_fetch_tree_hours_period" = "هر 3 ساعت";
+
+/* (BackgroundFetchController) - Background app refresh every 12 hours title */
+"background_fetch_twelve_hours_period" = "هر 12 ساعت";
+
+/* (BackgroundFetchController) - Background app refresh every 24 hours title */
+"background_fetch_twenty_four_hours_period" = "هر 24 ساعت";
+
+/* Background app refresh time title */
+"background_app_refresh_time_title" = "فاصله بازخوانی برنامه پس‌زمینه";
+
+/* (DnsProvidersController) - add new dns server title */
+"add_custom_dns_server_title" = "افزودن سرور DNS دستی";
+
+/* (DnsProvidersController) - Header title */
+"dns_provider_controller_title" = "سرور DNS";
+
+/* (DnsProvidersController) - Header description */
+"dns_provider_controller_description" = "شما می توانید حریم خصوصی آنلاین خود را با رمزگذاری ترافیک DNS افزایش دهید. برای انجام این کار، یکی از ارائه دهندگان DNS توصیه شده را انتخاب کنید.";
+
+/* (DnsProviderDetailsController) Server title */
+"server_title" = "سرور";
+
+/* (DnsProviderDetailsController) Website title */
+"website_title" = "وبسایت";
+
+/* (YoutubePlayerController) 'bad url' alert title */
+"youtube_player_controller_bad_url_title" = "آدرس اینترنتی نامعتبر";
+
+/* (YoutubePlayerController) 'bad url' alert message */
+"youtube_player_controller_bad_url_message" = "لطفا یک پیوند متصل به یوتیوب فراهم کنید";
+
+/* (YoutubePlayerController) 'content blocking list error' alert title */
+"youtube_player_controller_content_blocking_list_error_title" = "خطا در فیلتر کردن";
+
+/* (YoutubePlayerController) 'content blocking list error' alert message */
+"youtube_player_controller_content_blocking_list_error_message" = "خطا در تهیه فهرست مسدودسازی";
+
+/* (YoutubePlayerController) 'userscript error' alert title */
+"youtube_player_controller_userscript_error_title" = "خطا یوزراسکریپت";
+
+/* (YoutubePlayerController) 'userscript error' alert message */
+"youtube_player_controller_userscript_error_message" = "خطا در ایجاد یوزراسکریپت";
+
+/* (YoutubePlayerController) YouTube feature disabled alert title */
+"youtube_player_controller_feature_disabled_title" = "پخش کننده AdGuard غیرفعال است";
+
+/* (YoutubePlayerController) YouTube feature disabled alert message */
+"youtube_player_controller_feature_disabled_message" = "اشتراک‌گذاری ویدیو با AdGuard در دسترس نیست";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert title */
+"youtube_share_extension_no_url_title" = "آدرس اینترنتی فراهم نشده است";
+
+/* (YouTubeAdsRequestHandler) 'no url error' alert message */
+"youtube_share_extension_no_url_summary" = "ویدیوهای یوتیوب را با ادگارد به اشتراک بگذارید تا بدون تبلیغ آن ها را تماشا کنید";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert title */
+"youtube_share_extension_bad_url_title" = "آدرس اینترنتی نامعتبر";
+
+/* (YouTubeAdsRequestHandler) 'bad url error' alert message */
+"youtube_share_extension_bad_url_summary" = "ویدیوهای یوتیوب را با ادگارد به اشتراک بگذارید تا بدون تبلیغ آن ها را تماشا کنید";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_error_title" = "خطای داخلی";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_error_summary" = "خطا در اشتراک گذاری با ادگارد";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert title */
+"youtube_share_extension_item_provider_unknown_error_title" = "خطا ناشناخته";
+
+/* (YouTubeAdsRequestHandler) 'item provider error' alert message */
+"youtube_share_extension_item_provider_unknown_error_summary" = "مشکلی وجود دارد";
+
+/* (DevAccountMigrationHelper) 'Content blockers are disabled after dev account migration' notification title */
+"dev_account_migration_helper_content_blockers_disabled_title" = "مسدود کننده های محتوای AdGuard در تنظیمات Safari غیرفعال هستند. آنها را فعال کنید تا به ما اجازه دهند تبلیغات و ردیاب ها را مسدود کنیم.";
