@@ -14712,13 +14712,9 @@
 				version = 8.37.0;
 			};
 		};
-		A5E0261A261E31FA00198396 /* XCRemoteSwiftPackageReference "core.dns-libs" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "core.dns-libs";
-			requirement = {
-				kind = exactVersion;
-				version = 2.10.1;
-			};
+		A5E0261A261E31FA00198396 /* XCLocalSwiftPackageReference "../LocalPackages/AGDnsProxy" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../LocalPackages/AGDnsProxy;
 		};
 		D02CF39025270B2200F6EF14 /* XCRemoteSwiftPackageReference "Setapp-framework" */ = {
 			isa = XCRemoteSwiftPackageReference;

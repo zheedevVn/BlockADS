@@ -35,6 +35,20 @@ jobs:
             yarn build || true
           fi
 
+      - name: Build AGDnsProxy.xcframework (v2.10.1)
+        run: |
+          brew install cmake ninja conan
+          conan profile detect --force
+          git clone --depth 1 --branch v2.10.1 https://github.com/AdguardTeam/DnsLibs.git /tmp/DnsLibs
+          export DNS_LIBS_VERSION=2.10.1
+          /tmp/DnsLibs/platform/mac/framework/build_dnsproxy_framework.sh \
+            --os ios \
+            --bp /tmp/DnsLibs-build \
+            --fwp /tmp/DnsLibs/platform/mac/framework
+          xcodebuild -create-xcframework \
+            -framework /tmp/DnsLibs-build/AGDnsProxy.framework \
+            -output LocalPackages/AGDnsProxy/AGDnsProxy.xcframework
+
       - name: Archive BlockADS (unsigned)
         run: |
           set -o pipefail

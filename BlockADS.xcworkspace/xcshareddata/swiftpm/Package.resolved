@@ -2,14 +2,6 @@
   "originHash" : "55247d467bf9be06650a2cc82784d5617130f11ba127f7ad2d11324225509165",
   "pins" : [
     {
-      "identity" : "core.dns-libs",
-      "kind" : "registry",
-      "location" : "",
-      "state" : {
-        "version" : "2.10.1"
-      }
-    },
-    {
       "identity" : "lottie-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/airbnb/lottie-ios",

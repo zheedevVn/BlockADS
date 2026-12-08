@@ -3206,13 +3206,9 @@
 				minimumVersion = 1.0.1;
 			};
 		};
-		7E966B8926C27E68006B57BD /* XCRemoteSwiftPackageReference "DnsLibs" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "core.dns-libs";
-			requirement = {
-				kind = exactVersion;
-				version = 2.10.1;
-			};
+		7E966B8926C27E68006B57BD /* XCLocalSwiftPackageReference "../LocalPackages/AGDnsProxy" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../LocalPackages/AGDnsProxy;
 		};
 		D049E9CE26B17B2100B8088B /* XCRemoteSwiftPackageReference "Zip" */ = {
 			isa = XCRemoteSwiftPackageReference;
