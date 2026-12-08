@@ -44,7 +44,7 @@ curl -o "${SRCROOT}/YouTubeAdsActionExtension/userscript.js" https://raw.githubu
 
 
 echo "============================== BUILD BUILDER ==================================="
-xcodebuild -quiet -workspace "${SRCROOT}/../BlockADS.xcworkspace" -scheme "Builder" -configuration "Debug" -derivedDataPath "${BUILDER_DIR}" -skipPackagePluginValidation -skipMacroValidation
+xcodebuild -quiet -workspace "${SRCROOT}/../BlockADS.xcworkspace" -scheme "Builder" -configuration "Debug" -derivedDataPath "${BUILDER_DIR}" -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
 
 
 echo "================================ RUN BUILDER ==================================="
