@@ -35,7 +35,15 @@ jobs:
             yarn build || true
           fi
 
+      - name: Cache AGDnsProxy.xcframework (v2.10.1)
+        id: cache-agdnsproxy
+        uses: actions/cache@v4
+        with:
+          path: LocalPackages/AGDnsProxy/AGDnsProxy.xcframework
+          key: agdnsproxy-ios-v2.10.1
+
       - name: Build AGDnsProxy.xcframework (v2.10.1)
+        if: steps.cache-agdnsproxy.outputs.cache-hit != 'true'
         run: |
           brew install cmake ninja conan
           conan profile detect --force
@@ -60,6 +68,8 @@ jobs:
             -configuration Release \
             -destination "generic/platform=iOS" \
             -archivePath "build/${{ env.APP_NAME }}.xcarchive" \
+            -skipPackagePluginValidation \
+            -skipMacroValidation \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY=""
