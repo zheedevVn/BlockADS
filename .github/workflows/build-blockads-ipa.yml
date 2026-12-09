@@ -86,17 +86,13 @@ jobs:
           zip -qry "../${{ env.APP_NAME }}.ipa" Payload
 
       - name: Publish BlockADS.ipa to GitHub Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh release view latest >/dev/null 2>&1; then
-            gh release upload latest "build/${{ env.APP_NAME }}.ipa" --clobber
-            gh release edit latest --notes "BlockADS iOS (unsigned) - Build #${{ github.run_number }} (${{ github.sha }})"
-          else
-            gh release create latest "build/${{ env.APP_NAME }}.ipa" \
-              --title "BlockADS iOS (Latest)" \
-              --notes "BlockADS iOS (unsigned) - Build #${{ github.run_number }} (${{ github.sha }})"
-          fi
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: BlockADS iOS (Latest)
+          body: "BlockADS iOS (unsigned) - Build #${{ github.run_number }} (${{ github.sha }})"
+          make_latest: true
+          files: build/${{ env.APP_NAME }}.ipa
 
       - name: Upload BlockADS.ipa Artifact
         uses: actions/upload-artifact@v4
