@@ -34,7 +34,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.adguard.extension</string>
+			<string>vn.blockads.ios</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>$(ADGUARD_URL_SCHEME)</string>
@@ -44,7 +44,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.adguard.extension</string>
+			<string>vn.blockads.ios</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>sdns</string>
@@ -54,7 +54,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.adguard.extension</string>
+			<string>vn.blockads.ios</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>abp</string>
@@ -67,14 +67,14 @@
 			<string>Setapp</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>com.adguard.AdguardExtension</string>
+				<string>vn.blockads.ios</string>
 			</array>
 		</dict>
 		<dict>
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>com.adguard.extension</string>
+			<string>vn.blockads.ios</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>$(INN_APP_ADGUARD_URL_SCHEME)</string>

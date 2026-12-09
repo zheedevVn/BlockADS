@@ -12764,7 +12764,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(ADGUARD_BUNDLE_ID)";
-				PRODUCT_NAME = Adguard;
+				PRODUCT_NAME = BlockADS;
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -12792,7 +12792,7 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "$(ADGUARD_BUNDLE_ID)";
-				PRODUCT_NAME = Adguard;
+				PRODUCT_NAME = BlockADS;
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "match AppStore com.adguard.AdguardExtension";
 				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AppStore com.adguard.AdguardExtension";
@@ -12988,7 +12988,7 @@
 				);
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SafariWebExtension/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Safari Web Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "BlockADS Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -13037,7 +13037,7 @@
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SafariWebExtension/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "AdGuard Safari Web Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "BlockADS Safari Web Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (

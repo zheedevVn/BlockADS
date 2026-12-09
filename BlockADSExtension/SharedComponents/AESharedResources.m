@@ -144,7 +144,15 @@ NSString* LastDnsFiltersUpdateTime = @"LastDnsFiltersUpdateTime";
     self = [super init];
     NSString* groupId = AE_SHARED_RESOURCES_GROUP;
     _containerFolderUrl = [[NSFileManager defaultManager] containerURLForSecurityApplicationGroupIdentifier:groupId];
+    if (_containerFolderUrl == nil) {
+        NSURL *appSupport = [[[NSFileManager defaultManager] URLsForDirectory:NSApplicationSupportDirectory inDomains:NSUserDomainMask] firstObject];
+        _containerFolderUrl = [appSupport URLByAppendingPathComponent:@"BlockADSGroup" isDirectory:YES];
+        [[NSFileManager defaultManager] createDirectoryAtURL:_containerFolderUrl withIntermediateDirectories:YES attributes:nil error:nil];
+    }
     _sharedUserDefaults = [[NSUserDefaults alloc] initWithSuiteName:AE_SHARED_RESOURCES_GROUP];
+    if (_sharedUserDefaults == nil) {
+        _sharedUserDefaults = [NSUserDefaults standardUserDefaults];
+    }
     return self;
 }
 

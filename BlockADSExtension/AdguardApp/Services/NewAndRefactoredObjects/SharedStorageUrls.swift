@@ -62,7 +62,14 @@ struct SharedStorageUrls: SharedStorageUrlsProtocol {
 
 extension SharedStorageUrls {
     init() {
-        self.sharedContainerUrl = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: Self.sharedResourcesGroup)!
+        if let groupUrl = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: Self.sharedResourcesGroup) {
+            self.sharedContainerUrl = groupUrl
+        } else {
+            let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!
+            let fallbackUrl = appSupport.appendingPathComponent("BlockADSGroup", isDirectory: true)
+            try? FileManager.default.createDirectory(at: fallbackUrl, withIntermediateDirectories: true)
+            self.sharedContainerUrl = fallbackUrl
+        }
         self.dbFolderUrl = sharedContainerUrl.appendingPathComponent("db_files", isDirectory: true)
         self.filtersFolderUrl = sharedContainerUrl.appendingPathComponent("filters", isDirectory: true)
         self.dnsFiltersFolderUrl = sharedContainerUrl.appendingPathComponent("dns_filters", isDirectory: true)
