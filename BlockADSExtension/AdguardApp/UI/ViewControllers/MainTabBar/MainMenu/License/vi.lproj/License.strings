@@ -5,13 +5,13 @@
 "J8s-sG-FKu.text" = "Đăng nhập";
 
 /* Class = "UILabel"; text = "Email:"; ObjectID = "LJj-cc-Ko5"; */
-"LJj-cc-Ko5.text" = "Địa chỉ thư điện tử:";
+"LJj-cc-Ko5.text" = "Tên đăng nhập / Email:";
 
 /* Class = "UILabel"; text = "Password:"; ObjectID = "P6N-OK-fHG"; */
 "P6N-OK-fHG.text" = "Mật khẩu:";
 
 /* Class = "UILabel"; text = "Log in with your AdGuard account or use social login"; ObjectID = "ZuM-Nn-uXv"; */
-"ZuM-Nn-uXv.text" = "Đăng nhập bằng tài khoản AdGuard của bạn hoặc bằng các mạng xã hội được kết nối";
+"ZuM-Nn-uXv.text" = "Đăng nhập bằng tài khoản BlockADS trên hệ thống dnsads.vercel.app";
 
 /* Class = "UIButton"; normalTitle = "Log in"; ObjectID = "bUa-fF-AXO"; */
 "bUa-fF-AXO.normalTitle" = "Đăng nhập";

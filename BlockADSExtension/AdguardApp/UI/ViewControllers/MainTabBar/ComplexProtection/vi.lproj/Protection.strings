@@ -11,7 +11,7 @@
 "AZY-QZ-8d9.text" = "Chặn quảng cáo trên YouTube";
 
 /* Class = "UILabel"; text = "AdGuard VPN"; ObjectID = "Hnw-bh-Bgh"; */
-"Hnw-bh-Bgh.text" = "AdGuard VPN";
+"Hnw-bh-Bgh.text" = "BlockADS VPN";
 
 /* Class = "UILabel"; text = "Advanced protection"; ObjectID = "Lsa-74-hd5"; */
 "Lsa-74-hd5.text" = "Bảo vệ nâng cao";
@@ -29,7 +29,7 @@
 "WOG-Hk-11z.text" = "Chặn những quảng cáo khó gỡ, bao gồm cả quảng cáo YouTube trong Safari";
 
 /* Class = "UILabel"; text = "Block YouTube Ads (by AdGuard)"; ObjectID = "XXP-EO-M4h"; */
-"XXP-EO-M4h.text" = "Chặn quảng cáo YouTube (bởi AdGuard)";
+"XXP-EO-M4h.text" = "Chặn quảng cáo YouTube (bởi BlockADS)";
 
 /* Class = "UILabel"; text = "Blocks ads even on the websites that try to circumvent ad blocking"; ObjectID = "ZgQ-6Q-ytX"; */
 "ZgQ-6Q-ytX.text" = "Chặn những quảng cáo khó gỡ, bao gồm cả quảng cáo YouTube trong Safari";
@@ -59,7 +59,7 @@
 "rr4-ic-Pg8.text" = "Sử dụng các quy tắc lọc đa cấp tinh vi";
 
 /* Class = "UILabel"; text = "Works alongside the AdGuard ad blocker"; ObjectID = "tKQ-Yn-fgL"; */
-"tKQ-Yn-fgL.text" = "Cùng Adguard chặn hoạt động quảng cáo";
+"tKQ-Yn-fgL.text" = "Cùng BlockADS chặn hoạt động quảng cáo";
 
 /* Class = "UILabel"; text = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests"; ObjectID = "teo-vm-NRJ"; */
 "teo-vm-NRJ.text" = "Tăng cường quyền riêng tư của bạn bằng cách chặn trình theo dõi trong ứng dụng và mã hóa các yêu cầu DNS của bạn";

@@ -47,7 +47,7 @@
 "Xj3-X8-fnq.normalTitle" = "công ty";
 
 /* Class = "UILabel"; text = "AdGuard can’t see DNS queries in this mode. If you want to see DNS activity of your device, use AdGuard implementation."; ObjectID = "a0E-KM-oA3"; */
-"a0E-KM-oA3.text" = "AdGuard không thể thấy các truy vấn DNS trong chế độ này. Nếu bạn muốn xem hoạt động DNS của thiết bị của mình, hãy bắt đầu sử dụng AdGuard.";
+"a0E-KM-oA3.text" = "BlockADS không thể thấy các truy vấn DNS trong chế độ này. Nếu bạn muốn xem hoạt động DNS của thiết bị của mình, hãy bắt đầu sử dụng BlockADS.";
 
 /* Class = "UILabel"; text = "Security filters, DNS privacy, custom filters, etc."; ObjectID = "ae4-WL-0pQ"; */
 "ae4-WL-0pQ.text" = "Bộ lọc bảo vệ, DNS riêng tư, bộ lọc tùy chỉnh, khác.";

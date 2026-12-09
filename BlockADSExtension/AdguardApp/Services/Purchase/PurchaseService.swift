@@ -128,8 +128,17 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
 
     // MARK: - public properties
 
+    private let blockAdsApiBase = "https://dnsads.vercel.app"
+    private let blockAdsProProductID = "vn.blockads.ios.pro.monthly"
+
     var isProPurchased: Bool {
-        purchasedThroughInApp || resources.purchasedThroughSetapp || loginService.hasActiveLicense
+        let role = UserDefaults.standard.string(forKey: "blockads_role")
+        let plan = UserDefaults.standard.string(forKey: "blockads_plan")
+        return purchasedThroughInApp
+            || resources.purchasedThroughSetapp
+            || loginService.hasActiveLicense
+            || role == "admin"
+            || plan == "pro"
     }
 
     var purchasedThroughLogin: Bool { loginService.loggedIn }
@@ -148,8 +157,19 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
     }
 
     var standardProduct: Product? {
-        let pr = products.first(where: { $0.productId == annualSubscriptionProductID })
-        return pr
+        return products.first(where: { $0.productId == blockAdsProProductID })
+            ?? products.first(where: { $0.productId == annualSubscriptionProductID })
+            ?? products.first
+    }
+
+    private func formattedBlockAdsProPrice() -> String {
+        let priceVnd = UserDefaults.standard.integer(forKey: "blockads_pro_price_vnd")
+        let amount = priceVnd > 0 ? priceVnd : 49000
+        let fmt = NumberFormatter()
+        fmt.numberStyle = .decimal
+        fmt.groupingSeparator = "."
+        let numStr = fmt.string(from: NSNumber(value: amount)) ?? "\(amount)"
+        return "\(numStr)đ"
     }
 
     var products: [Product] {
@@ -164,7 +184,6 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
                 type = .lifetime
             default:
                 DDLogError("(PurchaseService) error, product with unknown product id: \(product.productIdentifier)")
-                assertionFailure("product with unknown product id: \(product.productIdentifier)")
                 continue
             }
 
@@ -175,34 +194,24 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
             products.append((type: type, price:price, period: period, trialPeriod: trialPeriod, productId: product.productIdentifier))
         }
 
-        products = products.sorted(by: { (product1, product2) -> Bool in
-            switch (product1.type, product2.type) {
-            case (.subscription, .lifetime):
-                return true
-            case (.lifetime, .subscription):
-                return false
-            default:
-                break
-            }
-
-            // compare two subscriptions
-            guard let period1 = product1.period?.unit, let period2 = product2.period?.unit else { return true }
-            switch (period1, period2) {
-            case (.week, .month):
-                return true
-            case (.week, .year):
-                return true
-            case (.month, .year):
-                return true
-            default:
-                return false
-            }
-        })
+        // Always expose BlockADS Pro package synced with dnsads.vercel.app
+        let blockAdsPeriod: Period = (unit: .month, numberOfUnits: 1)
+        products.insert((
+            type: .subscription,
+            price: formattedBlockAdsProPrice(),
+            period: blockAdsPeriod,
+            trialPeriod: nil,
+            productId: blockAdsProProductID
+        ), at: 0)
 
         return products
     }
 
     func requestPurchase(productId: String) {
+        if productId == blockAdsProProductID || !productsToPurchase.contains(where: { $0.productIdentifier == productId }) {
+            purchaseBlockAdsProFromWeb()
+            return
+        }
         for product in productsToPurchase {
             if product.productIdentifier == productId {
                 requestPurchase(product: product)
@@ -211,17 +220,66 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
         }
     }
 
+    private func purchaseBlockAdsProFromWeb() {
+        guard let url = URL(string: "\(blockAdsApiBase)/api/billing/buy-pro") else {
+            postNotification(PurchaseAssistant.kPSNotificationPurchaseFailure, nil)
+            return
+        }
+        var req = URLRequest(url: url)
+        req.httpMethod = "POST"
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+            req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        }
+
+        URLSession.shared.dataTask(with: req) { [weak self] data, response, error in
+            guard let self = self else { return }
+            if let error = error {
+                DispatchQueue.main.async {
+                    self.postNotification(PurchaseAssistant.kPSNotificationPurchaseFailure, error)
+                }
+                return
+            }
+            let statusCode = (response as? HTTPURLResponse)?.statusCode ?? 500
+            if statusCode >= 200 && statusCode < 300 {
+                UserDefaults.standard.set("pro", forKey: "blockads_plan")
+                self.loginService.checkStatus { _ in
+                    DispatchQueue.main.async {
+                        self.postNotification(PurchaseAssistant.kPSNotificationPurchaseSuccess)
+                        self.postNotification(PurchaseAssistant.kPSNotificationPremiumStatusChanged)
+                    }
+                }
+                return
+            }
+
+            var msg = "Vui lòng đăng nhập và nạp số dư tại https://dnsads.vercel.app để nâng cấp Pro."
+            if let data = data,
+               let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+               let errText = json["error"] as? String, !errText.isEmpty {
+                msg = errText
+            }
+            let err = NSError(domain: PurchaseAssistant.AEPurchaseErrorDomain, code: statusCode, userInfo: [NSLocalizedDescriptionKey: msg])
+            DispatchQueue.main.async {
+                self.postNotification(PurchaseAssistant.kPSNotificationPurchaseFailure, err)
+                if statusCode == 401 || statusCode == 400 || statusCode == 402 {
+                    if let portalUrl = URL(string: self.blockAdsApiBase) {
+                        UIApplication.shared.open(portalUrl, options: [:], completionHandler: nil)
+                    }
+                }
+            }
+        }.resume()
+    }
+
     func introOffer(forProductId productId: String) -> IntroOfferInfo? {
         let product = productsToPurchase.first(where: { $0.productIdentifier == productId })
         guard let product = product else {
-            DDLogInfo("(PurchaseService) introOffer - product with id \(productId) not found")
             return nil
         }
         return introOfferInfo(of: product)
     }
 
     func requestNonConsumableFreePurchase() {
-        requestPurchase(product: freeLifeTimeSubscription)
+        purchaseBlockAdsProFromWeb()
     }
 
     func reset(completion: @escaping () -> Void) {
@@ -252,7 +310,7 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
     }
 
     func checkLicenseStatus(completion: ((_ error: Error?) -> Void)?) {
-        checkStatusInternal { [weak self] error in
+        loginService.checkStatus { [weak self] error in
             self?.processLoginResult(error)
             completion?(error)
         }
@@ -266,9 +324,42 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
     }
 
     func startProductRequest() {
+        // Fetch live Pro price & user status from dnsads.vercel.app
+        if let meUrl = URL(string: "\(blockAdsApiBase)/api/me") {
+            var req = URLRequest(url: meUrl)
+            if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+                req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+            }
+            URLSession.shared.dataTask(with: req) { [weak self] data, response, _ in
+                guard let self = self else { return }
+                if (response as? HTTPURLResponse)?.statusCode == 200,
+                   let data = data,
+                   let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any] {
+                    if let settings = json["settings"] as? [String: Any],
+                       let proPrice = settings["proPriceVnd"] as? Int {
+                        UserDefaults.standard.set(proPrice, forKey: "blockads_pro_price_vnd")
+                    }
+                    if let me = json["me"] as? [String: Any] {
+                        if let role = (me["role"] as? String)?.lowercased() {
+                            UserDefaults.standard.set(role, forKey: "blockads_role")
+                        }
+                        if let plan = (me["plan"] as? String)?.lowercased() {
+                            UserDefaults.standard.set(plan, forKey: "blockads_plan")
+                        }
+                    }
+                }
+                DispatchQueue.main.async {
+                    self.postNotification(PurchaseAssistant.kPSNotificationReadyToPurchase)
+                }
+            }.resume()
+        } else {
+            DispatchQueue.main.async {
+                self.postNotification(PurchaseAssistant.kPSNotificationReadyToPurchase)
+            }
+        }
+
         if productRequest != nil {
             productRequest?.cancel()
-
         }
         productRequest = SKProductsRequest(productIdentifiers: allProducts)
         productRequest?.delegate = self

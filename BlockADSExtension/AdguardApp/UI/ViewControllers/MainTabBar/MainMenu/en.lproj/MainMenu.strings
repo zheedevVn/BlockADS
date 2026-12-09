@@ -17,7 +17,7 @@
 "Ebc-Lf-9R1.text" = "License";
 
 /* Class = "UILabel"; text = "Help us make AdGuard better"; ObjectID = "Em7-2h-SKs"; */
-"Em7-2h-SKs.text" = "Help us make AdGuard better";
+"Em7-2h-SKs.text" = "Help us make BlockADS better";
 
 /* Class = "UILabel"; text = "Leave feedback"; ObjectID = "F6u-LX-1dd"; */
 "F6u-LX-1dd.text" = "Leave feedback";
@@ -29,7 +29,7 @@
 "L2l-pO-K3q.text" = "General";
 
 /* Class = "UILabel"; text = "What is AdGuard?"; ObjectID = "NQS-fl-oOe"; */
-"NQS-fl-oOe.text" = "What is AdGuard?";
+"NQS-fl-oOe.text" = "What is BlockADS?";
 
 /* Class = "UILabel"; text = "FAQ"; ObjectID = "Pb4-Gm-t4i"; Note = "(Main Menu) Advanced Settings caption"; */
 "Pb4-Gm-t4i.text" = "FAQ";
@@ -65,13 +65,13 @@
 "in9-YT-8ra.normalTitle" = "Submit a report";
 
 /* Class = "UILabel"; text = "How to block ads with AdGuard"; ObjectID = "iwI-Gm-rAp"; */
-"iwI-Gm-rAp.text" = "How to block ads with AdGuard";
+"iwI-Gm-rAp.text" = "How to block ads with BlockADS";
 
 /* Class = "UILabel"; text = "Report a bug or submit a feature request"; ObjectID = "ow5-MW-Ued"; */
 "ow5-MW-Ued.text" = "Report a bug or submit a feature request";
 
 /* Class = "UILabel"; text = "If you've run into a problem or have a suggestion on how to improve AdGuard, tell us about it"; ObjectID = "pJU-2c-JHy"; */
-"pJU-2c-JHy.text" = "If you've run into a problem or have a suggestion on how to improve AdGuard, tell us about it";
+"pJU-2c-JHy.text" = "If you've run into a problem or have a suggestion on how to improve BlockADS, tell us about it";
 
 /* Class = "UILabel"; text = "Report incorrect blocking"; ObjectID = "q9f-Zw-7sc"; Note = "(Main Menu) Advanced Settings caption"; */
 "q9f-Zw-7sc.text" = "Report incorrect blocking";

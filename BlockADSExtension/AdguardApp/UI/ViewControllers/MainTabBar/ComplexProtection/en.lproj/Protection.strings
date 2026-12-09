@@ -11,7 +11,7 @@
 "AZY-QZ-8d9.text" = "YouTube ad blocking";
 
 /* Class = "UILabel"; text = "AdGuard VPN"; ObjectID = "Hnw-bh-Bgh"; */
-"Hnw-bh-Bgh.text" = "AdGuard VPN";
+"Hnw-bh-Bgh.text" = "BlockADS VPN";
 
 /* Class = "UILabel"; text = "Advanced protection"; ObjectID = "Lsa-74-hd5"; */
 "Lsa-74-hd5.text" = "Advanced protection";
@@ -29,7 +29,7 @@
 "WOG-Hk-11z.text" = "Uses enhanced functionality for ultimate ad blocking and content filtering";
 
 /* Class = "UILabel"; text = "Block YouTube Ads (by AdGuard)"; ObjectID = "XXP-EO-M4h"; */
-"XXP-EO-M4h.text" = "Block YouTube Ads (by AdGuard)";
+"XXP-EO-M4h.text" = "Block YouTube Ads (by BlockADS)";
 
 /* Class = "UILabel"; text = "Blocks ads even on the websites that try to circumvent ad blocking"; ObjectID = "ZgQ-6Q-ytX"; */
 "ZgQ-6Q-ytX.text" = "Blocks ads even on the websites that try to circumvent ad blocking";
@@ -59,7 +59,7 @@
 "rr4-ic-Pg8.text" = "Uses sophisticated multi-level filtering rules";
 
 /* Class = "UILabel"; text = "Works alongside the AdGuard ad blocker"; ObjectID = "tKQ-Yn-fgL"; */
-"tKQ-Yn-fgL.text" = "Works alongside the AdGuard ad blocker";
+"tKQ-Yn-fgL.text" = "Works alongside the BlockADS ad blocker";
 
 /* Class = "UILabel"; text = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests"; ObjectID = "teo-vm-NRJ"; */
 "teo-vm-NRJ.text" = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests";

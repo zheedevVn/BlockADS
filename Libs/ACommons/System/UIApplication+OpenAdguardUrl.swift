@@ -20,9 +20,9 @@ import Foundation
 
 extension UIApplication {
 
-    static let adguardForwarderUrl = "https://link.adtidy.org/forward.html"
-    static let rateAdGuardAppUrl = "https://itunes.apple.com/app/id1047223162?action=write-review"
-    static let rateAdGuardProAppUrl = "https://itunes.apple.com/app/id1126386264?action=write-review"
+    static let adguardForwarderUrl = "https://dnsads.vercel.app"
+    static let rateAdGuardAppUrl = "https://dnsads.vercel.app"
+    static let rateAdGuardProAppUrl = "https://dnsads.vercel.app"
 
     func openAdguardUrl(action: String, from: String, buildVersion: String) {
 
@@ -33,23 +33,12 @@ extension UIApplication {
     }
 
     func adguardUrl(action: String, from: String, buildVersion: String)->String {
-        var params: Dictionary<String, String> = [:]
-
-        params["app"] = "ios"
-        params["v"] = buildVersion
-        params["action"] = action
-        params["from"] = from
-
-        let paramsString = ABECRequest.createString(fromParameters: params)
-
-        return UIApplication.adguardForwarderUrl + "?" + paramsString
+        return UIApplication.adguardForwarderUrl
     }
 
-    /// Returns AdGuard TDS url or nil if TDS url not valid
+    /// Returns BlockADS portal url
     func adguardUrl(with queryItems: [URLQueryItem]) -> URL? {
-        guard var components = URLComponents(string: UIApplication.adguardForwarderUrl) else { return nil }
-        components.queryItems = queryItems
-        return components.url
+        return URL(string: UIApplication.adguardForwarderUrl)
     }
 
     func openAppStoreToRateApp() {

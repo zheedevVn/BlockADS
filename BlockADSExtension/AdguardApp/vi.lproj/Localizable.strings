@@ -20,7 +20,7 @@
 "common_error_title" = "Lỗi";
 
 /* Something went wrong title for unknown error */
-"something_went_wrong_title" = "Something went wrong";
+"something_went_wrong_title" = "Đã xảy ra lỗi";
 
 /* Unknown error desription */
 "unknown_error_description" = "Vui lòng báo cáo lỗi này tới bộ phận hỗ trợ.";
@@ -128,7 +128,7 @@
 "upgrade_lifetime_button_title" = "Trả phí";
 
 /* (GetProTableController) missing purchase alert message */
-"upgrade_missing_purchase_message" = "Gói đăng kí hiện không khả dụng. Vui lòng kiểm tra kết nối Internet của bạn và thử lại.";
+"upgrade_missing_purchase_message" = "Vui lòng đăng nhập tài khoản BlockADS hoặc kiểm tra kết nối tới dnsads.vercel.app để nâng cấp Pro.";
 
 /* (LicenseProductChoiceCell) title of the fixed introductory offer banner creative */
 "intro_offer_banner_title" = "Thứ Sáu Đen 2026";
@@ -308,7 +308,7 @@
 "login_error_message" = "Một lỗi đã xảy ra trong khi đăng nhập";
 
 /* purchase secription format */
-"purchase_description_format" = "Về việc đăng ký sử dụng BlockADS:<br><br>• Khoản phí sẽ được tính cho tài khoản iTunes của bạn khi xác nhận thanh toán.<br><br>• Đăng ký được tự động gia hạn trừ khi chế độ tự động gia hạn được tắt ít nhất 24 giờ trước khi kết thúc thời hạn sử dụng.<br><br>• Phí gia hạn đăng ký sẽ được tính trong vòng 24 giờ trước khi kết thúc thời hạn sử dụng.<br><br>Đăng ký của bạn có thể được quản lý và chế độ tự động gia hạn có thể tắt trong phần Cài đặt tài khoản iTunes của bạn sau sau khi mua đăng ký.<br><br><a href=%2$@>Điều khoản và Điều kiện</a> và <a href=%1$@>Chính sách quyền riêng tư</a>";
+"purchase_description_format" = "Về gói BlockADS Pro:<br><br>• Gói Pro được đồng bộ trực tiếp với tài khoản của bạn trên hệ thống <b>dnsads.vercel.app</b>.<br><br>• Tài khoản quản trị viên (Admin) và tài khoản đã nâng cấp Pro được mở khoá toàn bộ tính năng DNS VIP & bộ lọc nâng cao.<br><br>• Bạn có thể nạp số dư qua VietQR và quản lý gói tại <a href=%1$@>dnsads.vercel.app</a>.<br><br><a href=%2$@>Điều khoản và Điều kiện</a> • <a href=%1$@>Chính sách quyền riêng tư</a>";
 
 /* lifetime purchase secription format */
 "lifetime_purchase_description_format" = "<a href=%2$@>Điều khoản và Điều kiện</a> và <a href=%1$@>Chính sách quyền riêng tư</a>";
@@ -467,7 +467,7 @@
 "common_license" = "Bản quyền";
 
 /* (LoginController) incorrect email/passsword mesage */
-"bad_credentials_error" = "Email hoặc mật khẩu không đúng";
+"bad_credentials_error" = "Tài khoản hoặc mật khẩu không đúng";
 
 /* (LoginController) disabled account mesage */
 "account_is_disabled_error" = "Tài khoản bị chặn";

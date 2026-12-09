@@ -37,7 +37,7 @@ class SupportService: NSObject, SupportServiceProtocol {
     private let productInfo: ADProductInfoProtocol
     private let antibanner: AESAntibannerProtocol
 
-    private let reportUrl = "https://reports.adguard.com/new_issue.html"
+    private let reportUrl = "https://dnsads.vercel.app"
     
     @objc
     init(resources: AESharedResourcesProtocol, configuration: ConfigurationServiceProtocol, complexProtection: ComplexProtectionServiceProtocol, dnsProviders: DnsProvidersServiceProtocol, networkSettings: NetworkSettingsServiceProtocol, dnsFilters: DnsFiltersServiceProtocol, productInfo: ADProductInfoProtocol, antibanner: AESAntibannerProtocol) {

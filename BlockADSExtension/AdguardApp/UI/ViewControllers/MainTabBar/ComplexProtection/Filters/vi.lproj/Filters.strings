@@ -8,7 +8,7 @@
 "Cyn-cw-Zrm.text" = "Tên:";
 
 /* Class = "UILabel"; text = "AdGuard is disabled for the websites from this list"; ObjectID = "Gg8-4u-qvU"; */
-"Gg8-4u-qvU.text" = "AdGuard không hoạt động trên trang này dựa theo danh sách này";
+"Gg8-4u-qvU.text" = "BlockADS không hoạt động trên trang này dựa theo danh sách này";
 
 /* Class = "UILabel"; text = "Filters"; ObjectID = "Lq2-mi-McV"; */
 "Lq2-mi-McV.text" = "Bộ lọc";

@@ -8,10 +8,10 @@
 "7H8-Df-Igr.text" = "Cài đặt như nào?";
 
 /* Class = "UILabel"; text = "AdGuard won't block the domains from this list"; ObjectID = "84p-U2-sd8"; */
-"84p-U2-sd8.text" = "AdGuard sẽ không chặn những tên miền từ danh sách này";
+"84p-U2-sd8.text" = "BlockADS sẽ không chặn những tên miền từ danh sách này";
 
 /* Class = "UILabel"; text = "AdGuard will block the domains from this list"; ObjectID = "AOm-kV-l4z"; */
-"AOm-kV-l4z.text" = "AdGuard sẽ chặn tên miền trong danh sách này";
+"AOm-kV-l4z.text" = "BlockADS sẽ chặn tên miền trong danh sách này";
 
 /* Class = "UILabel"; text = "Advanced network settings"; ObjectID = "FUx-XP-SzD"; */
 "FUx-XP-SzD.text" = "Cấu hình mạng nâng cao";
@@ -26,7 +26,7 @@
 "PFY-Cq-NFN.text" = "Nâng cao quyền riêng tư của bạn bằng cách chặn trình theo dõi trong ứng dụng và mã hóa các yêu cầu DNS của bạn";
 
 /* Class = "UILabel"; text = "AdGuard"; ObjectID = "QD7-ng-Xb6"; */
-"QD7-ng-Xb6.text" = "AdGuard";
+"QD7-ng-Xb6.text" = "BlockADS";
 
 /* Class = "UILabel"; text = "DNS protection"; ObjectID = "QYv-iX-uIo"; */
 "QYv-iX-uIo.text" = "Bảo vệ hệ thống";

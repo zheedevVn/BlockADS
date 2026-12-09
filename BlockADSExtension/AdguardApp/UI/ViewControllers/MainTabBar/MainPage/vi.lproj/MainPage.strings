@@ -29,7 +29,7 @@
 "FcP-gP-TsG.text" = "Một số trình chặn nội dung bị vô hiệu hóa";
 
 /* Class = "UINavigationItem"; title = "AdGuard"; ObjectID = "YaQ-RE-YZT"; Note = "Main Menu header"; */
-"YaQ-RE-YZT.title" = "AdGuard";
+"YaQ-RE-YZT.title" = "BlockADS";
 
 /* Class = "UILabel"; text = "blocked"; ObjectID = "a5U-A8-S8G"; */
 "a5U-A8-S8G.text" = "bị chặn";
@@ -38,7 +38,7 @@
 "cvv-CS-LMQ.text" = "Một số trình chặn nội dung Safari bị vô hiệu hóa";
 
 /* Class = "UILabel"; text = "New AdGuard features in iOS 15"; ObjectID = "gDV-cq-ZDm"; */
-"gDV-cq-ZDm.text" = "Tính năng mới của AdGuard trong iOS 15";
+"gDV-cq-ZDm.text" = "Tính năng mới của BlockADS trong iOS 15";
 
 /* Class = "UIButton"; normalTitle = "Fix it"; ObjectID = "oe6-9O-dBB"; */
 "oe6-9O-dBB.normalTitle" = "SỬA NÓ";

@@ -8,10 +8,10 @@
 "7H8-Df-Igr.text" = "How to set it up?";
 
 /* Class = "UILabel"; text = "AdGuard won't block the domains from this list"; ObjectID = "84p-U2-sd8"; */
-"84p-U2-sd8.text" = "AdGuard won't block the domains from this list";
+"84p-U2-sd8.text" = "BlockADS won't block the domains from this list";
 
 /* Class = "UILabel"; text = "AdGuard will block the domains from this list"; ObjectID = "AOm-kV-l4z"; */
-"AOm-kV-l4z.text" = "AdGuard will block the domains from this list";
+"AOm-kV-l4z.text" = "BlockADS will block the domains from this list";
 
 /* Class = "UILabel"; text = "Advanced network settings"; ObjectID = "FUx-XP-SzD"; */
 "FUx-XP-SzD.text" = "Advanced network settings";
@@ -26,7 +26,7 @@
 "PFY-Cq-NFN.text" = "Enhances your privacy by blocking in-app trackers and encrypting your DNS requests";
 
 /* Class = "UILabel"; text = "AdGuard"; ObjectID = "QD7-ng-Xb6"; */
-"QD7-ng-Xb6.text" = "AdGuard";
+"QD7-ng-Xb6.text" = "BlockADS";
 
 /* Class = "UILabel"; text = "DNS protection"; ObjectID = "QYv-iX-uIo"; */
 "QYv-iX-uIo.text" = "DNS protection";

@@ -31,6 +31,28 @@ class UpsellViewController: UIViewController {
 
         installButton.makeTitleTextCapitalized()
         installButton.applyStandardAdGuardVPNGreenStyle()
+        replaceVpnLogoIfNeeded()
+    }
+
+    private func replaceVpnLogoIfNeeded() {
+        for sub in view.subviews {
+            if let iv = sub as? UIImageView, iv.bounds.height <= 40 || iv.image != nil && iv.image?.size.height ?? 0 < 50 {
+                let size = CGSize(width: 240, height: 32)
+                let renderer = UIGraphicsImageRenderer(size: size)
+                iv.image = renderer.image { _ in
+                    let para = NSMutableParagraphStyle()
+                    para.alignment = .center
+                    ("BLOCKADS VPN" as NSString).draw(
+                        in: CGRect(x: 0, y: 4, width: size.width, height: 24),
+                        withAttributes: [
+                            .font: UIFont.systemFont(ofSize: 20, weight: .heavy),
+                            .foregroundColor: UIColor.white,
+                            .paragraphStyle: para
+                        ]
+                    )
+                }
+            }
+        }
     }
 
     override func viewDidLayoutSubviews() {

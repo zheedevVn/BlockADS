@@ -141,6 +141,64 @@ class AboutViewController: UIViewController {
         let currentYearString = dateFormatter.string(from: Date())
         copyrightLabel.numberOfLines = 0
         copyrightLabel.text = "BlockADS © \(currentYearString) • Tác giả: HO DUC MINH\nhttps://dnsads.vercel.app"
+        setUpBlockAdsLogo()
+    }
+
+    private func setUpBlockAdsLogo() {
+        let size = CGSize(width: 280, height: 140)
+        let renderer = UIGraphicsImageRenderer(size: size)
+        let img = renderer.image { ctx in
+            let cg = ctx.cgContext
+            // Emerald shield at top center
+            let cx: CGFloat = size.width / 2
+            let shieldPath = UIBezierPath()
+            shieldPath.move(to: CGPoint(x: cx, y: 6))
+            shieldPath.addLine(to: CGPoint(x: cx + 28, y: 16))
+            shieldPath.addLine(to: CGPoint(x: cx + 25, y: 46))
+            shieldPath.addQuadCurve(to: CGPoint(x: cx, y: 66), controlPoint: CGPoint(x: cx + 18, y: 60))
+            shieldPath.addQuadCurve(to: CGPoint(x: cx - 25, y: 46), controlPoint: CGPoint(x: cx - 18, y: 60))
+            shieldPath.addLine(to: CGPoint(x: cx - 28, y: 16))
+            shieldPath.close()
+            UIColor(red: 0.06, green: 0.73, blue: 0.51, alpha: 1).setFill()
+            shieldPath.fill()
+
+            // White checkmark inside shield
+            let chk = UIBezierPath()
+            chk.move(to: CGPoint(x: cx - 10, y: 36))
+            chk.addLine(to: CGPoint(x: cx - 2, y: 44))
+            chk.addLine(to: CGPoint(x: cx + 12, y: 27))
+            chk.lineWidth = 4.0
+            chk.lineCapStyle = .round
+            chk.lineJoinStyle = .round
+            UIColor.white.setStroke()
+            chk.stroke()
+
+            let para = NSMutableParagraphStyle()
+            para.alignment = .center
+            let titleColor = traitCollection.userInterfaceStyle == .dark ? UIColor.white : UIColor(white: 0.15, alpha: 1)
+            let subColor = UIColor.secondaryLabel
+
+            ("BLOCKADS" as NSString).draw(
+                in: CGRect(x: 0, y: 74, width: size.width, height: 36),
+                withAttributes: [
+                    .font: UIFont.systemFont(ofSize: 28, weight: .heavy),
+                    .foregroundColor: titleColor,
+                    .paragraphStyle: para
+                ]
+            )
+            ("FOR IOS" as NSString).draw(
+                in: CGRect(x: 0, y: 110, width: size.width, height: 22),
+                withAttributes: [
+                    .font: UIFont.systemFont(ofSize: 14, weight: .medium),
+                    .foregroundColor: subColor,
+                    .kern: 3.0,
+                    .paragraphStyle: para
+                ]
+            )
+            _ = cg
+        }
+        logoImageView.contentMode = .scaleAspectFit
+        logoImageView.image = img
     }
 }
 
@@ -148,7 +206,7 @@ extension AboutViewController: ThemableProtocol {
     func updateTheme() {
         view.backgroundColor = theme.backgroundColor
         theme.setupLabels(themableLabels)
-        theme.setupImage(logoImageView)
+        setUpBlockAdsLogo()
     }
 }
 

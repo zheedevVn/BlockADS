@@ -174,113 +174,178 @@ final class LoginService: LoginServiceProtocol {
 
     // MARK: - Internal methods
 
+    private let BLOCKADS_API_BASE = "https://dnsads.vercel.app"
+
     func login(licenseKey: String, callback: @escaping (NSError?) -> Void) {
-        requestStatus(licenseKey: licenseKey, callback: callback)
+        fetchBlockAdsMe(callback: callback)
     }
 
     func login(accessToken: String, callback: @escaping  (NSError?)->Void) {
-        // we must reset license before login to unbind previously attached license key
-        resetLicense { [weak self] (error) in
-            if error != nil {
-                callback(error)
-            }
-            else {
-                self?.loginInternal(accessToken: accessToken, callback: callback)
-            }
-        }
+        fetchBlockAdsMe(callback: callback)
     }
 
     func checkStatus(callback: @escaping (Error?) -> Void) {
-        requestStatus(licenseKey: nil, callback: callback)
+        fetchBlockAdsMe { err in
+            callback(err)
+        }
     }
 
     func logout()->Bool {
-        DDLogInfo("Start log out")
+        DDLogInfo("Start log out from BlockADS")
         loggedIn = false
+        hasPremiumLicense = false
         resources.pretendPremiumAfterKeychainLoss = false
         expirationDate = nil
+        licenseKey = nil
 
-        // for logged in 3.0.0 users
+        let defaults = UserDefaults.standard
+        defaults.removeObject(forKey: "blockads_username")
+        defaults.removeObject(forKey: "blockads_role")
+        defaults.removeObject(forKey: "blockads_plan")
+        defaults.removeObject(forKey: "blockads_balance_vnd")
+        defaults.removeObject(forKey: "blockads_auth_token")
+
         _ = keychain.deleteAuth(server: LOGIN_SERVER)
         _ = keychain.deleteLicenseKey(server: LOGIN_SERVER)
 
-        resetLicense() { _ in }
+        if let url = URL(string: "\(BLOCKADS_API_BASE)/api/auth/logout") {
+            var req = URLRequest(url: url)
+            req.httpMethod = "POST"
+            URLSession.shared.dataTask(with: req) { _, _, _ in }.resume()
+        }
 
         return true
     }
 
     func getOauthToken(username: String, password: String, twoFactorToken: String?, callback: @escaping (_ token: String?, _ error: NSError?)->Void) {
-        DDLogInfo("(LoginService) getOauthToken ")
-
-        var params = ["username" : username,
-                      "password" : password,
-                      "client_id" : "adguard-ios",
-                      "grant_type" : "password_2fa",
-                      "scope" : "trust",
-        ]
-
-        if twoFactorToken != nil {
-            params["2fa_token"] = twoFactorToken!
-        }
-
-        guard let url = URL(string: OAUTH_TOKEN_URL) else  {
-            callback(nil, NSError(domain: LoginService.loginErrorDomain, code: LoginService.loginError, userInfo: nil))
-            DDLogError("(LoginService) getOauthToken error. Can not make URL from String \(OAUTH_TOKEN_URL)")
-            return
-        }
-
-        let request: URLRequest = ABECRequest.post(for: url, parameters: params, headers: nil)
-
-        network.data(with: request) { [weak self] (dataOrNil, response, error) in
-            guard let sSelf = self else { return }
-            guard error == nil else {
-                DDLogError("(LoginService) getOauthToken - got error \(error!.localizedDescription)")
-                callback(nil, error as NSError?)
-                return
-            }
-
-            guard let data = dataOrNil else {
-                DDLogError("(LoginService) getOauthToken - response data is nil")
-                callback(nil, NSError(domain: LoginService.loginErrorDomain, code: LoginService.loginError, userInfo: nil))
-                return
-            }
-
-            DDLogInfo("(LoginService) getOauthToken get response")
-
-            let result = sSelf.loginResponseParser.processOauthTokenResponse(data: data)
-
-            callback(result.accessToken, result.error)
+        login(name: username, password: password, code2fa: twoFactorToken) { err in
+            callback(err == nil ? "blockads-session" : nil, err)
         }
     }
 
     func login(name: String, password: String, code2fa: String?, callback: @escaping (NSError?) -> Void) {
-
-        self.getOauthToken(username: name, password: password, twoFactorToken: code2fa) { [weak self] (token, error) in
-
-            if error == nil && token != nil {
-                self?.login(accessToken: token!) { (error) in
-                    if error == nil {
-                        callback(nil)
-                    }
-                    else {
-                        callback(error)
-                    }
-                }
-            }
-            else {
-                if error != nil {
-                    callback(error)
-                }
-            }
+        guard let url = URL(string: "\(BLOCKADS_API_BASE)/api/auth/login") else {
+            callback(NSError(domain: LoginService.loginErrorDomain, code: LoginService.loginError, userInfo: [NSLocalizedDescriptionKey: "URL không hợp lệ"]))
+            return
         }
+
+        var req = URLRequest(url: url)
+        req.httpMethod = "POST"
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        let body: [String: String] = [
+            "username": name.trimmingCharacters(in: .whitespacesAndNewlines),
+            "password": password
+        ]
+        req.httpBody = try? JSONSerialization.data(withJSONObject: body)
+
+        URLSession.shared.dataTask(with: req) { [weak self] data, response, error in
+            guard let self = self else { return }
+            if let error = error {
+                DispatchQueue.main.async {
+                    callback(error as NSError)
+                }
+                return
+            }
+
+            let statusCode = (response as? HTTPURLResponse)?.statusCode ?? 500
+            guard statusCode >= 200 && statusCode < 300 else {
+                var msg = "Sai tài khoản hoặc mật khẩu"
+                if let data = data,
+                   let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                   let errText = json["error"] as? String, !errText.isEmpty {
+                    msg = errText
+                }
+                let err = NSError(
+                    domain: LoginService.loginErrorDomain,
+                    code: LoginService.loginBadCredentials,
+                    userInfo: [NSLocalizedDescriptionKey: msg, LoginService.errorDescription: msg]
+                )
+                DispatchQueue.main.async {
+                    callback(err)
+                }
+                return
+            }
+
+            if let data = data,
+               let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+               let token = json["token"] as? String {
+                UserDefaults.standard.set(token, forKey: "blockads_auth_token")
+            }
+
+            self.fetchBlockAdsMe(callback: callback)
+        }.resume()
+    }
+
+    private func fetchBlockAdsMe(callback: @escaping (NSError?) -> Void) {
+        guard let url = URL(string: "\(BLOCKADS_API_BASE)/api/me") else {
+            DispatchQueue.main.async {
+                callback(NSError(domain: LoginService.loginErrorDomain, code: LoginService.loginError, userInfo: nil))
+            }
+            return
+        }
+
+        var req = URLRequest(url: url)
+        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+            req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        }
+
+        URLSession.shared.dataTask(with: req) { [weak self] data, response, error in
+            guard let self = self else { return }
+            if let error = error {
+                DispatchQueue.main.async {
+                    callback(error as NSError)
+                }
+                return
+            }
+
+            let statusCode = (response as? HTTPURLResponse)?.statusCode ?? 401
+            guard statusCode == 200,
+                  let data = data,
+                  let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let me = json["me"] as? [String: Any] else {
+                let err = NSError(
+                    domain: LoginService.loginErrorDomain,
+                    code: LoginService.loginError,
+                    userInfo: [NSLocalizedDescriptionKey: "Chưa đăng nhập hoặc phiên hết hạn"]
+                )
+                DispatchQueue.main.async {
+                    callback(err)
+                }
+                return
+            }
+
+            let username = (me["username"] as? String) ?? ""
+            let role = ((me["role"] as? String) ?? "user").lowercased()
+            let plan = ((me["plan"] as? String) ?? "free").lowercased()
+            let balanceVnd = (me["balanceVnd"] as? Int) ?? 0
+
+            let defaults = UserDefaults.standard
+            defaults.set(username, forKey: "blockads_username")
+            defaults.set(role, forKey: "blockads_role")
+            defaults.set(plan, forKey: "blockads_plan")
+            defaults.set(balanceVnd, forKey: "blockads_balance_vnd")
+
+            if let settings = json["settings"] as? [String: Any],
+               let proPrice = settings["proPriceVnd"] as? Int {
+                defaults.set(proPrice, forKey: "blockads_pro_price_vnd")
+            }
+
+            let isFullPremium = (role == "admin" || plan == "pro")
+            DispatchQueue.main.async {
+                self.expirationDate = isFullPremium ? Date.distantFuture : nil
+                self.hasPremiumLicense = isFullPremium
+                self.loggedIn = true
+                self.licenseKey = isFullPremium ? "BLOCKADS-\(role.uppercased())-\(username)" : nil
+                self.activeChanged?()
+                callback(nil)
+            }
+        }.resume()
     }
 
     func reset(completion:@escaping ()->Void ) {
-        resetLicense { [weak self] (_) in
-            self?.keychain.reset()
-
-            completion()
-        }
+        _ = logout()
+        keychain.reset()
+        completion()
     }
 
     // MARK: - Private methods
