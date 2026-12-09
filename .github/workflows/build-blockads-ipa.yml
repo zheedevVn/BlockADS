@@ -12,6 +12,9 @@ env:
   SCHEME: BlockADS
   APP_NAME: BlockADS
 
+permissions:
+  contents: write
+
 jobs:
   build-ipa:
     name: Build Unsigned BlockADS.ipa
@@ -81,6 +84,19 @@ jobs:
           cp -R "$APP_PATH" "build/ipa/Payload/${{ env.APP_NAME }}.app"
           cd build/ipa
           zip -qry "../${{ env.APP_NAME }}.ipa" Payload
+
+      - name: Publish BlockADS.ipa to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest "build/${{ env.APP_NAME }}.ipa" --clobber
+            gh release edit latest --notes "BlockADS iOS (unsigned) - Build #${{ github.run_number }} (${{ github.sha }})"
+          else
+            gh release create latest "build/${{ env.APP_NAME }}.ipa" \
+              --title "BlockADS iOS (Latest)" \
+              --notes "BlockADS iOS (unsigned) - Build #${{ github.run_number }} (${{ github.sha }})"
+          fi
 
       - name: Upload BlockADS.ipa Artifact
         uses: actions/upload-artifact@v4
