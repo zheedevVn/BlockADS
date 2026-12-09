@@ -356,7 +356,9 @@ extension FreeLicenseStateTableViewModel {
             presentor?.showAlertAndDismiss(title: nil, message: String.localizedString("purchase_success_message"))
         case PurchaseAssistant.kPSNotificationPurchaseFailure:
             tableView?.setLoading(false)
-            presentor?.showError(title: nil, message: String.localizedString("purchase_failure_message"))
+            let err = info[PurchaseAssistant.kPSNotificationErrorKey] as? NSError
+            let msg = err?.localizedDescription ?? String.localizedString("purchase_failure_message")
+            presentor?.showError(title: nil, message: msg)
         case PurchaseAssistant.kPSNotificationRestorePurchaseSuccess:
             presentor?.showAlertAndDismiss(title: nil, message: String.localizedString("restore_success_message"))
         case PurchaseAssistant.kPSNotificationRestorePurchaseNothingToRestore:

@@ -84,19 +84,77 @@ class AboutViewController: UIViewController {
     // MARK: - Actions
 
     @IBAction func moreInfoTapped(_ sender: UIButton) {
-        UIApplication.shared.openAdguardUrl(action: "more_info", from: "about", buildVersion: productInfo.buildVersion())
+        presentInfoSheet(
+            title: "Thông tin BlockADS",
+            body: """
+            BlockADS iOS là hệ thống chặn quảng cáo Safari, lọc DNS mã hóa (DoH / DoT / DNSCrypt) và bảo vệ quyền riêng tư toàn hệ thống trên iPhone & iPad.
+
+            • Máy chủ DNS riêng: https://dnsads.vercel.app
+            • Hỗ trợ đồng bộ tài khoản Free / Pro & Admin Full Premium.
+            • Hỗ trợ tải hồ sơ cấu hình .mobileconfig mã hóa Hex trực tiếp từ cổng web.
+            • Tác giả & phát triển: HO DUC MINH.
+            """
+        )
     }
 
     @IBAction func readMoreTapped(_ sender: UIButton) {
-        UIApplication.shared.openAdguardUrl(action: "acknowledgments", from: "about", buildVersion: productInfo.buildVersion())
+        presentInfoSheet(
+            title: "Hướng dẫn sử dụng BlockADS",
+            body: """
+            1. Chặn quảng cáo Safari:
+               Mở Cài đặt iPhone → Safari → Phần mở rộng → Bật toàn bộ các mục BlockADS.
+
+            2. Chặn quảng cáo toàn hệ thống qua VPN / DNS:
+               Bật Bảo vệ DNS trong ứng dụng BlockADS. Hệ thống sẽ tự động đồng bộ máy chủ DNS mã hóa DoH từ https://dnsads.vercel.app theo gói tài khoản của bạn.
+
+            3. Tài khoản Free / Pro & Admin:
+               Đăng nhập tài khoản tại mục Bản quyền bằng tài khoản đã đăng ký trên https://dnsads.vercel.app. Tài khoản Admin hoặc gói Pro sẽ tự động mở khoá toàn bộ tính năng Premium.
+            """
+        )
     }
 
     @IBAction func eulaTapped(_ sender: UIButton) {
-        UIApplication.shared.openAdguardUrl(action: "eula", from: "about", buildVersion: productInfo.buildVersion())
+        presentInfoSheet(
+            title: "Điều khoản sử dụng BlockADS",
+            body: """
+            Cập nhật bởi: HO DUC MINH • https://dnsads.vercel.app
+
+            1. Phạm vi sử dụng:
+               Ứng dụng BlockADS iOS cung cấp công cụ lọc nội dung Safari và lọc DNS mã hóa nhằm ngăn chặn quảng cáo, trình theo dõi và tên miền độc hại.
+
+            2. Tài khoản & Gói dịch vụ:
+               • Gói Free sử dụng máy chủ DoH tiêu chuẩn của BlockADS.
+               • Gói Pro mở khóa danh sách DNS VIP tốc độ cao và bộ lọc nâng cao.
+               • Việc nâng cấp gói và nạp số dư được thực hiện minh bạch qua https://dnsads.vercel.app.
+
+            3. Quyền sở hữu & Trách nhiệm:
+               Mã nguồn giao diện và hệ thống cấu hình BlockADS thuộc quyền quản lý của tác giả HO DUC MINH. Người dùng chịu trách nhiệm sử dụng ứng dụng đúng quy định pháp luật hiện hành.
+            """
+        )
     }
 
     @IBAction func privacyPolicyTapped(_ sender: UIButton) {
-        UIApplication.shared.openAdguardUrl(action: "privacy", from: "about", buildVersion: productInfo.buildVersion())
+        presentInfoSheet(
+            title: "Chính sách quyền riêng tư",
+            body: """
+            BlockADS cam kết bảo vệ tối đa quyền riêng tư của người dùng:
+
+            1. Không thu thập lịch sử duyệt web:
+               Mọi quy tắc lọc Safari được xử lý trực tiếp trên thiết bị iPhone/iPad của bạn. BlockADS không bán, chia sẻ hoặc theo dõi nội dung trang web bạn truy cập.
+
+            2. Truy vấn DNS mã hóa (DoH / DoT):
+               Các truy vấn DNS qua Tunnel được mã hóa khi gửi tới máy chủ https://dnsads.vercel.app để chặn tên miền quảng cáo & mã độc, không lưu trữ dữ liệu nhận dạng cá nhân trái phép.
+
+            3. Thông tin tài khoản:
+               Tên đăng nhập và trạng thái gói Free/Pro chỉ dùng để đồng bộ quyền sử dụng giữa ứng dụng và máy chủ https://dnsads.vercel.app.
+            """
+        )
+    }
+
+    private func presentInfoSheet(title: String, body: String) {
+        let vc = BlockAdsInfoSheetController(pageTitle: title, bodyText: body, portalUrl: "https://dnsads.vercel.app")
+        let nav = UINavigationController(rootViewController: vc)
+        present(nav, animated: true)
     }
 
 
@@ -282,5 +340,77 @@ final class BlockAdsSyncService {
             }
             completion(ok, json["verifyHex"] as? String)
         }.resume()
+    }
+}
+
+final class BlockAdsInfoSheetController: UIViewController {
+    private let pageTitle: String
+    private let bodyText: String
+    private let portalUrl: String
+
+    init(pageTitle: String, bodyText: String, portalUrl: String) {
+        self.pageTitle = pageTitle
+        self.bodyText = bodyText
+        self.portalUrl = portalUrl
+        super.init(nibName: nil, bundle: nil)
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        title = pageTitle
+        view.backgroundColor = .systemBackground
+        navigationItem.rightBarButtonItem = UIBarButtonItem(
+            title: "Đóng",
+            style: .done,
+            target: self,
+            action: #selector(closeTapped)
+        )
+
+        let textView = UITextView()
+        textView.translatesAutoresizingMaskIntoConstraints = false
+        textView.isEditable = false
+        textView.font = .systemFont(ofSize: 16, weight: .regular)
+        textView.textColor = .label
+        textView.backgroundColor = .clear
+        textView.textContainerInset = UIEdgeInsets(top: 16, left: 16, bottom: 16, right: 16)
+        textView.text = bodyText
+
+        let openBtn = UIButton(type: .system)
+        openBtn.translatesAutoresizingMaskIntoConstraints = false
+        openBtn.setTitle("Mở cổng web \(portalUrl)", for: .normal)
+        openBtn.titleLabel?.font = .systemFont(ofSize: 16, weight: .semibold)
+        openBtn.backgroundColor = UIColor(red: 0.06, green: 0.73, blue: 0.51, alpha: 1)
+        openBtn.setTitleColor(.white, for: .normal)
+        openBtn.layer.cornerRadius = 10
+        openBtn.addTarget(self, action: #selector(openPortalTapped), for: .touchUpInside)
+
+        view.addSubview(textView)
+        view.addSubview(openBtn)
+
+        NSLayoutConstraint.activate([
+            textView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+            textView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            textView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+            textView.bottomAnchor.constraint(equalTo: openBtn.topAnchor, constant: -12),
+
+            openBtn.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 16),
+            openBtn.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -16),
+            openBtn.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -16),
+            openBtn.heightAnchor.constraint(equalToConstant: 48)
+        ])
+    }
+
+    @objc private func closeTapped() {
+        dismiss(animated: true)
+    }
+
+    @objc private func openPortalTapped() {
+        if let url = URL(string: portalUrl) {
+            UIApplication.shared.open(url, options: [:], completionHandler: nil)
+        }
     }
 }

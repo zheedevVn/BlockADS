@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "إضافة AdGuard لمتصفح سفاري"
+        "message": "إضافة BlockADS لمتصفح سفاري"
     },
     "popup_action_safari_protection_title": {
         "message": "حماية سفاري",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "أحسنت! الآن سيقوم AdGuard بحظر المزيد من الإعلانات والتعامل مع أصعب التحديات!",
+        "message": "أحسنت! الآن سيقوم BlockADS بحظر المزيد من الإعلانات والتعامل مع أصعب التحديات!",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "لقد قمت بتمكين AdGuard لعدة مواقع فقط. قد تظهر الإعلانات على مواقع الويب الأخرى ما لم تمنح AdGuard المزيد من الأذونات. <a> اقرأ المزيد <\/a>",
+        "message": "لقد قمت بتمكين BlockADS لعدة مواقع فقط. قد تظهر الإعلانات على مواقع الويب الأخرى ما لم تمنح BlockADS المزيد من الأذونات. <a> اقرأ المزيد <\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "ما زلت تفتقر إلى الحماية المتقدمة المتاحة في AdGuard Premium. دعنا نحظر الإعلانات والمتتبعات الأكثر تعقيدا؟",
+        "message": "ما زلت تفتقر إلى الحماية المتقدمة المتاحة في BlockADS Premium. دعنا نحظر الإعلانات والمتتبعات الأكثر تعقيدا؟",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "تفعيل AdGuard",
+        "message": "تفعيل BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>قم بتفعيل<\/b> جميع محتويات مانع الاعلانات AdGuard",
+        "message": "<b>قم بتفعيل<\/b> جميع محتويات مانع الاعلانات BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

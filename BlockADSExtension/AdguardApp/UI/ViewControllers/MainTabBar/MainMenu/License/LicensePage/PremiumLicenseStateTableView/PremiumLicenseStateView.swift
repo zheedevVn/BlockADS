@@ -37,12 +37,56 @@ final class PremiumLicenseStateView: UIView {
 
     // MARK: - Private properties
 
+    private static func makeBlockAdsPremiumLogo(isDark: Bool) -> UIImage {
+        let size = CGSize(width: 240, height: 56)
+        let renderer = UIGraphicsImageRenderer(size: size)
+        return renderer.image { _ in
+            // Emerald shield on left
+            let shield = UIBezierPath()
+            shield.move(to: CGPoint(x: 24, y: 6))
+            shield.addLine(to: CGPoint(x: 44, y: 14))
+            shield.addLine(to: CGPoint(x: 42, y: 34))
+            shield.addQuadCurve(to: CGPoint(x: 24, y: 50), controlPoint: CGPoint(x: 37, y: 45))
+            shield.addQuadCurve(to: CGPoint(x: 6, y: 34), controlPoint: CGPoint(x: 11, y: 45))
+            shield.addLine(to: CGPoint(x: 4, y: 14))
+            shield.close()
+            UIColor(red: 0.06, green: 0.73, blue: 0.51, alpha: 1).setFill()
+            shield.fill()
+
+            let chk = UIBezierPath()
+            chk.move(to: CGPoint(x: 16, y: 28))
+            chk.addLine(to: CGPoint(x: 22, y: 34))
+            chk.addLine(to: CGPoint(x: 33, y: 21))
+            chk.lineWidth = 3.2
+            chk.lineCapStyle = .round
+            chk.lineJoinStyle = .round
+            UIColor.white.setStroke()
+            chk.stroke()
+
+            let titleColor = isDark ? UIColor.white : UIColor(white: 0.12, alpha: 1)
+            ("BLOCKADS" as NSString).draw(
+                in: CGRect(x: 56, y: 6, width: 180, height: 28),
+                withAttributes: [
+                    .font: UIFont.systemFont(ofSize: 23, weight: .heavy),
+                    .foregroundColor: titleColor
+                ]
+            )
+            ("premium" as NSString).draw(
+                in: CGRect(x: 56, y: 32, width: 180, height: 20),
+                withAttributes: [
+                    .font: UIFont.systemFont(ofSize: 15, weight: .semibold),
+                    .foregroundColor: UIColor(red: 0.06, green: 0.73, blue: 0.51, alpha: 1)
+                ]
+            )
+        }
+    }
+
     private lazy var imageView: ThemableImageView = {
         let imageView = ThemableImageView()
         imageView.translatesAutoresizingMaskIntoConstraints = false
         imageView.contentMode = .scaleAspectFit
-        imageView.lightThemeImage = UIImage(named: "adguard-premium-logo")
-        imageView.darkThemeImage = UIImage(named: "adguard-premium-logo-dark")
+        imageView.lightThemeImage = Self.makeBlockAdsPremiumLogo(isDark: false)
+        imageView.darkThemeImage = Self.makeBlockAdsPremiumLogo(isDark: true)
         return imageView
     }()
 

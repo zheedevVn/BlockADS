@@ -1,6 +1,6 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "popup_action_safari_protection_title": {
         "message": "Προστασία Safari",
@@ -23,7 +23,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Καλή δουλειά! Το AdGuard θα αποκλείσει σχεδόν κάθε διαφήμιση και θα αντιμετωπίσει τις πιο δύσκολες προκλήσεις.",
+        "message": "Καλή δουλειά! Το BlockADS θα αποκλείσει σχεδόν κάθε διαφήμιση και θα αντιμετωπίσει τις πιο δύσκολες προκλήσεις.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -59,7 +59,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Ενεργοποίηση AdGuard",
+        "message": "Ενεργοποίηση BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -67,6 +67,6 @@
         "description": "TEXT MAX LENGTH: 28"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web Extension"
+        "message": "BlockADS Safari Web Extension"
     }
 }

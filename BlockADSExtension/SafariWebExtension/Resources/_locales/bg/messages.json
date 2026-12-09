@@ -1,6 +1,6 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "popup_modal_advanced_blocking_disabled_button": {
         "message": "Включи",
@@ -11,6 +11,6 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web Extension"
+        "message": "BlockADS Safari Web Extension"
     }
 }

@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari 網路延伸功能"
+        "message": "BlockADS Safari 網路延伸功能"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari 防護",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "做得好！AdGuard 將幾乎封鎖任何的廣告並面對最困難的挑戰。",
+        "message": "做得好！BlockADS 將幾乎封鎖任何的廣告並面對最困難的挑戰。",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "您僅對幾個網站啟用了 AdGuard。除非您授予 AdGuard 更多的權限，否則廣告可能於其它的網站上出現。<a>閱讀更多<\/a>",
+        "message": "您僅對幾個網站啟用了 BlockADS。除非您授予 BlockADS 更多的權限，否則廣告可能於其它的網站上出現。<a>閱讀更多<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "您仍然缺少在 AdGuard 高級版中可用的進階防護。咱們封鎖甚至更複雜的廣告和追蹤器？",
+        "message": "您仍然缺少在 BlockADS 高級版中可用的進階防護。咱們封鎖甚至更複雜的廣告和追蹤器？",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "啟用 AdGuard",
+        "message": "啟用 BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>啟用<\/b>所有的 AdGuard 內容阻擋器",
+        "message": "<b>啟用<\/b>所有的 BlockADS 內容阻擋器",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

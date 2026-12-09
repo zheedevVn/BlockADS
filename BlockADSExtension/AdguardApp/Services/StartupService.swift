@@ -130,6 +130,14 @@ final class StartupService : NSObject {
         let dnsConfigAssistant: DnsConfigManagerAssistantProtocol = DnsConfigManagerAssistant(vpnManager: vpnManager, nativeDnsManager: nativeDnsManager, resource: sharedResources)
         locator.addService(service: dnsConfigAssistant)
 
+        syncBlockAdsDnsProvider(dnsProvidersManager: dnsProvidersManager, dnsConfigAssistant: dnsConfigAssistant)
+        NotificationCenter.default.addObserver(forName: Notification.Name(PurchaseAssistant.kPurchaseServiceNotification), object: nil, queue: .main) { note in
+            let type = note.userInfo?[PurchaseAssistant.kPSNotificationTypeKey] as? String
+            if type == PurchaseAssistant.kPSNotificationLoginSuccess || type == PurchaseAssistant.kPSNotificationPurchaseSuccess || type == PurchaseAssistant.kPSNotificationPremiumStatusChanged {
+                syncBlockAdsDnsProvider(dnsProvidersManager: dnsProvidersManager, dnsConfigAssistant: dnsConfigAssistant)
+            }
+        }
+
         let complexProtection: ComplexProtectionServiceProtocol = ComplexProtectionService(resources: sharedResources, configuration: configuration, vpnManager: vpnManager, productInfo: productInfo, nativeDnsSettingsManager: nativeDnsManager, safariProtection: safariProtection)
         locator.addService(service: complexProtection)
 
@@ -213,5 +221,34 @@ final class StartupService : NSObject {
             dnsProtection: dnsProtection
         )
         locator.addService(service: migrationService)
+    }
+
+    private static func syncBlockAdsDnsProvider(dnsProvidersManager: DnsProvidersManagerProtocol, dnsConfigAssistant: DnsConfigManagerAssistantProtocol) {
+        guard let url = URL(string: "https://dnsads.vercel.app/api/ios/dns-config") else { return }
+        var req = URLRequest(url: url)
+        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+            req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
+        }
+        URLSession.shared.dataTask(with: req) { data, _, _ in
+            guard let data = data,
+                  let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let servers = json["dnsServers"] as? [[String: Any]],
+                  let first = servers.first(where: { ($0["enabled"] as? Bool) ?? true }),
+                  let endpoint = first["endpoint"] as? String, !endpoint.isEmpty else {
+                return
+            }
+            let name = (first["name"] as? String) ?? "BlockADS DoH"
+            DispatchQueue.main.async {
+                let currentUpstreams = dnsProvidersManager.activeDnsServer.upstreams.map { $0.upstream }
+                if currentUpstreams.contains(endpoint) { return }
+
+                if let existingProvider = dnsProvidersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
+                    try? dnsProvidersManager.selectProvider(withId: existingProvider.providerId, serverId: existingProvider.server.serverId)
+                } else {
+                    try? dnsProvidersManager.addCustomProvider(name: name, upstreams: [endpoint], selectAsCurrent: true, isMigration: false)
+                }
+                dnsConfigAssistant.applyDnsPreferences(for: .modifiedDnsServer, completion: nil)
+            }
+        }.resume()
     }
 }

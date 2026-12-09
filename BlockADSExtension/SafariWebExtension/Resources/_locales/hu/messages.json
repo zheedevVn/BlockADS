@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari bővítmény"
+        "message": "BlockADS Safari bővítmény"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari védelem",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Szép munka! Az AdGuard szinte minden hirdetést blokkol, és megbirkózik a legnehezebb kihívásokkal is.",
+        "message": "Szép munka! Az BlockADS szinte minden hirdetést blokkol, és megbirkózik a legnehezebb kihívásokkal is.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Csak néhány webhelyen engedélyezte az AdGuard-ot. Más webhelyeken hirdetések jelenhetnek meg, hacsak nem ad az AdGuard-nak több jogosultságot. <a>Tudjon meg többet<\/a>",
+        "message": "Csak néhány webhelyen engedélyezte az BlockADS-ot. Más webhelyeken hirdetések jelenhetnek meg, hacsak nem ad az BlockADS-nak több jogosultságot. <a>Tudjon meg többet<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Még mindig hiányzik az AdGuard Premiumban elérhető fejlett védelem. Le szeretné tiltani a még összetettebb hirdetéseket és követőket?",
+        "message": "Még mindig hiányzik az BlockADS Premiumban elérhető fejlett védelem. Le szeretné tiltani a még összetettebb hirdetéseket és követőket?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuard engedélyezése",
+        "message": "BlockADS engedélyezése",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Engedélyezze<\/b> az összes AdGuard tartalomblokkolót",
+        "message": "<b>Engedélyezze<\/b> az összes BlockADS tartalomblokkolót",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

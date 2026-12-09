@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Safari용 AdGuard 확장 프로그램"
+        "message": "Safari용 BlockADS 확장 프로그램"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari 보호",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "좋습니다! 이제 AdGuard가 더 많은 광고를 차단하고, 가장 어려운 도전에 대응할 겁니다!",
+        "message": "좋습니다! 이제 BlockADS가 더 많은 광고를 차단하고, 가장 어려운 도전에 대응할 겁니다!",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "몇 사이트에서만 AdGuard가 동작하도록 설정되어 있습니다. AdGuard에 추가 권한을 부여하지 않는 이상 다른 사이트에서는 광고를 차단하지 않게 됩니다. <a>자세히 알아보기<\/a>",
+        "message": "몇 사이트에서만 BlockADS가 동작하도록 설정되어 있습니다. BlockADS에 추가 권한을 부여하지 않는 이상 다른 사이트에서는 광고를 차단하지 않게 됩니다. <a>자세히 알아보기<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "AdGuard 프리미엄 버전에서 사용할 수 있는 고급 보호 기능을 놓치지 마세요. 더 복잡한 광고와 추적기를 차단합시다.",
+        "message": "BlockADS 프리미엄 버전에서 사용할 수 있는 고급 보호 기능을 놓치지 마세요. 더 복잡한 광고와 추적기를 차단합시다.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuard 활성화",
+        "message": "BlockADS 활성화",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "모든 AdGuard 콘텐츠 차단기를 <b>활성화합니다<\/b>",
+        "message": "모든 BlockADS 콘텐츠 차단기를 <b>활성화합니다<\/b>",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

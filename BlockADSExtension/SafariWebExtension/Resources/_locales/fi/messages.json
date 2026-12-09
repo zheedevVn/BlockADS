@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari web-laajennus"
+        "message": "BlockADS Safari web-laajennus"
     },
     "popup_action_safari_protection_title": {
         "message": "Safarin suojaus",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Hienoa! Nyt AdGuard estää entistäkin enemmän mainoksia, kohdaten vaikeimmatkin haasteet.",
+        "message": "Hienoa! Nyt BlockADS estää entistäkin enemmän mainoksia, kohdaten vaikeimmatkin haasteet.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Olet ottanut AdGuardin käyttöön vain joillakin sivustoilla. Näet mainoksia muilla sivustoilla ellet laajenna AdGuardin oikeuksia. <a>Lue lisää<\/a>",
+        "message": "Olet ottanut BlockADSin käyttöön vain joillakin sivustoilla. Näet mainoksia muilla sivustoilla ellet laajenna BlockADSin oikeuksia. <a>Lue lisää<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Jäät edelleen paitsi AdGuard Premiumin edistyneistä suojausominaisuuksista. Estetäänkö vielä enemmän monimutkaisia mainoksia ja seurantoja?",
+        "message": "Jäät edelleen paitsi BlockADS Premiumin edistyneistä suojausominaisuuksista. Estetäänkö vielä enemmän monimutkaisia mainoksia ja seurantoja?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Ota AdGuard käyttöön",
+        "message": "Ota BlockADS käyttöön",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Käytä<\/b> kaikkia AdGuardin sisällönestoja",
+        "message": "<b>Käytä<\/b> kaikkia BlockADSin sisällönestoja",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

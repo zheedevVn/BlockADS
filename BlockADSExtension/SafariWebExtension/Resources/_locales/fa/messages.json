@@ -1,6 +1,6 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "popup_action_safari_protection_title": {
         "message": "حفاظت سافاری",
@@ -27,10 +27,10 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "فعالسازی AdGuard",
+        "message": "فعالسازی BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web Extension"
+        "message": "BlockADS Safari Web Extension"
     }
 }

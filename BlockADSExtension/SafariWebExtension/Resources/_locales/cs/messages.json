@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Webové rozšíření AdGuard pro Safari"
+        "message": "Webové rozšíření BlockADS pro Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Ochrana Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Dobrá práce! AdGuard dokáže zablokovat téměř jakoukoli reklamu a čelit těm nejobtížnějším výzvám.",
+        "message": "Dobrá práce! BlockADS dokáže zablokovat téměř jakoukoli reklamu a čelit těm nejobtížnějším výzvám.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard jste povolili pouze pro několik webových stránek. Pokud nedáte AdGuardu další oprávnění, reklamy se můžou zobrazovat i na jiných webových stránkách. <a>Další informace<\/a>",
+        "message": "BlockADS jste povolili pouze pro několik webových stránek. Pokud nedáte BlockADSu další oprávnění, reklamy se můžou zobrazovat i na jiných webových stránkách. <a>Další informace<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Stále Vám chybí pokročilá ochrana, která je k dispozici v AdGuard Premium. Chcete blokovat ještě složitější reklamy a slídiče?",
+        "message": "Stále Vám chybí pokročilá ochrana, která je k dispozici v BlockADS Premium. Chcete blokovat ještě složitější reklamy a slídiče?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Zapnout AdGuard",
+        "message": "Zapnout BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Zapnout<\/b> blokátory obsahu AdGuard",
+        "message": "<b>Zapnout<\/b> blokátory obsahu BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

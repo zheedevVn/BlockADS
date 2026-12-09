@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web proširenje"
+        "message": "BlockADS Safari Web proširenje"
     },
     "popup_action_safari_protection_title": {
         "message": "Zaštita za Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Odličan posao! AdGuard će blokirati skoro svaku reklamu i boriće se sa najtežim izazovima.",
+        "message": "Odličan posao! BlockADS će blokirati skoro svaku reklamu i boriće se sa najtežim izazovima.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Uključili ste AdGuard samo za nekoliko sajtova. reklame se mogu pojavljivati na drugim sajtovima osim ako ne date AdGuard više dozvola. <a>Saznajte više<\/a>",
+        "message": "Uključili ste BlockADS samo za nekoliko sajtova. reklame se mogu pojavljivati na drugim sajtovima osim ako ne date BlockADS više dozvola. <a>Saznajte više<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Još uvek vam nedostaje napredna zaštita dostupna u AdGuard Premium-u. Hajde da blokiramo još složenije reklame i tragače?",
+        "message": "Još uvek vam nedostaje napredna zaštita dostupna u BlockADS Premium-u. Hajde da blokiramo još složenije reklame i tragače?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Uključi AdGuard",
+        "message": "Uključi BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Uključite<\/b> sve AdGuard blokatore sadržaja",
+        "message": "<b>Uključite<\/b> sve BlockADS blokatore sadržaja",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

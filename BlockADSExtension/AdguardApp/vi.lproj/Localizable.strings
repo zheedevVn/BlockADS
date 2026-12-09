@@ -95,7 +95,7 @@
 "protection_disabled_caption" = "Bảo vệ bị vô hiệu hóa";
 
 /* (GetProTableController) upgrade button title; look like 'Try for free\n7 days free, then 1$.00/moth'*/
-"upgrade_button_title" = "Dùng thử miễn phí\n7 ngày miễn phí, sau đó %@";
+"upgrade_button_title" = "Nâng cấp BlockADS Pro\nChỉ %@";
 
 /* (GetProTableController) upgrade button title for month; looks like '$1.00/moth' */
 "upgrade_button_subscription_price_month" = "%@/tháng";

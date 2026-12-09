@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Веб-расширение AdGuard для Safari"
+        "message": "Веб-расширение BlockADS для Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Защита Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Отличная работа! Теперь AdGuard будет блокировать ещё больше рекламы и справляться с самыми сложными задачами.",
+        "message": "Отличная работа! Теперь BlockADS будет блокировать ещё больше рекламы и справляться с самыми сложными задачами.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard включен только на некоторых сайтах. Реклама может появляться на других сайтах, пока вы не дадите AdGuard разрешение блокировать её везде. <a>Узнать больше<\/a>",
+        "message": "BlockADS включен только на некоторых сайтах. Реклама может появляться на других сайтах, пока вы не дадите BlockADS разрешение блокировать её везде. <a>Узнать больше<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -94,7 +94,7 @@
         "description": "TEXT MAX LENGTH: 20"
     },
     "popup_modal_title_free": {
-        "message": "Используйте все возможности AdGuard",
+        "message": "Используйте все возможности BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Включить AdGuard",
+        "message": "Включить BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Включите<\/b> все блокировщики контента AdGuard",
+        "message": "<b>Включите<\/b> все блокировщики контента BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

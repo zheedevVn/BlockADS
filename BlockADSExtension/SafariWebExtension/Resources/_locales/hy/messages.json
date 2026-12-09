@@ -8,9 +8,9 @@
         "description": "TEXT MAX LENGTH: 20"
     },
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web Extension"
+        "message": "BlockADS Safari Web Extension"
     }
 }
