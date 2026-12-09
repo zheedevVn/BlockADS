@@ -261,11 +261,6 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
             let err = NSError(domain: PurchaseAssistant.AEPurchaseErrorDomain, code: statusCode, userInfo: [NSLocalizedDescriptionKey: msg])
             DispatchQueue.main.async {
                 self.postNotification(PurchaseAssistant.kPSNotificationPurchaseFailure, err)
-                if statusCode == 401 || statusCode == 400 || statusCode == 402 {
-                    if let portalUrl = URL(string: self.blockAdsApiBase) {
-                        UIApplication.shared.open(portalUrl, options: [:], completionHandler: nil)
-                    }
-                }
             }
         }.resume()
     }
