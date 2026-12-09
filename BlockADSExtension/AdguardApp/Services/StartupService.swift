@@ -243,7 +243,7 @@ final class StartupService : NSObject {
                 if currentUpstreams.contains(endpoint) { return }
 
                 if let existingProvider = dnsProvidersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
-                    try? dnsProvidersManager.selectProvider(withId: existingProvider.providerId, serverId: existingProvider.server.serverId)
+                    try? dnsProvidersManager.selectProvider(withId: existingProvider.providerId, serverId: existingProvider.server.id)
                 } else {
                     try? dnsProvidersManager.addCustomProvider(name: name, upstreams: [endpoint], selectAsCurrent: true, isMigration: false)
                 }
