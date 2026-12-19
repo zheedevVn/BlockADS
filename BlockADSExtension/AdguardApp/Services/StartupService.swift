@@ -18,6 +18,7 @@
 
 import SafariAdGuardSDK
 import DnsAdGuardSDK
+import SharedAdGuardSDK
 
 /// This service initializes all shared services and puts them into ServiceLocator
 final class StartupService : NSObject {
