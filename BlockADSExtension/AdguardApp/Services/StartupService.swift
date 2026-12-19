@@ -130,12 +130,33 @@ final class StartupService : NSObject {
         let dnsConfigAssistant: DnsConfigManagerAssistantProtocol = DnsConfigManagerAssistant(vpnManager: vpnManager, nativeDnsManager: nativeDnsManager, resource: sharedResources)
         locator.addService(service: dnsConfigAssistant)
 
-        syncBlockAdsDnsProvider(dnsProvidersManager: dnsProvidersManager, dnsConfigAssistant: dnsConfigAssistant)
+        syncBlockAdsDnsProvider(
+            sharedResources: sharedResources,
+            dnsProvidersManager: dnsProvidersManager,
+            dnsProtection: dnsProtection,
+            dnsConfigAssistant: dnsConfigAssistant,
+            nativeDnsManager: nativeDnsManager
+        )
         NotificationCenter.default.addObserver(forName: Notification.Name(PurchaseAssistant.kPurchaseServiceNotification), object: nil, queue: .main) { note in
             let type = note.userInfo?[PurchaseAssistant.kPSNotificationTypeKey] as? String
             if type == PurchaseAssistant.kPSNotificationLoginSuccess || type == PurchaseAssistant.kPSNotificationPurchaseSuccess || type == PurchaseAssistant.kPSNotificationPremiumStatusChanged {
-                syncBlockAdsDnsProvider(dnsProvidersManager: dnsProvidersManager, dnsConfigAssistant: dnsConfigAssistant)
+                syncBlockAdsDnsProvider(
+                    sharedResources: sharedResources,
+                    dnsProvidersManager: dnsProvidersManager,
+                    dnsProtection: dnsProtection,
+                    dnsConfigAssistant: dnsConfigAssistant,
+                    nativeDnsManager: nativeDnsManager
+                )
             }
+        }
+        NotificationCenter.default.addObserver(forName: .proStatusChanged, object: nil, queue: .main) { _ in
+            syncBlockAdsDnsProvider(
+                sharedResources: sharedResources,
+                dnsProvidersManager: dnsProvidersManager,
+                dnsProtection: dnsProtection,
+                dnsConfigAssistant: dnsConfigAssistant,
+                nativeDnsManager: nativeDnsManager
+            )
         }
 
         let complexProtection: ComplexProtectionServiceProtocol = ComplexProtectionService(resources: sharedResources, configuration: configuration, vpnManager: vpnManager, productInfo: productInfo, nativeDnsSettingsManager: nativeDnsManager, safariProtection: safariProtection)
@@ -223,31 +244,66 @@ final class StartupService : NSObject {
         locator.addService(service: migrationService)
     }
 
-    private static func syncBlockAdsDnsProvider(dnsProvidersManager: DnsProvidersManagerProtocol, dnsConfigAssistant: DnsConfigManagerAssistantProtocol) {
+    private static func syncBlockAdsDnsProvider(
+        sharedResources: AESharedResourcesProtocol,
+        dnsProvidersManager: DnsProvidersManagerProtocol,
+        dnsProtection: DnsProtectionProtocol,
+        dnsConfigAssistant: DnsConfigManagerAssistantProtocol,
+        nativeDnsManager: NativeDnsSettingsManagerProtocol
+    ) {
         guard let url = URL(string: "https://dnsads.vercel.app/api/ios/dns-config") else { return }
         var req = URLRequest(url: url)
-        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+        let token = UserDefaults.standard.string(forKey: "blockads_auth_token")
+            ?? sharedResources.sharedDefaults().string(forKey: "blockads_auth_token")
+        if let token = token, !token.isEmpty {
             req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
         }
         URLSession.shared.dataTask(with: req) { data, _, _ in
             guard let data = data,
-                  let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
-                  let servers = json["dnsServers"] as? [[String: Any]],
-                  let first = servers.first(where: { ($0["enabled"] as? Bool) ?? true }),
-                  let endpoint = first["endpoint"] as? String, !endpoint.isEmpty else {
+                  let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
                 return
             }
-            let name = (first["name"] as? String) ?? "BlockADS DoH"
-            DispatchQueue.main.async {
-                let currentUpstreams = dnsProvidersManager.activeDnsServer.upstreams.map { $0.upstream }
-                if currentUpstreams.contains(endpoint) { return }
 
-                if let existingProvider = dnsProvidersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
-                    try? dnsProvidersManager.selectProvider(withId: existingProvider.providerId, serverId: existingProvider.server.id)
-                } else {
-                    try? dnsProvidersManager.addCustomProvider(name: name, upstreams: [endpoint], selectAsCurrent: true, isMigration: false)
+            let servers = (json["dnsServers"] as? [[String: Any]]) ?? []
+            let enabledServers = servers.filter { ($0["enabled"] as? Bool) ?? true }
+            let preferred = enabledServers.first(where: {
+                let tier = (($0["tier"] as? String) ?? "").lowercased()
+                return tier == "pro" || tier == "vip"
+            }) ?? enabledServers.first
+
+            let blockRules = (json["blockRules"] as? [[String: Any]]) ?? []
+            let ruleDomains = blockRules.compactMap { $0["domain"] as? String }.filter { !$0.isEmpty }
+
+            DispatchQueue.main.async {
+                if !ruleDomains.isEmpty {
+                    let existing = Set(dnsProtection.allRules(for: .blocklist).map { $0.ruleText })
+                    for domain in ruleDomains {
+                        let ruleText = "||\(domain)^"
+                        if !existing.contains(ruleText) {
+                            try? dnsProtection.add(rule: UserRule(ruleText: ruleText, isEnabled: true), override: true, for: .blocklist)
+                        }
+                    }
+                    sharedResources.systemUserFilterEnabled = true
                 }
-                dnsConfigAssistant.applyDnsPreferences(for: .modifiedDnsServer, completion: nil)
+
+                if let selectedServer = preferred,
+                   let endpoint = selectedServer["endpoint"] as? String,
+                   !endpoint.isEmpty {
+                    let name = (selectedServer["name"] as? String) ?? "BlockADS DoH"
+                    let currentUpstreams = dnsProvidersManager.activeDnsServer.upstreams.map { $0.upstream }
+                    if !currentUpstreams.contains(endpoint) {
+                        if let existingProvider = dnsProvidersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
+                            try? dnsProvidersManager.selectProvider(withId: existingProvider.providerId, serverId: existingProvider.server.id)
+                        } else {
+                            try? dnsProvidersManager.addCustomProvider(name: name, upstreams: [endpoint], selectAsCurrent: true, isMigration: false)
+                        }
+                        dnsConfigAssistant.applyDnsPreferences(for: .modifiedDnsServer, completion: nil)
+                    }
+
+                    if #available(iOS 14.0, *) {
+                        nativeDnsManager.saveDnsConfig { _ in }
+                    }
+                }
             }
         }.resume()
     }
