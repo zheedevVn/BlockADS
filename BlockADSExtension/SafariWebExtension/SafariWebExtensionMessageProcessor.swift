@@ -149,8 +149,9 @@ final class SafariWebExtensionMessageProcessor: SafariWebExtensionMessageProcess
         // Safari Content Blockers states
         let someContentBlockersEnabled = cbService.allContentBlockersStates.values.reduce(false, { $0 || $1 })
 
-        // User Pro status
-        let isPro = Bundle.main.isPro ? true : resources.isProPurchased
+        // User Pro status (if App Group is unavailable on free-cert sideload, do not nag VIP users)
+        let hasSharedContainer = !SharedStorageUrls().sharedContainerUrl.path.hasSuffix("/BlockADSGroup")
+        let isPro = Bundle.main.isPro || resources.isProPurchased || !hasSharedContainer
 
         // Check if there are blocklist rules associated with passed domain
         let blocklistManager = SafariUserRulesManagersProvider(userDefaults: resources.sharedDefaults()).blocklistRulesManager
@@ -162,7 +163,7 @@ final class SafariWebExtensionMessageProcessor: SafariWebExtensionMessageProcess
             Message.hasUserRules: hasUserRules,
             Message.premiumApp: isPro,
             Message.protectionEnabled: isSafariProtectionEnabled(for: domain, resources: resources),
-            Message.advancedBlockingEnabled: resources.advancedProtection,
+            Message.advancedBlockingEnabled: isPro ? true : resources.advancedProtection,
             Message.allowlistIsInverted: resources.invertedWhitelist,
             Message.platform: UIDevice.current.platformString,
             Message.safariProtectionEnabled: resources.safariProtectionEnabled && resources.complexProtectionEnabled,

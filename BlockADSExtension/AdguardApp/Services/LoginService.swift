@@ -345,6 +345,7 @@ final class LoginService: LoginServiceProtocol {
             DispatchQueue.main.async {
                 self.expirationDate = isFullPremium ? Date.distantFuture : nil
                 self.hasPremiumLicense = isFullPremium
+                self.resources.advancedProtection = isFullPremium
                 self.loggedIn = true
                 self.licenseKey = isFullPremium ? "BLOCKADS-\(role.uppercased())-\(username)" : nil
                 self.activeChanged?()
