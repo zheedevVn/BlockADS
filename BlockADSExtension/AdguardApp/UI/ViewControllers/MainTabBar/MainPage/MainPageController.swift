@@ -320,8 +320,12 @@ final class MainPageController: UIViewController, DateTypeChangedProtocol, Compl
                 guard let self = self else { return }
                 self.applyingChangesEnded()
 
-                if error != nil {
-                    ACSSystemUtils.showSimpleAlert(for: self, withTitle: nil, message: error?.localizedDescription)
+                if let error = error as NSError? {
+                    if error.domain == "WKErrorDomain" && error.code == 6 {
+                        DDLogWarn("Ignoring non-fatal WKErrorDomain 6 during Safari CB reload: \(error.localizedDescription)")
+                    } else {
+                        ACSSystemUtils.showSimpleAlert(for: self, withTitle: nil, message: error.localizedDescription)
+                    }
                 }
             }
         }
@@ -394,8 +398,12 @@ final class MainPageController: UIViewController, DateTypeChangedProtocol, Compl
                 guard let self = self else { return }
                 self.applyingChangesEnded()
 
-                if safariError != nil {
-                    ACSSystemUtils.showSimpleAlert(for: self, withTitle: nil, message: safariError?.localizedDescription)
+                if let safariErr = safariError as NSError? {
+                    if safariErr.domain == "WKErrorDomain" && safariErr.code == 6 {
+                        DDLogWarn("Ignoring non-fatal WKErrorDomain 6 during complex protection reload: \(safariErr.localizedDescription)")
+                    } else {
+                        ACSSystemUtils.showSimpleAlert(for: self, withTitle: nil, message: safariErr.localizedDescription)
+                    }
                 }
 
                 if systemError != nil {

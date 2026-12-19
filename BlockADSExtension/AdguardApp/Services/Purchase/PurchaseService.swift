@@ -335,11 +335,28 @@ final class PurchaseService: NSObject, PurchaseServiceProtocol, SKPaymentTransac
                         UserDefaults.standard.set(proPrice, forKey: "blockads_pro_price_vnd")
                     }
                     if let me = json["me"] as? [String: Any] {
-                        if let role = (me["role"] as? String)?.lowercased() {
-                            UserDefaults.standard.set(role, forKey: "blockads_role")
+                        let role = ((me["role"] as? String) ?? "user").lowercased()
+                        let plan = ((me["plan"] as? String) ?? (me["tier"] as? String) ?? "free").lowercased()
+                        let isVipFlag = (me["isPro"] as? Bool ?? false)
+                            || (me["isVip"] as? Bool ?? false)
+                            || (me["vip"] as? Bool ?? false)
+                            || (me["premium"] as? Bool ?? false)
+                        let shared = self.resources.sharedDefaults()
+                        for store in [UserDefaults.standard, shared] {
+                            store.set(role, forKey: "blockads_role")
+                            store.set(plan, forKey: "blockads_plan")
                         }
-                        if let plan = (me["plan"] as? String)?.lowercased() {
-                            UserDefaults.standard.set(plan, forKey: "blockads_plan")
+                        let isFullPremium = isVipFlag
+                            || ["admin", "superadmin", "vip", "pro", "staff"].contains(role)
+                            || ["pro", "vip", "premium", "lifetime", "plus"].contains(plan)
+                        DispatchQueue.main.async {
+                            if isFullPremium {
+                                self.resources.licenseExpirationDate = Date.distantFuture
+                                self.resources.userHasPremiumLicense = true
+                                self.resources.loggedIn = true
+                                self.postNotification(PurchaseAssistant.kPSNotificationPremiumStatusChanged)
+                                NotificationCenter.default.post(name: .proStatusChanged, object: nil)
+                            }
                         }
                     }
                 }

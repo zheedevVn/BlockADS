@@ -50,6 +50,7 @@ class SignInController: UIViewController {
         setupBackButton()
         updateTheme()
         setupButtonTitles()
+        buttons.filter { $0.tag != 0 }.forEach { $0.isHidden = true }
     }
 
 

@@ -270,6 +270,7 @@ final class LoginService: LoginServiceProtocol {
                let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                let token = json["token"] as? String {
                 UserDefaults.standard.set(token, forKey: "blockads_auth_token")
+                self.resources.sharedDefaults().set(token, forKey: "blockads_auth_token")
             }
 
             self.fetchBlockAdsMe(callback: callback)
@@ -285,7 +286,8 @@ final class LoginService: LoginServiceProtocol {
         }
 
         var req = URLRequest(url: url)
-        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token"), !token.isEmpty {
+        if let token = UserDefaults.standard.string(forKey: "blockads_auth_token") ?? resources.sharedDefaults().string(forKey: "blockads_auth_token"),
+           !token.isEmpty {
             req.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
         }
 
@@ -316,27 +318,37 @@ final class LoginService: LoginServiceProtocol {
 
             let username = (me["username"] as? String) ?? ""
             let role = ((me["role"] as? String) ?? "user").lowercased()
-            let plan = ((me["plan"] as? String) ?? "free").lowercased()
+            let plan = ((me["plan"] as? String) ?? (me["tier"] as? String) ?? "free").lowercased()
             let balanceVnd = (me["balanceVnd"] as? Int) ?? 0
+            let isVipFlag = (me["isPro"] as? Bool ?? false)
+                || (me["isVip"] as? Bool ?? false)
+                || (me["vip"] as? Bool ?? false)
+                || (me["premium"] as? Bool ?? false)
 
             let defaults = UserDefaults.standard
-            defaults.set(username, forKey: "blockads_username")
-            defaults.set(role, forKey: "blockads_role")
-            defaults.set(plan, forKey: "blockads_plan")
-            defaults.set(balanceVnd, forKey: "blockads_balance_vnd")
+            let shared = self.resources.sharedDefaults()
+            for store in [defaults, shared] {
+                store.set(username, forKey: "blockads_username")
+                store.set(role, forKey: "blockads_role")
+                store.set(plan, forKey: "blockads_plan")
+                store.set(balanceVnd, forKey: "blockads_balance_vnd")
+            }
 
             if let settings = json["settings"] as? [String: Any],
                let proPrice = settings["proPriceVnd"] as? Int {
                 defaults.set(proPrice, forKey: "blockads_pro_price_vnd")
             }
 
-            let isFullPremium = (role == "admin" || plan == "pro")
+            let isFullPremium = isVipFlag
+                || ["admin", "superadmin", "vip", "pro", "staff"].contains(role)
+                || ["pro", "vip", "premium", "lifetime", "plus"].contains(plan)
             DispatchQueue.main.async {
                 self.expirationDate = isFullPremium ? Date.distantFuture : nil
                 self.hasPremiumLicense = isFullPremium
                 self.loggedIn = true
                 self.licenseKey = isFullPremium ? "BLOCKADS-\(role.uppercased())-\(username)" : nil
                 self.activeChanged?()
+                NotificationCenter.default.post(name: .proStatusChanged, object: nil)
                 callback(nil)
             }
         }.resume()

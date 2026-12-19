@@ -104,7 +104,7 @@
 "upgrade_button_subscription_price_year" = "%@/năm";
 
 /* (LicenseProductChoiceCell) restore purchase button title */
-"restore_purchase_button_title" = "Khôi phục mua hàng";
+"restore_purchase_button_title" = "Kiểm tra lại trạng thái VIP";
 
 /* (FreeLicenseStateTableViewModel) One month subscription title */
 "one_month_subscription_title" = "Gói tháng";

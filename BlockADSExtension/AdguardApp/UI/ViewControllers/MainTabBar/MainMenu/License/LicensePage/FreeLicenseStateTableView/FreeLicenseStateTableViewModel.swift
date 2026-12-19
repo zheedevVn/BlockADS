@@ -35,13 +35,6 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     }
 
     var trialIsAvailable: Bool {
-        // The label is hidden when the selected product has a paid intro offer.
-        // It is not tied to the banner visibility, so it stays hidden after a banner dismissal.
-        if offerDisplayState == .paidOffer { return false }
-
-        if let selectedProduct = selectedProduct, selectedProduct.type != .lifetime {
-            return selectedProduct.trialPeriod != nil
-        }
         return false
     }
 
@@ -56,15 +49,7 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     /// has an eligible PAID intro offer (pay up front or pay as you go) and the user has not dismissed it.
     /// A free trial alone must not show the banner.
     var introOfferBannerIsAvailable: Bool {
-        guard !bannerDismissed else { return false }
-
-        let subscriptionProductIds = purchaseService.products
-            .filter { $0.type == .subscription }
-            .map { $0.productId }
-        return subscriptionProductIds.contains { productId in
-            guard let offer = purchaseService.introOffer(forProductId: productId) else { return false }
-            return offer.paymentMode != .freeTrial
-        }
+        return false
     }
 
     var offerDisplayState: OfferDisplayState {
@@ -225,15 +210,19 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     }
 
     func subscribeButtonTapped() {
-        tableView?.setLoading(true)
-        if let product = selectedProduct {
-            purchaseService.requestPurchase(productId: product.productId)
+        tableView?.setLoading(false)
+        if let url = URL(string: "https://dnsads.vercel.app") {
+            UIApplication.shared.open(url)
         }
     }
 
     func restorePurchaseButtonTapped() {
         tableView?.setLoading(true)
-        purchaseService.requestRestore()
+        purchaseService.checkLicenseStatus { [weak self] _ in
+            DispatchQueue.main.async {
+                self?.tableView?.setLoading(false)
+            }
+        }
     }
 
     func introOfferBannerDismissed() {
@@ -245,9 +234,7 @@ final class FreeLicenseStateTableViewModel: FreeLicenseStateTableViewModelProtoc
     }
 
     func getSubscriptionButtonText() -> String? {
-        guard let selected = selectedProduct else { return nil }
-
-        return getSubscriptionButtonText(for: selected)
+        return "MUA GÓI VIP TRÊN WEB"
     }
 
     // MARK: - Private methods

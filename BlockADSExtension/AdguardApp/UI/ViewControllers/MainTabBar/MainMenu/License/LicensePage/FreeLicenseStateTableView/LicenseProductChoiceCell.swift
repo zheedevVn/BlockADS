@@ -244,15 +244,17 @@ extension LicenseProductChoiceCell {
             restorePurchaseButton.bottomAnchor.constraint(equalTo: container.bottomAnchor)
         ]
 
+        licenseProductButton.isHidden = true
+
         iPhoneConstraints = [
             container.topAnchor.constraint(equalTo: contentView.topAnchor, constant: 24.0),
             container.bottomAnchor.constraint(equalTo: contentView.bottomAnchor, constant: -24.0),
             container.leadingAnchor.constraint(equalTo: contentView.leadingAnchor, constant: 16.0),
             container.trailingAnchor.constraint(equalTo: contentView.trailingAnchor, constant: -16.0),
 
-            licenseProductButton.heightAnchor.constraint(equalToConstant: 40.0),
+            licenseProductButton.heightAnchor.constraint(equalToConstant: 0.0),
 
-            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 16.0),
+            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 0.0),
 
             restorePurchaseButton.topAnchor.constraint(equalTo: subscribeButton.bottomAnchor, constant: 16.0),
             restorePurchaseButton.heightAnchor.constraint(equalToConstant: 40.0)
@@ -264,9 +266,9 @@ extension LicenseProductChoiceCell {
             container.centerXAnchor.constraint(equalTo: contentView.centerXAnchor),
             container.widthAnchor.constraint(equalTo: contentView.widthAnchor, multiplier: 0.6),
 
-            licenseProductButton.heightAnchor.constraint(equalToConstant: 50.0),
+            licenseProductButton.heightAnchor.constraint(equalToConstant: 0.0),
 
-            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 24.0),
+            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 0.0),
 
             restorePurchaseButton.topAnchor.constraint(equalTo: subscribeButton.bottomAnchor, constant: 24.0),
             restorePurchaseButton.heightAnchor.constraint(equalToConstant: 50.0)
@@ -280,9 +282,9 @@ extension LicenseProductChoiceCell {
             container.leadingAnchor.constraint(equalTo: contentView.leadingAnchor, constant: 16.0),
             container.trailingAnchor.constraint(equalTo: contentView.trailingAnchor, constant: -16.0),
 
-            licenseProductButton.heightAnchor.constraint(equalToConstant: 44.0),
+            licenseProductButton.heightAnchor.constraint(equalToConstant: 0.0),
 
-            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 8.0),
+            subscribeButton.topAnchor.constraint(equalTo: licenseProductButton.bottomAnchor, constant: 0.0),
 
             restorePurchaseButton.topAnchor.constraint(equalTo: subscribeButton.bottomAnchor, constant: 8.0),
             restorePurchaseButton.heightAnchor.constraint(equalToConstant: 44.0)

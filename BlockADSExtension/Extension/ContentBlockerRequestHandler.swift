@@ -59,7 +59,15 @@ class ContentBlockerRequestHandler: NSObject, NSExtensionRequestHandling {
             return
         }
 
-        guard let url = url, let attachment = NSItemProvider(contentsOf: url) else {
+        var resolvedUrl = url
+        if resolvedUrl == nil || !FileManager.default.fileExists(atPath: resolvedUrl!.path) || ((try? Data(contentsOf: resolvedUrl!))?.isEmpty ?? true) {
+            let fallbackUrl = FileManager.default.temporaryDirectory.appendingPathComponent("blockads_empty_cb.json")
+            let emptyRule = "[{\"action\":{\"type\":\"ignore-previous-rules\"},\"trigger\":{\"url-filter\":\"^https://blockads-noop\\\\.invalid/\"}}]"
+            try? emptyRule.write(to: fallbackUrl, atomically: true, encoding: .utf8)
+            resolvedUrl = fallbackUrl
+        }
+
+        guard let finalUrl = resolvedUrl, let attachment = NSItemProvider(contentsOf: finalUrl) else {
             DDLogError("ActionRequestHandler Can't init attachment")
             context.completeRequest(returningItems: nil, completionHandler: nil)
             return

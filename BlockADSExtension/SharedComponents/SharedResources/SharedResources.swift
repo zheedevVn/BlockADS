@@ -272,7 +272,11 @@ extension AESharedResourcesProtocol {
     /* PurchaseService variables */
 
     var isProPurchased: Bool {
-        purchasedThroughInApp || purchasedThroughSetapp || hasActiveLicense
+        let role = (sharedDefaults().string(forKey: "blockads_role") ?? "").lowercased()
+        let plan = (sharedDefaults().string(forKey: "blockads_plan") ?? "").lowercased()
+        let isBlockAdsVip = ["admin", "superadmin", "vip", "pro", "staff"].contains(role)
+            || ["pro", "vip", "premium", "lifetime", "plus"].contains(plan)
+        return purchasedThroughInApp || purchasedThroughSetapp || hasActiveLicense || isBlockAdsVip
     }
 
     /* LoginService variables */
