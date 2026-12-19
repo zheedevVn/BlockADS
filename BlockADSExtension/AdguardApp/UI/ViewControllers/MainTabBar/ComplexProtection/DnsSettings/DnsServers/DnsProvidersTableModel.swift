@@ -32,12 +32,23 @@ final class DnsProvidersTableModel {
 
     // MARK: - Public methods
 
+    private var isProtectedBlockAdsProvider: Bool {
+        guard provider.isCustom else { return false }
+        return provider.custom.server.upstreams.contains { $0.upstream.contains("dnsads.vercel.app") }
+    }
+
     func getCellModel(cellTag: Int, delegate: ExtendedRadioButtonCellDelegate? = nil) -> ExtendedRadioButtonCellModel {
+        let description: String
+        if isProtectedBlockAdsProvider {
+            description = "Máy chủ DNS bảo mật nội bộ BlockADS"
+        } else {
+            description = provider.isCustom ? "" : provider.predefined.providerDescription
+        }
         return ExtendedRadioButtonCellModel(cellTag: cellTag,
                                             titleString: provider.name,
-                                            descriptionString: provider.isCustom ? "" : provider.predefined.providerDescription,
+                                            descriptionString: description,
                                             radioButtonSelected: provider.isEnabled,
-                                            isArrowRightHidden: provider.isDefault,
+                                            isArrowRightHidden: provider.isDefault || isProtectedBlockAdsProvider,
                                             delegate: delegate)
     }
 }

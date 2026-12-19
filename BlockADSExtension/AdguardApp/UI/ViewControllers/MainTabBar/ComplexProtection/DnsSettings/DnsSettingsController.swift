@@ -209,7 +209,8 @@ final class DnsSettingsController : UITableViewController {
 
         if indexPath.section == menuSection {
 
-            if indexPath.row == dnsFilteringRow && resources.dnsImplementation == .native {
+            let isAdmin = (UserDefaults.standard.string(forKey: "blockads_role") ?? "").lowercased() == "admin"
+            if indexPath.row == dnsFilteringRow && (resources.dnsImplementation == .native || !isAdmin) {
                 return 0.0
             }
 

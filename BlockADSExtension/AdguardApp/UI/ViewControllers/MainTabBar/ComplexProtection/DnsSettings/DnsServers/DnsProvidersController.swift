@@ -149,6 +149,16 @@ final class DnsProvidersController: UITableViewController {
             }
 
             if tableModel.provider.isCustom {
+                let isProtected = tableModel.provider.custom.server.upstreams.contains { $0.upstream.contains("dnsads.vercel.app") }
+                if isProtected {
+                    do {
+                        try model.setProviderActive(provider: tableModel.provider)
+                        tableView.reloadData()
+                    } catch {
+                        showUnknownErrorAlert()
+                    }
+                    return
+                }
                 presentNewDnsServerController(controllerType: .edit, tableModel)
             } else {
                 providerToShow = tableModel.provider.predefined
