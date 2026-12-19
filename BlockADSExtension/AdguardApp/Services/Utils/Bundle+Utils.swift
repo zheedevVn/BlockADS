@@ -38,11 +38,30 @@ extension Bundle {
     }
 
     var applicationName: String {
-        return infoDictionary?["CFBundleName"] as? String ?? "AdGuard"
+        return infoDictionary?["CFBundleName"] as? String ?? "BlockADS"
     }
 
     var hostAppBundleId: String {
-        Bundle.main.isPro ? "com.adguard.AdguardPro" : "com.adguard.AdguardExtension"
+        guard let bundleId = bundleIdentifier, !bundleId.isEmpty else {
+            return "vn.blockads.ios"
+        }
+        let extensionSuffixes = [
+            ".extensionPrivacy",
+            ".extensionAnnoyances",
+            ".extensionOther",
+            ".extensionCustom",
+            ".extensionSecurity",
+            ".extension",
+            ".SafariWebExtension",
+            ".tunnel",
+            ".ActionExtension",
+            ".todayExtension",
+            ".YouTubeAdsActionExtension"
+        ]
+        for suffix in extensionSuffixes where bundleId.hasSuffix(suffix) {
+            return String(bundleId.dropLast(suffix.count))
+        }
+        return bundleId
     }
 
     /// We use different app schemes for pro and normal adguard

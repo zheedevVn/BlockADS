@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard — Web-Erweiterung für Safari"
+        "message": "BlockADS — Web-Erweiterung für Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Schutz in Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Großartig! Ab jetzt wird AdGuard fast jede Anzeige sperren und auch die schwierigsten Herausforderungen meistern!",
+        "message": "Großartig! Ab jetzt wird BlockADS fast jede Anzeige sperren und auch die schwierigsten Herausforderungen meistern!",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard ist nur auf einigen Websites aktiviert. Geben Sie AdGuard weitere Rechte, um Werbung überall zu sperren. <a>Mehr erfahren<\/a>",
+        "message": "BlockADS ist nur auf einigen Websites aktiviert. Geben Sie BlockADS weitere Rechte, um Werbung überall zu sperren. <a>Mehr erfahren<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuard aktivieren",
+        "message": "BlockADS aktivieren",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Aktivieren<\/b> Sie alle AdGuard Inhaltsblocker",
+        "message": "<b>Aktivieren<\/b> Sie alle BlockADS Inhaltsblocker",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Extension Web AdGuard pour Safari"
+        "message": "Extension Web BlockADS pour Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Protection pour Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Bien joué ! AdGuard bloquera presque toutes les publicités et relèvera les défis les plus difficiles .",
+        "message": "Bien joué ! BlockADS bloquera presque toutes les publicités et relèvera les défis les plus difficiles .",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Vous avez activé AdGuard pour quelques sites web particuliers. Donc les publicités pourront apparaitre sur d’autres sites web à moins que vous n’accordiez plus d'autorisations à AdGuard. <a>En savoir plus<\/a>",
+        "message": "Vous avez activé BlockADS pour quelques sites web particuliers. Donc les publicités pourront apparaitre sur d’autres sites web à moins que vous n’accordiez plus d'autorisations à BlockADS. <a>En savoir plus<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Il vous manque encore la protection avancée disponible dans AdGuard Premium. Bloquons donc encore plus de publicités compliquées et des pisteurs ?",
+        "message": "Il vous manque encore la protection avancée disponible dans BlockADS Premium. Bloquons donc encore plus de publicités compliquées et des pisteurs ?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Activer AdGuard",
+        "message": "Activer BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Activer<\/b> tous les bloqueurs de contenu AdGuard",
+        "message": "<b>Activer<\/b> tous les bloqueurs de contenu BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

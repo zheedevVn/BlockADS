@@ -57,12 +57,58 @@ struct SharedStorageUrls: SharedStorageUrlsProtocol {
     let advancedRulesFileUrl: URL
     let statisticsFolderUrl: URL
 
-    private static let sharedResourcesGroup = Bundle.main.infoDictionary!["SharedResourcesGroup"] as! String
+    private static let sharedResourcesGroup = (Bundle.main.infoDictionary?["SharedResourcesGroup"] as? String) ?? "group.vn.blockads.ios"
+
+    private static func resolveSharedContainerUrl() -> URL? {
+        var candidates: [String] = [sharedResourcesGroup]
+
+        let hostId = Bundle.main.hostAppBundleId
+        let derivedGroup = "group.\(hostId)"
+        if !candidates.contains(derivedGroup) {
+            candidates.append(derivedGroup)
+        }
+
+        for groupId in mobileProvisionAppGroups() where !candidates.contains(groupId) {
+            candidates.append(groupId)
+        }
+
+        for groupId in candidates {
+            if let url = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: groupId) {
+                return url
+            }
+        }
+        return nil
+    }
+
+    private static func mobileProvisionAppGroups() -> [String] {
+        let bundleUrl = Bundle.main.bundleURL
+        let paths = [
+            bundleUrl.appendingPathComponent("embedded.mobileprovision"),
+            bundleUrl.deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("embedded.mobileprovision")
+        ]
+        for url in paths {
+            guard let data = try? Data(contentsOf: url),
+                  let raw = String(data: data, encoding: .isoLatin1),
+                  let startRange = raw.range(of: "<?xml"),
+                  let endRange = raw.range(of: "</plist>") else {
+                continue
+            }
+            let plistString = String(raw[startRange.lowerBound..<endRange.upperBound])
+            guard let plistData = plistString.data(using: .utf8),
+                  let plist = try? PropertyListSerialization.propertyList(from: plistData, options: [], format: nil) as? [String: Any],
+                  let entitlements = plist["Entitlements"] as? [String: Any],
+                  let groups = entitlements["com.apple.security.application-groups"] as? [String] else {
+                continue
+            }
+            return groups
+        }
+        return []
+    }
 }
 
 extension SharedStorageUrls {
     init() {
-        if let groupUrl = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: Self.sharedResourcesGroup) {
+        if let groupUrl = Self.resolveSharedContainerUrl() {
             self.sharedContainerUrl = groupUrl
         } else {
             let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!

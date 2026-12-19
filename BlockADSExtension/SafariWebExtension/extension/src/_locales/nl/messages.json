@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari-webuitbreiding"
+        "message": "BlockADS Safari-webuitbreiding"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari-bescherming",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Goed gedaan! AdGuard blokkeert nu nog meer advertenties en kan omgaan met de moeilijkste uitdagingen!",
+        "message": "Goed gedaan! BlockADS blokkeert nu nog meer advertenties en kan omgaan met de moeilijkste uitdagingen!",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Je hebt AdGuard alleen voor verschillende websites ingeschakeld. Advertenties kunnen op andere websites worden weergegeven, tenzij u AdGuard meer rechten geeft. <a>Meer lezen<\/a>",
+        "message": "Je hebt BlockADS alleen voor verschillende websites ingeschakeld. Advertenties kunnen op andere websites worden weergegeven, tenzij u BlockADS meer rechten geeft. <a>Meer lezen<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Je mist nog steeds de geavanceerde bescherming die beschikbaar is in AdGuard Premium. Zullen we nog complexere advertenties en trackers blokkeren?",
+        "message": "Je mist nog steeds de geavanceerde bescherming die beschikbaar is in BlockADS Premium. Zullen we nog complexere advertenties en trackers blokkeren?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuard inschakelen",
+        "message": "BlockADS inschakelen",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "Alle AdGuard-uitbreidingen <b>inschakelen<\/b>",
+        "message": "Alle BlockADS-uitbreidingen <b>inschakelen<\/b>",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

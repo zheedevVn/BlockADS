@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Tiện ích mở rộng Web AdGuard Safari"
+        "message": "Tiện ích mở rộng Web BlockADS Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Bảo vệ Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Tốt lắm! AdGuard sẽ chặn hầu hết mọi loại quảng cáo và đương đầu với những thách thức khó khăn nhất.",
+        "message": "Tốt lắm! BlockADS sẽ chặn hầu hết mọi loại quảng cáo và đương đầu với những thách thức khó khăn nhất.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard được kích hoạt cho một số trang web. Quảng cáo có thể xuất hiện trên các trang khác nếu không được phép ở mọi nơi. <a>Đọc thêm<\/a>",
+        "message": "BlockADS được kích hoạt cho một số trang web. Quảng cáo có thể xuất hiện trên các trang khác nếu không được phép ở mọi nơi. <a>Đọc thêm<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Bật<\/b> tất cả các AdGuard",
+        "message": "<b>Bật<\/b> tất cả các BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

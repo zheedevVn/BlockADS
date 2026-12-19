@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web 扩展"
+        "message": "BlockADS Safari Web 扩展"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari 防护",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "太好了！AdGuard 现在可以拦截更多广告，应对最困难的挑战。",
+        "message": "太好了！BlockADS 现在可以拦截更多广告，应对最困难的挑战。",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "您仅在一些网站上启用 AdGuard。除非您允许 AdGuard 拦截所有广告，否则其他网站上依然会出现广告。<a>了解更多<\/a>",
+        "message": "您仅在一些网站上启用 BlockADS。除非您允许 BlockADS 拦截所有广告，否则其他网站上依然会出现广告。<a>了解更多<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -94,11 +94,11 @@
         "description": "TEXT MAX LENGTH: 20"
     },
     "popup_modal_title_free": {
-        "message": "享受 AdGuard 全部功能",
+        "message": "享受 BlockADS 全部功能",
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "您还没有 AdGuard 高级版提供的进阶保护水平。快试试拦截更多更复杂的广告及跟踪器。",
+        "message": "您还没有 BlockADS 高级版提供的进阶保护水平。快试试拦截更多更复杂的广告及跟踪器。",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "开启 AdGuard",
+        "message": "开启 BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>启用<\/b>所有 AdGuard 内容拦截器",
+        "message": "<b>启用<\/b>所有 BlockADS 内容拦截器",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

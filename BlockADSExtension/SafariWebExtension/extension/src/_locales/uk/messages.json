@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Розширення AdGuard для Safari"
+        "message": "Розширення BlockADS для Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Захист Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Чудово! Тепер AdGuard буде блокувати ще більше реклами, справляючись з більш складними задачами.",
+        "message": "Чудово! Тепер BlockADS буде блокувати ще більше реклами, справляючись з більш складними задачами.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard увімкнено лише на деяких сайтах, тому на всіх інших буде реклама, поки не надасте AdGuard додаткові права доступу. <a>Детальніше<\/a>",
+        "message": "BlockADS увімкнено лише на деяких сайтах, тому на всіх інших буде реклама, поки не надасте BlockADS додаткові права доступу. <a>Детальніше<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Увімкнути AdGuard",
+        "message": "Увімкнути BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Увімкніть<\/b> усі блокувальники вмісту AdGuard",
+        "message": "<b>Увімкніть<\/b> усі блокувальники вмісту BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

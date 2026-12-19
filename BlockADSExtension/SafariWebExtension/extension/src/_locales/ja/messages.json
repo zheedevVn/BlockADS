@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web機能拡張"
+        "message": "BlockADS Safari Web機能拡張"
     },
     "popup_action_safari_protection_title": {
         "message": "Safariでブロック",
@@ -22,7 +22,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_action_current_site_status_desc_enabled": {
-        "message": "AdGuardによるフル保護が有効です",
+        "message": "BlockADSによるフル保護が有効です",
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_action_current_site_status_desc_disabled": {
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "これで、AdGuardはほぼすべての広告をブロックし、困難なケースにも対応します。",
+        "message": "これで、BlockADSはほぼすべての広告をブロックし、困難なケースにも対応します。",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "ユーザ様はいくつかのウェブサイトに対してのみAdGuardを有効にしています。AdGuardにさらなる許可を与えない限り、他のウェブサイトで広告が表示される可能性があります。<a>詳しくはこちら<\/a>",
+        "message": "ユーザ様はいくつかのウェブサイトに対してのみBlockADSを有効にしています。BlockADSにさらなる許可を与えない限り、他のウェブサイトで広告が表示される可能性があります。<a>詳しくはこちら<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "AdGuardプレミアムでご利用いただけるより強力な保護がまだオフになっております。SafariでのYouTube広告など、より複雑な広告や個人情報追跡をブロックしませんか？",
+        "message": "BlockADSプレミアムでご利用いただけるより強力な保護がまだオフになっております。SafariでのYouTube広告など、より複雑な広告や個人情報追跡をブロックしませんか？",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -114,7 +114,7 @@
         "description": "TEXT MAX LENGTH: 45"
     },
     "popup_protection_disabled_support_desc": {
-        "message": "このサイトに対する保護はオフになっています。AdGuardオン時に何か問題がある場合、ご報告いただければ対応いたします。",
+        "message": "このサイトに対する保護はオフになっています。BlockADSオン時に何か問題がある場合、ご報告いただければ対応いたします。",
         "description": "TEXT MAX LENGTH: 85"
     },
     "popup_support_button_text": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuardを有効にする方法",
+        "message": "BlockADSを有効にする方法",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "すべてのAdGuardコンテンツブロッカーを<b>オン<\/b>にしてください。",
+        "message": "すべてのBlockADSコンテンツブロッカーを<b>オン<\/b>にしてください。",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

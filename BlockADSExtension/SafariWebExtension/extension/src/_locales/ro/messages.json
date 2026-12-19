@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "Extensie AdGuard Web Safari"
+        "message": "Extensie BlockADS Web Safari"
     },
     "popup_action_safari_protection_title": {
         "message": "Protecție Safari",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Bună treabă! AdGuard va bloca aproape orice anunț și se va confrunta cu cele mai dificile provocări.",
+        "message": "Bună treabă! BlockADS va bloca aproape orice anunț și se va confrunta cu cele mai dificile provocări.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "Ați activat AdGuard doar pentru câteva site-uri web. Dacă nu acordați permisiuni suplimentare AdGuard, reclamele pot apărea pe alte site-uri web. <a>Citiți mai multe<\/a>",
+        "message": "Ați activat BlockADS doar pentru câteva site-uri web. Dacă nu acordați permisiuni suplimentare BlockADS, reclamele pot apărea pe alte site-uri web. <a>Citiți mai multe<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "Încă nu aveți protecția avansată disponibilă în AdGuard Premium. Să blocăm reclamele și trackere și mai complexe?",
+        "message": "Încă nu aveți protecția avansată disponibilă în BlockADS Premium. Să blocăm reclamele și trackere și mai complexe?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "Activare AdGuard",
+        "message": "Activare BlockADS",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "<b>Activați<\/b> toate blocantele de conținut AdGuard",
+        "message": "<b>Activați<\/b> toate blocantele de conținut BlockADS",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

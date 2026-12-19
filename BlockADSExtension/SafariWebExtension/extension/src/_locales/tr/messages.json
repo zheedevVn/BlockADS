@@ -1,9 +1,9 @@
 {
     "extension_name": {
-        "message": "AdGuard"
+        "message": "BlockADS"
     },
     "extension_description": {
-        "message": "AdGuard Safari Web Uzantısı"
+        "message": "BlockADS Safari Web Uzantısı"
     },
     "popup_action_safari_protection_title": {
         "message": "Safari koruması",
@@ -62,7 +62,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_all_sites_allowed_desc": {
-        "message": "Aferin! AdGuard, neredeyse tüm reklamları engelleyecek ve en zor meydan okumalarla yüzleşir.",
+        "message": "Aferin! BlockADS, neredeyse tüm reklamları engelleyecek ve en zor meydan okumalarla yüzleşir.",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_all_sites_allowed_button": {
@@ -74,7 +74,7 @@
         "description": "TEXT MAX LENGTH: 25"
     },
     "popup_modal_not_all_sites_allowed_desc": {
-        "message": "AdGuard'ı yalnızca birkaç site için etkinleştirdiniz. AdGuard'a daha fazla izin vermediğiniz sürece, reklamlar diğer sitelerde görünebilir. <a>Devamını okuyun<\/a>",
+        "message": "BlockADS'ı yalnızca birkaç site için etkinleştirdiniz. BlockADS'a daha fazla izin vermediğiniz sürece, reklamlar diğer sitelerde görünebilir. <a>Devamını okuyun<\/a>",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_not_all_sites_allowed_button": {
@@ -98,7 +98,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "popup_modal_desc_free": {
-        "message": "AdGuard Premium'da bulunan gelişmiş korumadan hâlâ yoksunsunuz. Daha da karmaşık reklamları ve izleyicileri engelleyelim mi?",
+        "message": "BlockADS Premium'da bulunan gelişmiş korumadan hâlâ yoksunsunuz. Daha da karmaşık reklamları ve izleyicileri engelleyelim mi?",
         "description": "TEXT MAX LENGTH: 140"
     },
     "popup_modal_btn_free": {
@@ -122,7 +122,7 @@
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_title": {
-        "message": "AdGuard'ı etkinleştir",
+        "message": "BlockADS'ı etkinleştir",
         "description": "TEXT MAX LENGTH: 30"
     },
     "modal_protection_off_settings": {
@@ -134,7 +134,7 @@
         "description": "TEXT MAX LENGTH: 56"
     },
     "modal_protection_off_switch": {
-        "message": "AdGuard içerik engelleyicilerini <b>etkinleştir<\/b>",
+        "message": "BlockADS içerik engelleyicilerini <b>etkinleştir<\/b>",
         "description": "TEXT MAX LENGTH: 28"
     }
 }

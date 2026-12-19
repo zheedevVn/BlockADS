@@ -140,16 +140,90 @@ NSString* LastDnsFiltersUpdateTime = @"LastDnsFiltersUpdateTime";
 
 #pragma mark - init
 
+- (NSArray<NSString *> *)blockAdsProvisionedAppGroups {
+    NSMutableArray<NSString *> *groups = [NSMutableArray array];
+    NSURL *bundleUrl = [NSBundle mainBundle].bundleURL;
+    NSArray<NSURL *> *paths = @[
+        [bundleUrl URLByAppendingPathComponent:@"embedded.mobileprovision"],
+        [[[bundleUrl URLByDeletingLastPathComponent] URLByDeletingLastPathComponent] URLByAppendingPathComponent:@"embedded.mobileprovision"]
+    ];
+    for (NSURL *url in paths) {
+        NSData *data = [NSData dataWithContentsOfURL:url];
+        if (!data) continue;
+        NSString *raw = [[NSString alloc] initWithData:data encoding:NSISOLatin1StringEncoding];
+        if (!raw) continue;
+        NSRange startRange = [raw rangeOfString:@"<?xml"];
+        NSRange endRange = [raw rangeOfString:@"</plist>"];
+        if (startRange.location == NSNotFound || endRange.location == NSNotFound || endRange.location < startRange.location) continue;
+        NSString *plistStr = [raw substringWithRange:NSMakeRange(startRange.location, (endRange.location + endRange.length) - startRange.location)];
+        NSData *plistData = [plistStr dataUsingEncoding:NSUTF8StringEncoding];
+        if (!plistData) continue;
+        id plist = [NSPropertyListSerialization propertyListWithData:plistData options:NSPropertyListImmutable format:nil error:nil];
+        if ([plist isKindOfClass:[NSDictionary class]]) {
+            NSDictionary *entitlements = plist[@"Entitlements"];
+            NSArray *appGroups = [entitlements isKindOfClass:[NSDictionary class]] ? entitlements[@"com.apple.security.application-groups"] : nil;
+            if ([appGroups isKindOfClass:[NSArray class]]) {
+                for (id g in appGroups) {
+                    if ([g isKindOfClass:[NSString class]]) {
+                        [groups addObject:g];
+                    }
+                }
+                break;
+            }
+        }
+    }
+    return groups;
+}
+
 - (instancetype)init {
     self = [super init];
-    NSString* groupId = AE_SHARED_RESOURCES_GROUP;
-    _containerFolderUrl = [[NSFileManager defaultManager] containerURLForSecurityApplicationGroupIdentifier:groupId];
+    NSMutableArray<NSString *> *candidates = [NSMutableArray array];
+    NSString *defaultGroupId = AE_SHARED_RESOURCES_GROUP;
+    if (defaultGroupId.length > 0) {
+        [candidates addObject:defaultGroupId];
+    }
+    NSString *bundleId = [NSBundle mainBundle].bundleIdentifier;
+    if (bundleId.length > 0) {
+        NSArray<NSString *> *suffixes = @[
+            @".extensionPrivacy", @".extensionAnnoyances", @".extensionOther",
+            @".extensionCustom", @".extensionSecurity", @".extension",
+            @".SafariWebExtension", @".tunnel", @".ActionExtension",
+            @".todayExtension", @".YouTubeAdsActionExtension"
+        ];
+        NSString *hostId = bundleId;
+        for (NSString *suffix in suffixes) {
+            if ([bundleId hasSuffix:suffix]) {
+                hostId = [bundleId substringToIndex:(bundleId.length - suffix.length)];
+                break;
+            }
+        }
+        NSString *derivedGroup = [@"group." stringByAppendingString:hostId];
+        if (![candidates containsObject:derivedGroup]) {
+            [candidates addObject:derivedGroup];
+        }
+    }
+    for (NSString *g in [self blockAdsProvisionedAppGroups]) {
+        if (![candidates containsObject:g]) {
+            [candidates addObject:g];
+        }
+    }
+
+    NSString *resolvedGroupId = defaultGroupId;
+    for (NSString *candidate in candidates) {
+        NSURL *url = [[NSFileManager defaultManager] containerURLForSecurityApplicationGroupIdentifier:candidate];
+        if (url != nil) {
+            _containerFolderUrl = url;
+            resolvedGroupId = candidate;
+            break;
+        }
+    }
+
     if (_containerFolderUrl == nil) {
         NSURL *appSupport = [[[NSFileManager defaultManager] URLsForDirectory:NSApplicationSupportDirectory inDomains:NSUserDomainMask] firstObject];
         _containerFolderUrl = [appSupport URLByAppendingPathComponent:@"BlockADSGroup" isDirectory:YES];
         [[NSFileManager defaultManager] createDirectoryAtURL:_containerFolderUrl withIntermediateDirectories:YES attributes:nil error:nil];
     }
-    _sharedUserDefaults = [[NSUserDefaults alloc] initWithSuiteName:AE_SHARED_RESOURCES_GROUP];
+    _sharedUserDefaults = [[NSUserDefaults alloc] initWithSuiteName:resolvedGroupId];
     if (_sharedUserDefaults == nil) {
         _sharedUserDefaults = [NSUserDefaults standardUserDefaults];
     }
