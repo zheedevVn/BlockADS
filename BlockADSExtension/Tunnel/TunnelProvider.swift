@@ -139,8 +139,7 @@ class TunnelProvider: PacketTunnelProvider {
 
         if let endpoint = config["dnsEndpoint"] as? String, !endpoint.isEmpty {
             let name = (config["dnsName"] as? String) ?? "BlockADS DoH"
-            let storage = UserDefaultsStorage(storage: resources.sharedDefaults())
-            if let providersManager = try? DnsProvidersManager(configuration: dnsConfig, userDefaults: storage, networkUtils: networkUtilsInstance) {
+            if let providersManager = try? DnsProvidersManager(configuration: dnsConfig, userDefaults: resources.sharedDefaults(), networkUtils: networkUtilsInstance) {
                 let currentUpstreams = providersManager.activeDnsServer.upstreams.map { $0.upstream }
                 if !currentUpstreams.contains(endpoint) {
                     if let existing = providersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
@@ -153,9 +152,13 @@ class TunnelProvider: PacketTunnelProvider {
         }
 
         if let rules = config["blockRules"] as? [String], !rules.isEmpty {
-            if let fileStorage = try? FilterFilesStorage(filterFilesDirectoryUrl: urlStorage.dnsFiltersFolderUrl) {
-                let userRulesProvider = DnsUserRulesManagersProvider(fileStorage: fileStorage, readOnly: false)
-                userRulesProvider.blocklistRulesManager.set(rules: rules)
+            if let dnsProt = try? DnsProtection(
+                configuration: dnsConfig,
+                defaultConfiguration: dnsConfig,
+                userDefaults: resources.sharedDefaults(),
+                filterFilesDirectoryUrl: urlStorage.dnsFiltersFolderUrl
+            ) {
+                dnsProt.set(rules: rules, for: .blocklist)
             }
         }
     }

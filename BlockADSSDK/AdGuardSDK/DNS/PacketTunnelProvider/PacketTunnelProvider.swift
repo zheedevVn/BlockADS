@@ -131,7 +131,7 @@ open class PacketTunnelProvider: NEPacketTunnelProvider {
 
     // MARK: packet tunnel lifecycle
 
-    public override func startTunnel(options: [String : NSObject]? = nil, completionHandler: @escaping (Error?) -> Void) {
+    open override func startTunnel(options: [String : NSObject]? = nil, completionHandler: @escaping (Error?) -> Void) {
         Logger.logInfo("(PacketTunnelProvider) startTunnel")
 
         tunnelProxy.startTunnel(options: options) { [weak self] error in
