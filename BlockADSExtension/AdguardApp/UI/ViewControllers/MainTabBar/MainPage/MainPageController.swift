@@ -17,6 +17,7 @@
 //
 
 import UIKit
+import NetworkExtension
 import SharedAdGuardSDK
 import SafariAdGuardSDK
 import DnsAdGuardSDK
@@ -1167,16 +1168,48 @@ extension MainPageController: ChartViewModelDelegate {
 
         chartView.chartPoints = points
 
+        let reqs = countersStatisticsRecord?.requests ?? 0
         let blocked = countersStatisticsRecord?.blocked ?? 0
         updateTextForButtons(
-            requestsCount: countersStatisticsRecord?.requests ?? 0,
+            requestsCount: reqs,
             blockedCount: blocked,
             dataSaved: Double(blocked) * 2_000 // Calculate `Data saved` with 2 KB multiplyer
         )
 
+        if reqs == 0 {
+            fetchTunnelStatsViaIpcIfNeeded()
+        }
+
         chartView.leftDateLabelText = firstFormattedDate
         chartView.rightDateLabelText = lastFormattedDate
         chartView.maxRequests = maxRequests
+    }
+
+    private func fetchTunnelStatsViaIpcIfNeeded() {
+        guard let msgData = "getStats".data(using: .utf8) else { return }
+        NETunnelProviderManager.loadAllFromPreferences { [weak self] managers, _ in
+            guard let self = self,
+                  let manager = managers?.first(where: { $0.connection.status == .connected }) ?? managers?.first,
+                  let session = manager.connection as? NETunnelProviderSession else {
+                return
+            }
+            try? session.sendProviderMessage(msgData) { [weak self] responseData in
+                guard let self = self,
+                      let data = responseData,
+                      let json = try? JSONSerialization.jsonObject(with: data) as? [String: Int] else {
+                    return
+                }
+                let reqs = json["requests"] ?? 0
+                let blocked = json["blocked"] ?? 0
+                if reqs > 0 || blocked > 0 {
+                    self.updateTextForButtons(
+                        requestsCount: reqs,
+                        blockedCount: blocked,
+                        dataSaved: Double(blocked) * 2_000
+                    )
+                }
+            }
+        }
     }
 }
 

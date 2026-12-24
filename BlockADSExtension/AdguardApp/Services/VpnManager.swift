@@ -341,8 +341,27 @@ class VpnManager: VpnManagerProtocol {
 
         // setup protocol configuration
         let protocolConfiguration = NETunnelProviderProtocol()
-        protocolConfiguration.providerBundleIdentifier = AP_TUNNEL_ID
+        protocolConfiguration.providerBundleIdentifier = "\(Bundle.main.hostAppBundleId).tunnel"
         protocolConfiguration.serverAddress = "127.0.0.1"
+
+        let shared = resources.sharedDefaults()
+        let dnsEndpoint = UserDefaults.standard.string(forKey: "blockads_active_dns_endpoint")
+            ?? shared.string(forKey: "blockads_active_dns_endpoint")
+            ?? "https://dnsads.vercel.app/dns-query/pro"
+        let dnsName = UserDefaults.standard.string(forKey: "blockads_active_dns_name")
+            ?? shared.string(forKey: "blockads_active_dns_name")
+            ?? "BlockADS DoH"
+        let blockRules = UserDefaults.standard.stringArray(forKey: "blockads_block_rules")
+            ?? shared.stringArray(forKey: "blockads_block_rules")
+            ?? []
+        protocolConfiguration.providerConfiguration = [
+            "dnsEndpoint": dnsEndpoint,
+            "dnsName": dnsName,
+            "blockRules": blockRules,
+            "systemProtectionEnabled": resources.systemProtectionEnabled,
+            "systemUserFilterEnabled": resources.systemUserFilterEnabled,
+            "proStatus": appConfiguration.proStatus
+        ]
 
         manager.protocolConfiguration = protocolConfiguration
 

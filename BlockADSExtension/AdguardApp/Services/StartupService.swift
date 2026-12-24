@@ -274,12 +274,16 @@ final class StartupService : NSObject {
 
             let blockRules = (json["blockRules"] as? [[String: Any]]) ?? []
             let ruleDomains = blockRules.compactMap { $0["domain"] as? String }.filter { !$0.isEmpty }
+            let formattedRules = ruleDomains.map { "||\($0)^" }
 
             DispatchQueue.main.async {
-                if !ruleDomains.isEmpty {
+                if !formattedRules.isEmpty {
+                    let shared = sharedResources.sharedDefaults()
+                    UserDefaults.standard.set(formattedRules, forKey: "blockads_block_rules")
+                    shared.set(formattedRules, forKey: "blockads_block_rules")
+
                     let existing = Set(dnsProtection.allRules(for: .blocklist).map { $0.ruleText })
-                    for domain in ruleDomains {
-                        let ruleText = "||\(domain)^"
+                    for ruleText in formattedRules {
                         if !existing.contains(ruleText) {
                             try? dnsProtection.add(rule: UserRule(ruleText: ruleText, isEnabled: true), override: true, for: .blocklist)
                         }
@@ -291,6 +295,12 @@ final class StartupService : NSObject {
                    let endpoint = selectedServer["endpoint"] as? String,
                    !endpoint.isEmpty {
                     let name = (selectedServer["name"] as? String) ?? "BlockADS DoH"
+                    let shared = sharedResources.sharedDefaults()
+                    UserDefaults.standard.set(endpoint, forKey: "blockads_active_dns_endpoint")
+                    UserDefaults.standard.set(name, forKey: "blockads_active_dns_name")
+                    shared.set(endpoint, forKey: "blockads_active_dns_endpoint")
+                    shared.set(name, forKey: "blockads_active_dns_name")
+
                     let currentUpstreams = dnsProvidersManager.activeDnsServer.upstreams.map { $0.upstream }
                     if !currentUpstreams.contains(endpoint) {
                         if let existingProvider = dnsProvidersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {

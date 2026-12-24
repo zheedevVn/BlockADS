@@ -42,6 +42,9 @@ class TunnelProvider: PacketTunnelProvider {
     static let interfaceSplitIpv6 = "fd12:1:1:1::5"
 
     private let resources: AESharedResourcesProtocol
+    private let urlStorage: SharedStorageUrlsProtocol
+    private let dnsConfig: DnsConfiguration
+    private let networkUtilsInstance: NetworkUtils
 
     public override init() {
         // init logger
@@ -62,9 +65,10 @@ class TunnelProvider: PacketTunnelProvider {
             scope.setTag(value: debugLogs ? "true" : "false" , key: "dnslibs.debuglogs")
         }
 
-        let urlStorage = SharedStorageUrls()
-        let filterStorageUrl = urlStorage.dnsFiltersFolderUrl
-        let statisticsUrl = urlStorage.statisticsFolderUrl
+        let storage = SharedStorageUrls()
+        self.urlStorage = storage
+        let filterStorageUrl = storage.dnsFiltersFolderUrl
+        let statisticsUrl = storage.statisticsFolderUrl
 
         let configuration = DnsConfiguration(proStatus: Bundle.main.isPro ? true : resources.isProPurchased,
                                              dnsFilteringIsEnabled: resources.systemProtectionEnabled,
@@ -72,8 +76,10 @@ class TunnelProvider: PacketTunnelProvider {
                                              blocklistIsEnabled: resources.systemUserFilterEnabled,
                                              allowlistIsEnabled: resources.systemWhitelistEnabled,
                                              lowLevelConfiguration: LowLevelDnsConfiguration.fromResources(resources))
+        self.dnsConfig = configuration
 
         let networkUtils = NetworkUtils()
+        self.networkUtilsInstance = networkUtils
 
         // DNS data should be migrated before super.init is called
         Self.migrateIfNeeded(resources: resources, configuration: configuration, networkUtils: networkUtils)
@@ -85,6 +91,73 @@ class TunnelProvider: PacketTunnelProvider {
                         filterStorageUrl: filterStorageUrl,
                         statisticsDbContainerUrl: statisticsUrl,
                         networkUtils: networkUtils)
+    }
+
+    public override func startTunnel(options: [String : NSObject]? = nil, completionHandler: @escaping (Error?) -> Void) {
+        syncProviderConfigurationIfNeeded()
+        super.startTunnel(options: options, completionHandler: completionHandler)
+    }
+
+    public override func handleAppMessage(_ messageData: Data, completionHandler: ((Data?) -> Void)?) {
+        guard let msg = String(data: messageData, encoding: .utf8), msg == "getStats" else {
+            super.handleAppMessage(messageData, completionHandler: completionHandler)
+            return
+        }
+        let stats = (try? ActivityStatistics(statisticsDbContainerUrl: urlStorage.statisticsFolderUrl, readOnly: true))
+        let record = try? stats?.getCounters(for: .all)
+        let payload: [String: Int] = [
+            "requests": record?.requests ?? 0,
+            "blocked": record?.blocked ?? 0
+        ]
+        let data = try? JSONSerialization.data(withJSONObject: payload)
+        completionHandler?(data)
+    }
+
+    private func syncProviderConfigurationIfNeeded() {
+        guard let proto = protocolConfiguration as? NETunnelProviderProtocol,
+              let config = proto.providerConfiguration else {
+            return
+        }
+
+        if let pro = config["proStatus"] as? Bool {
+            dnsConfig.proStatus = pro
+        }
+        if let sysEnabled = config["systemProtectionEnabled"] as? Bool {
+            resources.systemProtectionEnabled = sysEnabled
+            dnsConfig.dnsFilteringIsEnabled = sysEnabled
+        } else {
+            resources.systemProtectionEnabled = true
+            dnsConfig.dnsFilteringIsEnabled = true
+        }
+        if let filterEnabled = config["systemUserFilterEnabled"] as? Bool {
+            resources.systemUserFilterEnabled = filterEnabled
+            dnsConfig.blocklistIsEnabled = filterEnabled
+        } else {
+            resources.systemUserFilterEnabled = true
+            dnsConfig.blocklistIsEnabled = true
+        }
+
+        if let endpoint = config["dnsEndpoint"] as? String, !endpoint.isEmpty {
+            let name = (config["dnsName"] as? String) ?? "BlockADS DoH"
+            let storage = UserDefaultsStorage(storage: resources.sharedDefaults())
+            if let providersManager = try? DnsProvidersManager(configuration: dnsConfig, userDefaults: storage, networkUtils: networkUtilsInstance) {
+                let currentUpstreams = providersManager.activeDnsServer.upstreams.map { $0.upstream }
+                if !currentUpstreams.contains(endpoint) {
+                    if let existing = providersManager.customProviders.first(where: { $0.server.upstreams.contains(where: { $0.upstream == endpoint }) }) {
+                        try? providersManager.selectProvider(withId: existing.providerId, serverId: existing.server.id)
+                    } else {
+                        try? providersManager.addCustomProvider(name: name, upstreams: [endpoint], selectAsCurrent: true, isMigration: false)
+                    }
+                }
+            }
+        }
+
+        if let rules = config["blockRules"] as? [String], !rules.isEmpty {
+            if let fileStorage = try? FilterFilesStorage(filterFilesDirectoryUrl: urlStorage.dnsFiltersFolderUrl) {
+                let userRulesProvider = DnsUserRulesManagersProvider(fileStorage: fileStorage, readOnly: false)
+                userRulesProvider.blocklistRulesManager.set(rules: rules)
+            }
+        }
     }
 
     static func getAddresses(mode: TunnelMode)-> PacketTunnelProvider.Addresses {

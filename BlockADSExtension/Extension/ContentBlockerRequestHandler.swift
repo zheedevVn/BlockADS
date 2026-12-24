@@ -61,10 +61,30 @@ class ContentBlockerRequestHandler: NSObject, NSExtensionRequestHandling {
 
         var resolvedUrl = url
         if resolvedUrl == nil || !FileManager.default.fileExists(atPath: resolvedUrl!.path) || ((try? Data(contentsOf: resolvedUrl!))?.isEmpty ?? true) {
-            let fallbackUrl = FileManager.default.temporaryDirectory.appendingPathComponent("blockads_empty_cb.json")
-            let emptyRule = "[{\"action\":{\"type\":\"ignore-previous-rules\"},\"trigger\":{\"url-filter\":\"^https://blockads-noop\\\\.invalid/\"}}]"
-            try? emptyRule.write(to: fallbackUrl, atomically: true, encoding: .utf8)
-            resolvedUrl = fallbackUrl
+            let fallbackUrl = FileManager.default.temporaryDirectory.appendingPathComponent("blockads_default_cb.json")
+            let domains = [
+                "doubleclick.net", "static.doubleclick.net", "googlesyndication.com", "googleadservices.com",
+                "adservice.google.com", "pagead2.googlesyndication.com", "ads.youtube.com", "ads.facebook.com",
+                "pixel.facebook.com", "an.facebook.com", "google-analytics.com", "googletagmanager.com",
+                "adnxs.com", "criteo.com", "taboola.com", "outbrain.com", "pubmatic.com",
+                "rubiconproject.com", "openx.net", "casalemedia.com", "scorecardresearch.com",
+                "ads.tiktok.com", "analytics.tiktok.com", "unityads.unity3d.com", "applovin.com",
+                "vungle.com", "ironsrc.com", "chartboost.com", "mopub.com", "inmobi.com",
+                "fyber.com", "tapjoy.com", "pangle.io", "app-measurement.com", "branch.io",
+                "adjust.com", "appsflyer.com", "mixpanel.com", "amplitude.com", "hotjar.com",
+                "sentry.io", "popads.net", "popcash.net", "propellerads.com", "mgid.com"
+            ]
+            let rules: [[String: Any]] = domains.map { domain in
+                let escaped = domain.replacingOccurrences(of: ".", with: "\\.")
+                return [
+                    "trigger": ["url-filter": "^https?://([^/]+\\.)?\(escaped)"],
+                    "action": ["type": "block"]
+                ]
+            }
+            if let jsonData = try? JSONSerialization.data(withJSONObject: rules) {
+                try? jsonData.write(to: fallbackUrl, options: .atomic)
+                resolvedUrl = fallbackUrl
+            }
         }
 
         guard let finalUrl = resolvedUrl, let attachment = NSItemProvider(contentsOf: finalUrl) else {
